@@ -1,0 +1,659 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "hambidge",
+    "repo_name": "hambidge",
+    "title": "Jay Hambidge",
+    "base_url": "https://geometor.github.io/hambidge",
+    "github_url": "https://github.com/geometor/hambidge",
+    "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://geometor.github.io/hambidge/about/",
+      "description": "the theorist of design whose Dynamic Symmetry uncovered root rectangles, whirling squares, and commensurable area proportions in Greek art and phyllotaxis",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "About"
+    },
+    "bibliography": {
+      "id": "bibliography",
+      "docname": "bibliography",
+      "type": "section",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/hambidge/bibliography.html",
+      "description": "Vol. I, Nos. 1–12 (Nov. 1919 – Oct. 1920), 232 pp., New Haven: Yale University Press, 1920.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography",
+        "cite-hambidge-1920-diagonal",
+        "cite-hambidge-1920-vase",
+        "cite-church-1904",
+        "cite-euclid-elements",
+        "cite-kepler-1611",
+        "cite-thompson-1917"
+      ]
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://geometor.github.io/hambidge/changelog.html",
+      "description": "Initialize geometor.hambidge (codex archetype): the theorist of design whose Dynamic Symmetry uncovered root rectangles, whirling squares, and commensurable area proportions in Greek art and phyllotaxis.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "changelog"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "section",
+      "title": "Connect",
+      "url": "https://geometor.github.io/hambidge/connect.html",
+      "description": "GEOMETOR is an open-source research and publishing initiative by phi ARCHITECT exploring constructive geometry, the divine proportion, and historical mathematical treatises.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Connect",
+      "labels": [
+        "connect"
+      ]
+    },
+    "demos/demo": {
+      "id": "demos/demo",
+      "docname": "demos/demo",
+      "type": "article",
+      "title": "Demo",
+      "url": "https://geometor.github.io/hambidge/demos/demo.html",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Demo"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "Demos",
+      "url": "https://geometor.github.io/hambidge/demos/",
+      "description": "Executable demonstration scripts in demos/:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Demos"
+    },
+    "dynamic_symmetry/index": {
+      "id": "dynamic_symmetry/index",
+      "docname": "dynamic_symmetry/index",
+      "type": "book",
+      "title": "The Elements of Dynamic Symmetry",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/",
+      "subtitle": "The Greek Vase & The Diagonal (1919–1920)",
+      "description": "Jay Hambidge’s foundational recovery of Dynamic Symmetry, root rectangles (√1 to √5), reciprocal diagonals, and the rectangle of the whirling squares in Greek design and phyllotaxis.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/_static/figures/fig_golden_gnomon_spiral.svg",
+      "image_alt": "Whirling-square golden gnomon and Euclid IV.10 golden triangle",
+      "facets": {
+        "author": "Jay Hambidge",
+        "year": "1920",
+        "year_sort": 1920,
+        "year_display": "1920"
+      },
+      "labels": [
+        "dynamic-symmetry-index",
+        "dynamic_symmetry-index"
+      ]
+    },
+    "dynamic_symmetry/plant_phyllotaxis/index": {
+      "id": "dynamic_symmetry/plant_phyllotaxis/index",
+      "docname": "dynamic_symmetry/plant_phyllotaxis/index",
+      "type": "section",
+      "title": "The Dynamic Symmetry of the Plant (Sunflower Phyllotaxis)",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/plant_phyllotaxis/",
+      "description": "Phyllotaxis and the Summation Series",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "The Dynamic Symmetry of the Plant (Sunflower Phyllotaxis)",
+      "labels": [
+        "plant-phyllotaxis-en",
+        "hambidge-plant"
+      ]
+    },
+    "dynamic_symmetry/plant_phyllotaxis/notes": {
+      "id": "dynamic_symmetry/plant_phyllotaxis/notes",
+      "docname": "dynamic_symmetry/plant_phyllotaxis/notes",
+      "type": "notes",
+      "title": "The Dynamic Symmetry of the Plant — Notes & Concordance",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/plant_phyllotaxis/notes.html",
+      "description": "Church, Tait & Thompson (`geometor/thompson` & `geometor/phyllotaxis`): Both Sir D’Arcy Thompson (Chapter XIV) and Hambidge take A. H. Church’s Oxford sunflower plates as their benchmark. Where Thompson focuses on mechanical close-packing…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "The Dynamic Symmetry of the Plant — Notes & Concordance",
+      "labels": [
+        "plant-phyllotaxis-notes"
+      ]
+    },
+    "dynamic_symmetry/plant_phyllotaxis/summary": {
+      "id": "dynamic_symmetry/plant_phyllotaxis/summary",
+      "docname": "dynamic_symmetry/plant_phyllotaxis/summary",
+      "type": "summary",
+      "title": "The Dynamic Symmetry of the Plant (Sunflower Phyllotaxis) — Summary",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/plant_phyllotaxis/summary.html",
+      "description": "Section II grounds Dynamic Symmetry in the empirical botanical research of A. H. Church (church:1904):",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "The Dynamic Symmetry of the Plant (Sunflower Phyllotaxis) — Summary",
+      "labels": [
+        "plant-phyllotaxis-summary"
+      ]
+    },
+    "dynamic_symmetry/root_rectangles/index": {
+      "id": "dynamic_symmetry/root_rectangles/index",
+      "docname": "dynamic_symmetry/root_rectangles/index",
+      "type": "section",
+      "title": "Root Rectangles and Euclidean Commensurability in Square",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/root_rectangles/",
+      "description": "The Series of Root Rectangles (\\sqrt{1}, \\sqrt{2}, \\sqrt{3}, \\sqrt{4}, \\sqrt{5})",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/_static/figures/fig_hambidge_root_rectangles.svg",
+      "image_alt": "Root-rectangle compass unfolding from unit square through sqrt(2), sqrt(3), sqrt(4), sqrt(5) with integer quadrances Q = 1..5, alongside perpendicular reciprocal diagonal intersection at E.",
+      "labels": [
+        "root-rectangles-en",
+        "hambidge-root-rectangles",
+        "hambidge-reciprocals"
+      ]
+    },
+    "dynamic_symmetry/root_rectangles/notes": {
+      "id": "dynamic_symmetry/root_rectangles/notes",
+      "docname": "dynamic_symmetry/root_rectangles/notes",
+      "type": "notes",
+      "title": "Root Rectangles and Commensurability in Square — Notes & Concordance",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/root_rectangles/notes.html",
+      "description": "Greek Dynamis = Wildberger’s Quadrance (`geometor/wildberger`): Hambidge’s recovery of Greek dynamis (“square / power” in Plato’s Theaetetus 147d–148b and Euclid Book X Def. 2, euclid:elements) translates with 100% algebraic precision…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/_static/figures/fig_hambidge_root_rectangles.svg",
+      "image_alt": "Root-rectangle compass unfolding from unit square through sqrt(2), sqrt(3), sqrt(4), sqrt(5) with integer quadrances Q = 1..5, alongside perpendicular reciprocal diagonal intersection at E.",
+      "labels": [
+        "root-rectangles-notes"
+      ]
+    },
+    "dynamic_symmetry/root_rectangles/summary": {
+      "id": "dynamic_symmetry/root_rectangles/summary",
+      "docname": "dynamic_symmetry/root_rectangles/summary",
+      "type": "summary",
+      "title": "Root Rectangles and Commensurability in Square — Summary",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/root_rectangles/summary.html",
+      "description": "Lesson II develops the Euclidean and operational principles of the root-rectangle family (\\sqrt{1}, \\sqrt{2}, \\sqrt{3}, \\sqrt{4}, \\sqrt{5}):",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/_static/figures/fig_hambidge_root_rectangles.svg",
+      "image_alt": "Root-rectangle compass unfolding from unit square through sqrt(2), sqrt(3), sqrt(4), sqrt(5) with integer quadrances Q = 1..5, alongside perpendicular reciprocal diagonal intersection at E.",
+      "labels": [
+        "root-rectangles-summary"
+      ]
+    },
+    "dynamic_symmetry/static_and_dynamic/index": {
+      "id": "dynamic_symmetry/static_and_dynamic/index",
+      "docname": "dynamic_symmetry/static_and_dynamic/index",
+      "type": "section",
+      "title": "Static and Dynamic Symmetry in Nature and Greek Art",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/static_and_dynamic/",
+      "description": "The Two Types of Symmetry",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Static and Dynamic Symmetry in Nature and Greek Art",
+      "labels": [
+        "static-and-dynamic-en",
+        "hambidge-foreword"
+      ]
+    },
+    "dynamic_symmetry/static_and_dynamic/notes": {
+      "id": "dynamic_symmetry/static_and_dynamic/notes",
+      "docname": "dynamic_symmetry/static_and_dynamic/notes",
+      "type": "notes",
+      "title": "Static and Dynamic Symmetry in Nature and Greek Art — Notes & Concordance",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/static_and_dynamic/notes.html",
+      "description": "Rope-Stretchers & Pythagoras’s Theorem (`geometor/euclid`): Hambidge’s account of the Egyptian harpedonaptae using a 12-knot rope (3^2 + 4^2 = 5^2) connects empirical nilotic surveying directly to Euclid’s Elements I.47 and Book II.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Static and Dynamic Symmetry in Nature and Greek Art — Notes & Concordance",
+      "labels": [
+        "static-and-dynamic-notes"
+      ]
+    },
+    "dynamic_symmetry/static_and_dynamic/summary": {
+      "id": "dynamic_symmetry/static_and_dynamic/summary",
+      "docname": "dynamic_symmetry/static_and_dynamic/summary",
+      "type": "summary",
+      "title": "Static and Dynamic Symmetry in Nature and Greek Art — Summary",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/static_and_dynamic/summary.html",
+      "description": "In the opening texts of Dynamic Symmetry: The Greek Vase (hambidge:1920-vase) and The Diagonal (hambidge:1920-diagonal), Jay Hambidge articulates the core dichotomy of proportional design:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Static and Dynamic Symmetry in Nature and Greek Art — Summary",
+      "labels": [
+        "static-and-dynamic-summary"
+      ]
+    },
+    "dynamic_symmetry/whirling_squares/index": {
+      "id": "dynamic_symmetry/whirling_squares/index",
+      "docname": "dynamic_symmetry/whirling_squares/index",
+      "type": "section",
+      "title": "The Root-Five Rectangle and the Rectangle of the Whirling Squares",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/whirling_squares/",
+      "description": "The Root-Five Rectangle",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/_static/figures/fig_golden_gnomon_spiral.svg",
+      "image_alt": "Whirling-square golden gnomon and Euclid IV.10 golden triangle",
+      "labels": [
+        "whirling-squares-en",
+        "hambidge-root-five",
+        "hambidge-whirling-squares"
+      ]
+    },
+    "dynamic_symmetry/whirling_squares/notes": {
+      "id": "dynamic_symmetry/whirling_squares/notes",
+      "docname": "dynamic_symmetry/whirling_squares/notes",
+      "type": "notes",
+      "title": "The Root-Five Rectangle & The Whirling Squares — Notes & Concordance",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/whirling_squares/notes.html",
+      "description": "Over the golden quadratic field \\mathbb{Q}(\\sqrt{5}) (geometor/divine), where \\phi = \\frac{1+\\sqrt{5}}{2} and \\phi^{-1} = \\phi - 1 = \\frac{\\sqrt{5}-1}{2}, Hambidge’s dissections embody three exact identities:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/_static/figures/fig_golden_gnomon_spiral.svg",
+      "image_alt": "Whirling-square golden gnomon and Euclid IV.10 golden triangle",
+      "labels": [
+        "whirling-squares-notes"
+      ]
+    },
+    "dynamic_symmetry/whirling_squares/summary": {
+      "id": "dynamic_symmetry/whirling_squares/summary",
+      "docname": "dynamic_symmetry/whirling_squares/summary",
+      "type": "summary",
+      "title": "The Root-Five Rectangle & The Whirling Squares — Summary",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/whirling_squares/summary.html",
+      "description": "Lesson I develops the primary dynamic harmonic shape derived from plant phyllotaxis—the \\sqrt{5} rectangle—and its constituent Golden Rectangle:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/_static/figures/fig_golden_gnomon_spiral.svg",
+      "image_alt": "Whirling-square golden gnomon and Euclid IV.10 golden triangle",
+      "labels": [
+        "whirling-squares-summary"
+      ]
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "section",
+      "title": "Glossary",
+      "url": "https://geometor.github.io/hambidge/glossary.html",
+      "description": "Magnitudes whose linear lengths are irrational with respect to one another (such as 1 and \\sqrt{2}, \\sqrt{3}, \\sqrt{5}) yet whose squares (quadrances) have exact integer ratios (1 : 2 : 3 : 4 : 5). Identified by Jay Hambidge (1919–1920)…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Glossary",
+      "labels": [
+        "glossary",
+        "term-commensurable-in-square",
+        "term-divergence-angle",
+        "term-dynamic-symmetry",
+        "term-equiangular-spiral",
+        "term-gnomon",
+        "term-parastichy",
+        "term-phyllotaxis",
+        "term-quadrance",
+        "term-reciprocal-rectangle",
+        "term-root-rectangle",
+        "term-spread",
+        "term-static-symmetry",
+        "term-whirling-square-rectangle"
+      ]
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Jay Hambidge",
+      "url": "https://geometor.github.io/hambidge/",
+      "description": "Jay Hambidge (1867–1924) rediscovered the proportional grammar of Dynamic Symmetry, showing how root rectangles (\\sqrt{2}, \\sqrt{3}, \\sqrt{4}, \\sqrt{5}), orthogonal reciprocals, and the rectangle of the whirling squares unite Greek vase…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Jay Hambidge Medallion"
+    },
+    "log/26.319-000000/index": {
+      "id": "log/26.319-000000/index",
+      "docname": "log/26.319-000000/index",
+      "type": "log",
+      "title": "Initialize hambidge (codex)",
+      "url": "https://geometor.github.io/hambidge/log/26.319-000000/",
+      "description": "Initialized geometor.hambidge (codex archetype) via clerk init: the theorist of design whose Dynamic Symmetry uncovered root rectangles, whirling squares, and commensurable area proportions in Greek art and phyllotaxis.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Initialize hambidge (codex)",
+      "facets": {
+        "author": "phiarchitect",
+        "date": "26.319-000000",
+        "tags": [
+          "init",
+          "codex"
+        ],
+        "categories": [
+          "initialization"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://geometor.github.io/hambidge/log/",
+      "description": "Chronological development and research log for geometor.hambidge.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Log"
+    },
+    "modules/api/src/geometor/hambidge/__main__/index": {
+      "id": "modules/api/src/geometor/hambidge/__main__/index",
+      "docname": "modules/api/src/geometor/hambidge/__main__/index",
+      "type": "article",
+      "title": "src.geometor.hambidge.__main__",
+      "url": "https://geometor.github.io/hambidge/modules/api/src/geometor/hambidge/__main__/",
+      "description": "Package entry point for python -m geometor.hambidge.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "src.geometor.hambidge.__main__"
+    },
+    "modules/api/src/geometor/hambidge/app/index": {
+      "id": "modules/api/src/geometor/hambidge/app/index",
+      "docname": "modules/api/src/geometor/hambidge/app/index",
+      "type": "article",
+      "title": "src.geometor.hambidge.app",
+      "url": "https://geometor.github.io/hambidge/modules/api/src/geometor/hambidge/app/",
+      "description": "Command-line interface for geometor.hambidge.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "src.geometor.hambidge.app"
+    },
+    "modules/api/src/geometor/hambidge/index": {
+      "id": "modules/api/src/geometor/hambidge/index",
+      "docname": "modules/api/src/geometor/hambidge/index",
+      "type": "article",
+      "title": "src.geometor.hambidge",
+      "url": "https://geometor.github.io/hambidge/modules/api/src/geometor/hambidge/",
+      "description": "Public package interface for geometor.hambidge.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "src.geometor.hambidge"
+    },
+    "modules/api/src/geometor/hambidge/model/index": {
+      "id": "modules/api/src/geometor/hambidge/model/index",
+      "docname": "modules/api/src/geometor/hambidge/model/index",
+      "type": "article",
+      "title": "src.geometor.hambidge.model",
+      "url": "https://geometor.github.io/hambidge/modules/api/src/geometor/hambidge/model/",
+      "description": "Exact symbolic geometry and algebraic foundations of Jay Hambidge’s Dynamic Symmetry.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "src.geometor.hambidge.model"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://geometor.github.io/hambidge/modules/",
+      "description": "API summary for geometor.hambidge:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Modules"
+    },
+    "people/church": {
+      "id": "people/church",
+      "docname": "people/church",
+      "type": "person",
+      "title": "Church",
+      "url": "https://geometor.github.io/hambidge/people/church.html",
+      "description": "Arthur Harry Church (1865 – 1937) — British Botanist & Morphological Illustrator (Oxford)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Church",
+      "facets": {
+        "death_year": "1937",
+        "death_year_sort": 1937,
+        "death_label": "1937",
+        "lifespan": "1865 – 1937"
+      },
+      "labels": [
+        "person-church"
+      ]
+    },
+    "people/euclid": {
+      "id": "people/euclid",
+      "docname": "people/euclid",
+      "type": "person",
+      "title": "Euclid",
+      "url": "https://geometor.github.io/hambidge/people/euclid.html",
+      "description": "Euclid of Alexandria (fl. c. 300 BC) — Alexandrian Greek Mathematician (Author of the Elements)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Euclid",
+      "facets": {
+        "death_year": "-300",
+        "death_year_sort": -300,
+        "death_label": "300 BC",
+        "lifespan": "fl. c. 300 BC",
+        "site_url": "https://geometor.github.io/euclid/",
+        "github_url": "https://github.com/geometor/euclid"
+      },
+      "labels": [
+        "person-euclid"
+      ]
+    },
+    "people/hambidge": {
+      "id": "people/hambidge",
+      "docname": "people/hambidge",
+      "type": "person",
+      "title": "Hambidge",
+      "url": "https://geometor.github.io/hambidge/people/hambidge.html",
+      "description": "Jay Hambidge (1867 – 1924) — Theorist of Design & Geometer of Dynamic Symmetry",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Hambidge",
+      "facets": {
+        "death_year": "1924",
+        "death_year_sort": 1924,
+        "death_label": "1924",
+        "lifespan": "1867 – 1924",
+        "site_url": "https://geometor.github.io/hambidge/",
+        "github_url": "https://github.com/geometor/hambidge"
+      },
+      "labels": [
+        "person-hambidge"
+      ]
+    },
+    "people/index": {
+      "id": "people/index",
+      "docname": "people/index",
+      "type": "section",
+      "title": "People",
+      "url": "https://geometor.github.io/hambidge/people/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "People",
+      "labels": [
+        "persons"
+      ]
+    },
+    "people/kepler": {
+      "id": "people/kepler",
+      "docname": "people/kepler",
+      "type": "person",
+      "title": "Kepler",
+      "url": "https://geometor.github.io/hambidge/people/kepler.html",
+      "description": "Johannes Kepler (1571 – 1630) — German Astronomer, Mathematician & Natural Philosopher",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Kepler",
+      "facets": {
+        "death_year": "1630",
+        "death_year_sort": 1630,
+        "death_label": "1630",
+        "lifespan": "1571 – 1630",
+        "site_url": "https://geometor.github.io/kepler/",
+        "github_url": "https://github.com/geometor/kepler"
+      },
+      "labels": [
+        "person-kepler"
+      ]
+    },
+    "people/phiarchitect": {
+      "id": "people/phiarchitect",
+      "docname": "people/phiarchitect",
+      "type": "person",
+      "title": "Phiarchitect",
+      "url": "https://geometor.github.io/hambidge/people/phiarchitect.html",
+      "description": "phi ARCHITECT (contemporary) — Founder of GEOMETOR & Digital Scriptorium Curator",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Phiarchitect",
+      "facets": {
+        "lifespan": "contemporary"
+      },
+      "labels": [
+        "person-phiarchitect"
+      ]
+    },
+    "people/plato": {
+      "id": "people/plato",
+      "docname": "people/plato",
+      "type": "person",
+      "title": "Plato",
+      "url": "https://geometor.github.io/hambidge/people/plato.html",
+      "description": "Plato (c. 428 – 348 BC) — Athenian Philosopher & Founder of the Academy",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Plato",
+      "facets": {
+        "death_year": "-348",
+        "death_year_sort": -348,
+        "death_label": "348 BC",
+        "lifespan": "c. 428 – 348 BC",
+        "site_url": "https://geometor.github.io/plato/",
+        "github_url": "https://github.com/geometor/plato"
+      },
+      "labels": [
+        "person-plato"
+      ]
+    },
+    "people/thompson": {
+      "id": "people/thompson",
+      "docname": "people/thompson",
+      "type": "person",
+      "title": "Thompson",
+      "url": "https://geometor.github.io/hambidge/people/thompson.html",
+      "description": "Sir D’Arcy Wentworth Thompson (1860 – 1948) — Scottish Mathematical Biologist & Classical Scholar (St Andrews)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Thompson",
+      "facets": {
+        "death_year": "1948",
+        "death_year_sort": 1948,
+        "death_label": "1948",
+        "lifespan": "1860 – 1948",
+        "site_url": "https://geometor.github.io/thompson/",
+        "github_url": "https://github.com/geometor/thompson"
+      },
+      "labels": [
+        "person-thompson"
+      ]
+    },
+    "todos/index": {
+      "id": "todos/index",
+      "docname": "todos/index",
+      "type": "article",
+      "title": "Todos",
+      "url": "https://geometor.github.io/hambidge/todos/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Todos"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "section",
+      "title": "Usage",
+      "url": "https://geometor.github.io/hambidge/usage/",
+      "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Usage",
+      "labels": [
+        "usage"
+      ]
+    }
+  },
+  "labels": {
+    "bibliography": "bibliography",
+    "cite-hambidge-1920-diagonal": "bibliography",
+    "cite-hambidge-1920-vase": "bibliography",
+    "cite-church-1904": "bibliography",
+    "cite-euclid-elements": "bibliography",
+    "cite-kepler-1611": "bibliography",
+    "cite-thompson-1917": "bibliography",
+    "connect": "connect",
+    "dynamic-symmetry-index": "dynamic_symmetry/index",
+    "dynamic_symmetry-index": "dynamic_symmetry/index",
+    "plant-phyllotaxis-en": "dynamic_symmetry/plant_phyllotaxis/index",
+    "hambidge-plant": "dynamic_symmetry/plant_phyllotaxis/index",
+    "plant-phyllotaxis-notes": "dynamic_symmetry/plant_phyllotaxis/notes",
+    "plant-phyllotaxis-summary": "dynamic_symmetry/plant_phyllotaxis/summary",
+    "root-rectangles-en": "dynamic_symmetry/root_rectangles/index",
+    "hambidge-root-rectangles": "dynamic_symmetry/root_rectangles/index",
+    "hambidge-reciprocals": "dynamic_symmetry/root_rectangles/index",
+    "root-rectangles-notes": "dynamic_symmetry/root_rectangles/notes",
+    "root-rectangles-summary": "dynamic_symmetry/root_rectangles/summary",
+    "static-and-dynamic-en": "dynamic_symmetry/static_and_dynamic/index",
+    "hambidge-foreword": "dynamic_symmetry/static_and_dynamic/index",
+    "static-and-dynamic-notes": "dynamic_symmetry/static_and_dynamic/notes",
+    "static-and-dynamic-summary": "dynamic_symmetry/static_and_dynamic/summary",
+    "whirling-squares-en": "dynamic_symmetry/whirling_squares/index",
+    "hambidge-root-five": "dynamic_symmetry/whirling_squares/index",
+    "hambidge-whirling-squares": "dynamic_symmetry/whirling_squares/index",
+    "whirling-squares-notes": "dynamic_symmetry/whirling_squares/notes",
+    "whirling-squares-summary": "dynamic_symmetry/whirling_squares/summary",
+    "glossary": "glossary",
+    "term-commensurable-in-square": "glossary",
+    "term-divergence-angle": "glossary",
+    "term-dynamic-symmetry": "glossary",
+    "term-equiangular-spiral": "glossary",
+    "term-gnomon": "glossary",
+    "term-parastichy": "glossary",
+    "term-phyllotaxis": "glossary",
+    "term-quadrance": "glossary",
+    "term-reciprocal-rectangle": "glossary",
+    "term-root-rectangle": "glossary",
+    "term-spread": "glossary",
+    "term-static-symmetry": "glossary",
+    "term-whirling-square-rectangle": "glossary",
+    "person-church": "people/church",
+    "person-euclid": "people/euclid",
+    "person-hambidge": "people/hambidge",
+    "persons": "people/index",
+    "person-kepler": "people/kepler",
+    "person-phiarchitect": "people/phiarchitect",
+    "person-plato": "people/plato",
+    "person-thompson": "people/thompson",
+    "usage": "usage/index"
+  }
+}
