@@ -17,25 +17,9 @@ Jay Hambidge
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/figures/fig_golden_gnomon_spiral.svg
-         :alt: Whirling-square golden gnomon spiral and Euclid IV.10 golden triangle
-         :target: dynamic_symmetry/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Yale University Press · 1919–1920 · 4 Parts · 3 Synchronized Tracks
-
-      **The Elements of Dynamic Symmetry** — Hambidge's landmark lessons from *The Diagonal* and *Dynamic Symmetry: The Greek Vase*, tracing the contrast between static and dynamic symmetry, sunflower phyllotaxis, the root-five and whirling-square rectangles, and area-commensurable partitioning.
-
-      .. container:: home-actions
-
-         * :doc:`Open Dynamic Symmetry → <dynamic_symmetry/index>`
-         * :doc:`Static & Dynamic Symmetry → <dynamic_symmetry/static_and_dynamic/index>`
-         * :doc:`The Whirling Squares → <dynamic_symmetry/whirling_squares/index>`
+.. card:: dynamic_symmetry/index
+   :layout: hero
+   :highlights: Static & Dynamic Symmetry <dynamic_symmetry/static_and_dynamic/index>, The Whirling Squares <dynamic_symmetry/whirling_squares/index>
 
 Key Features
 ------------
