@@ -23,24 +23,165 @@
       "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
       "image_alt": "About"
     },
-    "bibliography": {
-      "id": "bibliography",
-      "docname": "bibliography",
-      "type": "section",
-      "title": "Bibliography",
-      "url": "https://geometor.github.io/hambidge/bibliography.html",
+    "bibliography/church-1904": {
+      "id": "bibliography/church-1904",
+      "docname": "bibliography/church-1904",
+      "type": "reference",
+      "title": "On the Relation of Phyllotaxis to Mechanical Laws",
+      "url": "https://geometor.github.io/hambidge/bibliography/church-1904.html",
       "kicker": "GEOMETOR • hambidge",
-      "description": "Vol. I, Nos. 1–12 (Nov. 1919 – Oct. 1920), 232 pp., New Haven: Yale University Press, 1920.",
-      "description_source": "fallback",
+      "description": "Arthur Harry Church — On the Relation of Phyllotaxis to Mechanical Laws Parts I–III, 353 pp., 112 plates, London & Oxford: Williams & Norgate, 1904. Exhaustive botanical monograph with precision logarithmic…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "On the Relation of Phyllotaxis to Mechanical Laws",
+      "facets": {
+        "author": "Arthur Harry Church",
+        "year": "1904",
+        "year_sort": 1904,
+        "year_display": "1904"
+      },
+      "bib": {
+        "citation_key": "church_1904"
+      },
+      "labels": [
+        "cite-church-1904"
+      ]
+    },
+    "bibliography/euclid-elements": {
+      "id": "bibliography/euclid-elements",
+      "docname": "bibliography/euclid-elements",
+      "type": "reference",
+      "title": "The Thirteen Books of Euclid’s Elements",
+      "url": "https://geometor.github.io/hambidge/bibliography/euclid-elements.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Euclid of Alexandria — The Thirteen Books of Euclid’s Elements 3 vols., translated from the text of Heiberg with introduction and commentary by Sir Thomas L. Heath (2nd ed. rev.), Cambridge: at the University…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "The Thirteen Books of Euclid’s Elements",
+      "facets": {
+        "author": "Euclid of Alexandria",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1926"
+      },
+      "bib": {
+        "citation_key": "euclid_elements"
+      },
+      "labels": [
+        "cite-euclid-elements"
+      ]
+    },
+    "bibliography/hambidge-1920-diagonal": {
+      "id": "bibliography/hambidge-1920-diagonal",
+      "docname": "bibliography/hambidge-1920-diagonal",
+      "type": "reference",
+      "title": "The Diagonal: An Illustrated Monthly Magazine Devoted to the Explanation of the Rediscovered Principles of Symmetry and",
+      "url": "https://geometor.github.io/hambidge/bibliography/hambidge-1920-diagonal.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Jay Hambidge — The Diagonal: An Illustrated Monthly Magazine Devoted to the Explanation of the Rediscovered Principles of Symmetry and Proportion in Nature and to the Application of Them to Modern Art and Design…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "The Diagonal: An Illustrated Monthly Magazine Devoted to the Explanation of the Rediscovered Principles of Symmetry and",
+      "facets": {
+        "author": "Jay Hambidge",
+        "year": "1919",
+        "year_sort": 1919,
+        "year_display": "1919",
+        "edition_year": "1920"
+      },
+      "bib": {
+        "citation_key": "hambidge_1920_diagonal"
+      },
+      "labels": [
+        "cite-hambidge-1920-diagonal"
+      ]
+    },
+    "bibliography/hambidge-1920-vase": {
+      "id": "bibliography/hambidge-1920-vase",
+      "docname": "bibliography/hambidge-1920-vase",
+      "type": "reference",
+      "title": "Dynamic Symmetry: The Greek Vase",
+      "url": "https://geometor.github.io/hambidge/bibliography/hambidge-1920-vase.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Jay Hambidge — Dynamic Symmetry: The Greek Vase xvi + 161 pp., 16 plates, New Haven: Yale University Press, 1920. Hambidge’s foundational monograph demonstrating dynamic symmetry in classical Greek pottery…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Dynamic Symmetry: The Greek Vase",
+      "facets": {
+        "author": "Jay Hambidge",
+        "year": "1920",
+        "year_sort": 1920,
+        "year_display": "1920"
+      },
+      "bib": {
+        "citation_key": "hambidge_1920_vase"
+      },
+      "labels": [
+        "cite-hambidge-1920-vase"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/hambidge/bibliography/",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Works cited and referenced inside the original treatises (through 1924).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
-        "bibliography",
-        "cite-hambidge-1920-diagonal",
-        "cite-hambidge-1920-vase",
-        "cite-church-1904",
-        "cite-euclid-elements",
-        "cite-kepler-1611",
+        "bibliography"
+      ]
+    },
+    "bibliography/kepler-1611": {
+      "id": "bibliography/kepler-1611",
+      "docname": "bibliography/kepler-1611",
+      "type": "reference",
+      "title": "Strena seu de Nive Sexangula (A New Year’s Gift of Hexagonal Snow)",
+      "url": "https://geometor.github.io/hambidge/bibliography/kepler-1611.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Johannes Kepler — Strena seu de Nive Sexangula (A New Year’s Gift of Hexagonal Snow) 24 pp., Frankfurt am Main: Gottfried Tampach, 1611. Celebrated treatise linking hexagonal snow crystallization, bee’s cell…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Strena seu de Nive Sexangula (A New Year’s Gift of Hexagonal Snow)",
+      "facets": {
+        "author": "Johannes Kepler",
+        "year": "1611",
+        "year_sort": 1611,
+        "year_display": "1611"
+      },
+      "bib": {
+        "citation_key": "kepler_1611"
+      },
+      "labels": [
+        "cite-kepler-1611"
+      ]
+    },
+    "bibliography/thompson-1917": {
+      "id": "bibliography/thompson-1917",
+      "docname": "bibliography/thompson-1917",
+      "type": "reference",
+      "title": "On Growth and Form",
+      "url": "https://geometor.github.io/hambidge/bibliography/thompson-1917.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Sir D’Arcy Wentworth Thompson — On Growth and Form xv + 793 pp., 408 figs., Cambridge: at the University Press, 1917. Landmark synthesis of mathematical morphology, surface tension, logarithmic spirals, Hero’s…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "On Growth and Form",
+      "facets": {
+        "author": "Sir D’Arcy Wentworth Thompson",
+        "year": "1917",
+        "year_sort": 1917,
+        "year_display": "1917"
+      },
+      "bib": {
+        "citation_key": "thompson_1917"
+      },
+      "labels": [
         "cite-thompson-1917"
       ]
     },
@@ -703,13 +844,13 @@
     }
   },
   "labels": {
-    "bibliography": "bibliography",
-    "cite-hambidge-1920-diagonal": "bibliography",
-    "cite-hambidge-1920-vase": "bibliography",
-    "cite-church-1904": "bibliography",
-    "cite-euclid-elements": "bibliography",
-    "cite-kepler-1611": "bibliography",
-    "cite-thompson-1917": "bibliography",
+    "cite-church-1904": "bibliography/church-1904",
+    "cite-euclid-elements": "bibliography/euclid-elements",
+    "cite-hambidge-1920-diagonal": "bibliography/hambidge-1920-diagonal",
+    "cite-hambidge-1920-vase": "bibliography/hambidge-1920-vase",
+    "bibliography": "bibliography/index",
+    "cite-kepler-1611": "bibliography/kepler-1611",
+    "cite-thompson-1917": "bibliography/thompson-1917",
     "connect": "connect",
     "dynamic-symmetry-index": "dynamic_symmetry/index",
     "dynamic_symmetry-index": "dynamic_symmetry/index",

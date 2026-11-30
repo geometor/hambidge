@@ -54,7 +54,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <people/index>` — Profiles of Jay Hambidge, Arthur Harry Church, Euclid, Kepler, and D'Arcy Thompson
-      * :doc:`Bibliography <bibliography>` — Primary Yale University Press editions and classical geometric sources
+      * :doc:`Bibliography </bibliography/index>` — Primary Yale University Press editions and classical geometric sources
       * :doc:`Glossary <glossary>` — Core terms of dynamic symmetry, reciprocals, gnomons, and commensurability in square
 
    .. container:: home-col
@@ -70,7 +70,7 @@ Reference & Project
 
    dynamic_symmetry/index
    people/index
-   bibliography
+   bibliography/index
    glossary
    about/index
    usage/index
