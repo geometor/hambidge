@@ -9,6 +9,9 @@
 :author: Jay Hambidge
 :year: 1920
 :excerpt: Jay Hambidge's foundational recovery of Dynamic Symmetry, root rectangles (√1 to √5), reciprocal diagonals, and the rectangle of the whirling squares in Greek design and phyllotaxis.
+:kicker: Yale University Press · 1919–1920 · 4 Parts · 3 Synchronized Tracks
+:description: Hambidge's landmark lessons from The Diagonal and Dynamic Symmetry: The Greek Vase, tracing the contrast between static.
+:card_image: _static/figures/fig_golden_gnomon_spiral.svg
 
 .. _dynamic-symmetry-index:
 .. _dynamic_symmetry-index:
