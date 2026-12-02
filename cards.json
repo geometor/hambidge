@@ -816,6 +816,21 @@
         "person-thompson"
       ]
     },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/hambidge/sources/",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "The Elements of Dynamic Symmetry is transcribed directly from Public Domain archival scans indexed in resources/dynamic_symmetry/, preserving original pagination and figure provenance without relying on raw OCR.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
     "todos/index": {
       "id": "todos/index",
       "docname": "todos/index",
@@ -894,6 +909,7 @@
     "person-phiarchitect": "people/phiarchitect",
     "person-plato": "people/plato",
     "person-thompson": "people/thompson",
+    "sources": "sources/index",
     "usage": "usage/index"
   }
 }

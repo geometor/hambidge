@@ -70,6 +70,7 @@ Reference & Project
 
    dynamic_symmetry/index
    people/index
+   sources/index
    bibliography/index
    glossary
    about/index
