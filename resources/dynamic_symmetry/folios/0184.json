@@ -1,0 +1,30 @@
+{
+  "folio": "0184",
+  "printed_page": "135",
+  "section": "ch_11",
+  "sections_present": [
+    "ch_11"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0184.g1",
+      "file": "0184.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        435,
+        540,
+        548,
+        1440
+      ],
+      "figure_number": "Fig. 14",
+      "label": "Fig. 14. Lekythos G. R. 540, Metropolitan Museum, New York.",
+      "caption": "Fig. 14. Lekythos G. R. 540, Metropolitan Museum, New York. (Measured and drawn by the Museum Staff.)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

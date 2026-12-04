@@ -1,0 +1,31 @@
+{
+  "folio": "0070",
+  "printed_page": "49",
+  "section": "ch_04",
+  "sections_present": [
+    "ch_04"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0070.g1",
+      "file": "0070.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        268,
+        172,
+        928,
+        1087
+      ],
+      "figure_number": "9",
+      "label": "Fig. 9. Drawing by Dr. L. D. Caskey of the Pyxis in the Boston Museum of Fine Arts",
+      "caption": "Fig. 9. Drawing by Dr. L. D. Caskey of the Pyxis in the Boston Museum of Fine Arts.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

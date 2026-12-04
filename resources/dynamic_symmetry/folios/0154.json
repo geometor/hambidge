@@ -1,0 +1,36 @@
+{
+  "folio": "0154",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "page": "111",
+  "section": "ch_09",
+  "role": "body",
+  "kind": "body",
+  "skip": false,
+  "running_header": "DYNAMIC SYMMETRY",
+  "language": "en",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0154.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [184, 183, 1082, 621],
+      "size": [1082, 621],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Fig. 14. Skyphos 06.1079, Metropolitan Museum, New York."
+    },
+    {
+      "id": "g2",
+      "file": "0154.g2.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [161, 1168, 1096, 626],
+      "size": [1096, 626],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Fig. 15. Boston Skyphos 10.176."
+    }
+  ]
+}

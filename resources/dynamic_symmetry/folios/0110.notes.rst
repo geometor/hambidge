@@ -1,0 +1,7 @@
+Folio 0110 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed p. 77 (running header ``DYNAMIC SYMMETRY``).
+- **Continuity**: Opens mid-sentence continuing from p. 76 (``in a pyxis 92.108 in the Boston Museum.``); ends mid-sentence continuing to p. 78 (``...Fig. 5, has an overall``).
+- **Caption typography**: Printed labels ``Fig. 3a.`` and ``Fig. 3b.`` set ``a`` and ``b`` in italics above the shared centered two-line caption ``R. F. Pyxis in the Boston Museum. / (Measured, drawn and analyzed by L. D. Caskey.)``.
+- **Graphics**: Two side-by-side black-on-white line diagrams cropped separately: ``0110.g1.png`` (Fig. 3a, elevation analysis of R. F. Pyxis 92.108) and ``0110.g2.png`` (Fig. 3b, Caskey's area-subdivision key showing ``1.191``, ``.382``, ``.809``, ``.2236``, ``S``, ``W``, and :math:`\sqrt{5}`).

@@ -1,0 +1,39 @@
+:folio: 0204
+:page: 155
+:section: notes
+:title: III. The Fibonacci Series
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+III. THE FIBONACCI SERIES.
+--------------------------
+
+Foremost among mathematicians of his time was Leonardo Pisano (also known as Fibonacci), who flourished in the early part of the thirteenth century. His greatest work is Liber abbaci “a Leonardo filio Bonacci compositus, anno 1202 et correctus ab eodem anno 1228.” It was first printed in 1857.\ [#f0204_1]_
+
+Among miscellaneous arithmetical problems of the twelfth section is one entitled “How many pairs of rabbits can be produced from a single pair in a year.”\ [#f0204_2]_ It is supposed (1) that every month each pair begets a new pair which, from the second month on, becomes productive; and (2) that deaths do not occur. From these data it is found that the number of pairs in successive months would be as follows:
+
+.. math::
+
+   \text{(3)} \qquad 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377.
+
+These numbers follow the law that every term after the second is equal to the sum of the two preceding and form, according to Cantor, the first known recurring series in a mathematical work. The doubtful accuracy of this latter statement has been pointed out by Günther.\ [#f0204_3]_
+
+The series (3) was well known to Kepler, who discusses and connects it with golden section and growth, in a passage of his “*De nive sexangula*,” 1611.\ [#f0204_4]_ Commentaries of Girard and Simson, and the relation of the series to a certain continued fraction, have been noted above. But the literature of the subject is very extensive and reaches out in a number of directions. In what follows :math:`u_n` will be regarded as the :math:`(n + 1)`\ st term of what we shall call the Fibonacci series (1); so that :math:`u_0 = 0, u_1 = u_2 = 1, u_3 = 2, \ldots` For reasons which shall appear later the names Lamé series, and Braun or Schimper-Braun series, have been also employed in this connection. Girard observed, *l. c.*, that the three numbers :math:`u_n, u_{n+1}, u_{n+1}`\ [#f0204_5]_ may be regarded as corresponding to lengths which form an isosceles triangle of which the angle at the vertex is very nearly equal to the angle at the center of the regular pentagon.
+
+The relation :math:`u_{n-1}u_{n+1} - u_n^2 = (-1)^n` was stated in 1753 by Simson (*l. c.*). It was to this relation, and hence to the Fibonacci series that Schlegel\ [#f0204_6]_ was led when he sought to generalize the well-known geometrical paradox of dividing a square :math:`8 \times 8` into four parts which fitted together form a rectangle :math:`5 \times 13`.\ [#f0204_7]_ Catalan found (1879) the more general relation\ [#f0204_8]_ :math:`u_{n+1-p}u_{n+1+p} - u_{n+1}^2 = (-1)^{n-p}(u_p)^2`, from which may be derived :math:`u_{n+1}^2 + u_n^2 = u_{2n+1}` first given, along with
+
+.. [#f0204_1] Il liber Abbaci di Leonardo Pisano pubblicato da Baldassare Boncompagni, Roma, MDCCCLVII. For an analysis of this work see M. Cantor, *Vorlesungen über Geschichte der Mathematik*, Band II, 3. Auflage, Leipzig, Teubner, 1900, pp. 5–35.
+
+.. [#f0204_2] Pages 283–284.
+
+.. [#f0204_3] S. Günther, *Geschichte der Mathematik*, 1. Teil, Leipzig, Göschen, 1908, p. 137.
+
+.. [#f0204_4] J. Kepler, *Opera*, ed. Frisch, tome 7, pp. 722–3. After discussions of the form of the bees’ cells and of the rhombo-dodecahedral form of the seeds of the pomegranate (caused by equalizing pressure) he turns to the structure of flowers whose peculiarities, especially in connection with quincuncial arrangement he looks upon as an emanation of sense of form, and feeling for beauty, from the soul of the plant. He then “unfolds some other reflections” on two regular solids the dodecagon and icosahedron “the former of which is made up entirely of pentagons, the latter of triangles arranged in pentagonal form. The structure of these solids in a form so strikingly pentagonal could not come to pass apart from that proportion which geometers to-day pronounce divine.” In discussing this divine proportion he arrives at the series of numbers 1, 1, 2, 3, 5, 8, 13, 21 and concludes: “For we will always have as 5 is to 8 so is 8 to 13, practically, and as 8 is to 13, so is 13 to 21 almost. I think that the seminal faculty is developed in a way analogous to this proportion which perpetuates itself, and so in the flower is displayed a pentagonal standard, so to speak. I let pass all other considerations which might be adduced by the most delightful study to establish this truth.”
+
+.. [#f0204_5] There is a typographical error (13 for 21) in Girard’s discussion in this connection.
+
+.. [#f0204_6] V. Schlegel, “Verallgemeinerung eines geometrischen Paradoxons,” *Zeitschrift für Mathematik und Physik*, 24. Jahrgang, 1879, pp. 123–128.
+
+.. [#f0204_7] This paradox was given at least as early as 1868 in *Zeitschrift für Mathematik und Physik*, Vol. 13, p. 162. *Cf.* W. W. R. Ball, *Mathematical Recreations and Essays*, 5th edition, London, Macmillan, 1911, p. 53; and E. B. Escott, “Geometric Puzzles,” *Open Court Magazine*, vol. 21, 1907, pp. 502–5.
+
+.. [#f0204_8] E. Catalan, *Mélanges Mathématiques*, tome 2, [Liège, 1887], p. 319.

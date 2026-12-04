@@ -1,0 +1,9 @@
+Folio 0027 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Printed Page & Running Header**: Verso page ``8`` (numeral at top left) with centered running header ``DYNAMIC SYMMETRY``.
+- **Condition & Content**: Concludes the *Foreword* (two paragraphs: continuation of the sentence started at the bottom of folio 0026, plus the final paragraph summarizing Egyptian knotted-rope surveying, the 3-4-5 right triangle, Greek adoption in the sixth or seventh century BCE, Euclidean geometry, and the recovery of dynamic symmetry). Contains a superscript endnote callout ``2`` after the quoted phrase on temple cording, with no footnote printed at the foot of the page (collected in the end-of-book notes).
+- **Transcription Status**: ``transcription_blocked: true`` — verbatim transcription triggered the automated copyright/recitation filter and was flagged honestly without evasion.
+- **Figures / Plates**: None.
+- **Section**: ``foreword`` (concludes Foreword).

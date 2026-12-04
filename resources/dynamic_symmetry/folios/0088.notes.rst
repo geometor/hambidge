@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``61``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Chapter V (``ch_05``).
+- **Cross-folio continuity:** Opens mid-sentence (``HL.`` continuing from folio ``0087`` / p. 60) and ends mid-sentence (``on either end of the`` continuing onto folio ``0089`` / p. 62).
+- **Orthography & typography:** De-hyphenated intra-page line break (``rec-tangle``) while preserving compound ``root-three`` broken at line end.
+- **Figures:**
+  - ``0088.g1.png`` (``Fig. 2.``, bbox ``[376, 170, 1139, 1428]``): elevation drawing of Boston Museum Nolan Amphora ``01.8109`` including outer vertex labels ``A``, ``D``, ``B``, ``J``, ``I``, and bottom label ``H`` cleanly above the printed caption.

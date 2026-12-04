@@ -1,0 +1,28 @@
+:folio: 0098
+:page: 69
+:section: ch_06
+:kind: body
+:role: body
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0098.g1.png
+   :alt: Drawing of the Boston Kantharos with Handles Corrected
+   :caption: Fig. 9. Drawing of the Boston Kantharos with Handles Corrected.
+   :class: archival-plate
+
+and is the reciprocal of 2.927. This ratio is compound and consists of two rectangles, as 1.118 plus 1.809. It is now clear that this overlap area consists of a double root-five rectangle and a square plus two whirling square rectangles. The ratio 1.809 is one of the basic shapes of the pentagonal form and consists of a square plus a whirling square rectangle divided by two.
+
+Again, this “overlap” area may be considered as 1.618 plus 1.309, *i. e.*, a whirling square rectangle plus a square and two reciprocals of such a shape, .618 divided by two equalling .309.
+
+.. picture:: 0098.g2.png
+   :alt: Subdivision diagram of ratio 2.927 into square (1.), two whirling square rectangles (.309), and two root-five rectangles (1.118)
+   :caption: Fig. 10.
+   :class: archival-plate
+
+.. picture:: 0098.g3.png
+   :alt: Subdivision diagram of ratio 2.927 into square (1.), whirling square rectangle (.618), square (1.), and two whirling square rectangles (.309)
+   :caption: Fig. 11.
+   :class: archival-plate
+
+The area of the elevation of Kalpis G. R. 591, Fig. 12, Metropolitan Museum, New York, is composed of two root-five rectangles, of which AB is one. The width of the lip is fixed by the point F, the intersection of a side of the square BC with the diagonal ED of the root-five shape. By construction the area FD is a root-five rectangle, while AF is composed of two 1.382 shapes or the ratio 2.764 in

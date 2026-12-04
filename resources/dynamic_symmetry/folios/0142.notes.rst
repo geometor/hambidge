@@ -1,0 +1,11 @@
+Folio 0142 (Page 101) — Diplomatic Notes
+========================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: ``DYNAMIC SYMMETRY`` (top center) — ``101`` (top right); omitted from ``0142.rst`` body.
+- **Section**: ``ch_08`` (Chapter Eight: Further Analyses of Vase Forms).
+- **Graphics**: ``0142.g1.png`` — composite 2x3 six-panel geometric diagram labeled ``Fig. 20.`` (internal sub-diagrams numbered ``1``–``6`` with fractional ratio annotations ``.118``, ``.764``, ``1.000``, ``.309``, ``.382``, ``.691``, ``.191`` and root-five / ``WS`` / ``S`` area markers), cropped tightly to ``bbox: [196, 464, 1056, 738]``.
+- **Typography**:
+  - Preserved italic ``*i. e.*,`` with internal space, exact sub-figure punctuation (``Fig. 1 shows``, ``Fig. 2. EC``, ``Fig. 6 is``), and original comma splice in ``Fig. 5. The construction for the lip angle of the kalpis, AB and DC are .309 shapes.``.
+  - Intra-page hyphenated break ``com- / posing`` joined silently.
+- **Continuity**: Opens continuing ``cen- / ter`` from Folio ``0139`` (p. 100) across the tipped-in plate leaf (Folios ``0140``–``0141``); ends mid-sentence (``Especially is this``), continuing on Folio ``0143`` (p. 102).

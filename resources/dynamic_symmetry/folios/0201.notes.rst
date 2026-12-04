@@ -1,0 +1,17 @@
+:folio: 0201
+:page: 152
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Philological & Archival Audit — Folio 0201 (p. 152)
+===================================================
+
+- **Witness**: Internet Archive ``ia:dynamicsymmetryg00hamb`` (1600×2524 px, ``white_point: [247, 247, 247]``).
+- **Section**: Notes — opens Part **II. GOLDEN SECTION.** of Note V (R. C. Archibald, verso page 152; running header ``DYNAMIC SYMMETRY``).
+- **Typography & Printed Forms Preserved Verbatim**:
+  - Footnote 2 prints a slightly damaged/dropped letter in ``kritischen`` (resembling ``krjtischen``), silently normalized to ``kritischen``.
+  - Footnote 6 preserves printed ``que ciaseum studioso`` (sic for *ove ciascun*), ``matematice``, and ``Göttingern`` (sic for *Göttingen*).
+  - Footnote 7 preserves printed ``qust’ opera``, ``naturalistic`` (sic for *naturalisti*), and series superscript ``13\ :sup:`4` ``.
+  - Footnotes 1–7 are scoped as ``[#f0201_1]`` through ``[#f0201_7]``.
+- **Figure Inventory**: None (pure prose and footnotes).

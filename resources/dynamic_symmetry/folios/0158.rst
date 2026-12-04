@@ -1,0 +1,12 @@
+:folio: 0158
+:page: unnumbered
+:section: ch_10
+:role: plate
+:kind: plate
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0158.g1.png
+   :alt: Halftone museum photograph of a black-figured eye kylix in the Museum of Fine Arts, Boston, rotated upright from landscape plate orientation
+   :caption: A BLACK-FIGURED EYE KYLIX, MUSEUM OF FINE ARTS, BOSTON — A theme in whirling-square rectangles with a root-five bowl
+   :class: museum-plate

@@ -1,0 +1,12 @@
+Folio 0157 (Page 114) — Diplomatic Notes
+========================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: Unnumbered chapter-opening page (verso, p. 114 by sequence); no running header printed.
+- **Section**: ``ch_10`` — opens ``CHAPTER TEN: KYLIKES``.
+- **Graphics**: None (``graphics: []``).
+- **Typography**:
+  - Decorative five-line drop-cap ``T`` followed by small-caps ``HE``, normalized in prose to ``The``.
+  - Intra-page hyphenated breaks (``pro- / portional``, ``han- / dles``, ``com- / pound``) joined silently; preserved original punctuation (``the two, comparatively, heavy handles``).
+  - Stray specks near ``details to`` and ``root-two rectangle`` ignored.
+- **Continuity**: Opens Chapter Ten cleanly; followed by tipped-in photographic plate of the Boston eye kylix (Folios ``0158``–``0159``) before text resumes on Folio ``0160`` (p. 115).

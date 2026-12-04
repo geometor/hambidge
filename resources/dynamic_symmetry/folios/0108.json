@@ -1,0 +1,24 @@
+{
+  "folio": "0108",
+  "page": "",
+  "section": "ch_07",
+  "role": "plate",
+  "skip": false,
+  "running_header": "",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0108.g1.png",
+      "svg_file": "",
+      "type": "plate",
+      "kind": "plate",
+      "bbox": [103, 434, 1313, 1195],
+      "caption": "A LARGE STAMNOS, METROPOLITAN MUSEUM, NEW YORK — A vase showing unusual design power",
+      "alt": "A Large Stamnos, Metropolitan Museum, New York",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+.. figure:: 0176.g1.png
+   :alt: A Black Glaze Oinochoe from the Stoddard Collection at Yale. A theme in square and root-five.
+   :class: museum-plate
+
+   A BLACK GLAZE OINOCHOE FROM THE STODDARD COLLECTION AT YALE. A theme in square and root-five.

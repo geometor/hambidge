@@ -1,0 +1,6 @@
+Folio 0009 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Condition & Content**: Blank verso of the half-title leaf; paper shows vertical rippling and border darkening.
+- **Role**: ``blank`` (skipped in codex assembly).

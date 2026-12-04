@@ -1,0 +1,20 @@
+:folio: 0107
+:page: 76
+:section: ch_07
+:kind: body
+:role: body
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+is the width of lip and foot. The area AG is .236. This fraction is the reciprocal of 4.236, *i. e.*, a root-five rectangle plus two squares, 2.236 plus two. The area EF is composed of the two squares. AE and FG are together equal to a root-five rectangle. IP is a whirling square rectangle and the construction for the width of the bowl is shown at the point O in the whirling square rectangle IN.
+
+This vase and the root-two themed oinochoe of Chapter IV are the only bronze examples of Greek design used in this book. The percentage of error is much smaller in the bronzes than in the pottery. In this example the error is astonishingly small.
+
+.. picture:: 0107.g1.png
+   :alt: Large Stamnos 10.210.15 in the Metropolitan Museum (measured and drawn by the Museum Staff)
+   :caption: Fig. 2. Large Stamnos 10.210.15 in the Metropolitan Museum. (Measured and drawn by the Museum Staff.)
+   :class: archival-plate
+
+A beautiful large stamnos, 10.210.15, Metropolitan Museum, New York, Fig. 2, has a ratio of 1.1826. This is a shape which is not uncommon. It is a compound form of two elements, each of which is .5913, this ratio being the reciprocal of 1.691. AB is a square, the side of which is equal to half the overall shape. BC is a square and CD is a root-five rectangle. AE is a root-five rectangle. The relation of the details of the foot to the whirling square rectangle in AE is apparent. The square CG is divided into the root-five GH and the whirling square rectangle CI. KD is a whirling square rectangle in the square JD. In the double whirling square rectangle CL the sides of the two squares ML produced through K determine the whirling square rectangle in the square JD. This line fixes the width of the bowl.
+
+The area .382 plus two whirling square rectangles (.809), that is, 1.191, is found

@@ -1,0 +1,9 @@
+plus two squares. The coordination of detail to the whole shape is entirely by diagonals of square and root-two.
+
+An early black-figured dinos, 13.205 in the Boston Museum, Fig. 5, is a static example. The curve of this vase, however, is interesting because it shows clearly what, in the writer's opinion, was the Greek method of relating curves to the straight line and area proportion in a work of art. The dinos area is four squares high and five wide. The width of the lip is fixed by the point D, the
+
+.. figure:: 0173.g1.png
+   :alt: Fig. 4. Lekythos 06.1021.125, Metropolitan Museum, New York.
+   :class: archival-plate
+
+   Fig. 4. Lekythos 06.1021.125, Metropolitan Museum, New York. (Measured and drawn by the Museum Staff.)

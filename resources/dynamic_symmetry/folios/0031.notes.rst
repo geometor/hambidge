@@ -1,0 +1,12 @@
+Folio 0031 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Printed Page & Running Header**: Verso page ``12`` (numeral at top left) with centered running header ``DYNAMIC SYMMETRY``.
+- **Condition & Content**: Continues mid-sentence from folio 0030 (``The early / Greeks...``). Contains four geometric line diagrams (Figs. 3–6) interleaved with explanatory prose demonstrating the conversion of the logarithmic shell spiral into an inscribed sequence of similar right triangles. A vertical paper tear repaired with translucent tape extends from the bottom margin upward to the numeral ``6`` in ``Fig. 6.`` without obscuring the diagram itself.
+- **Figures / Plates**:
+  - ``0031.g1.png`` — ``Fig. 3.`` Right triangle with altitude ``B`` dividing the hypotenuse into segments ``A`` and ``C`` (``kind: diagram``, ``publish_png: true``, ``invert_png: true``), ``bbox [601, 380, 1167, 652]``.
+  - ``0031.g2.png`` — ``Fig. 4.`` Logarithmic spiral with three radii vectors from the pole (``kind: diagram``, ``publish_png: true``, ``invert_png: true``), ``bbox [708, 853, 1068, 1105]``.
+  - ``0031.g3.png`` — ``Fig. 5.`` Inscribed right triangle ``ACB`` on the logarithmic spiral with pole ``O`` (``kind: diagram``, ``publish_png: true``, ``invert_png: true``), ``bbox [700, 1261, 1079, 1508]``.
+  - ``0031.g4.png`` — ``Fig. 6.`` Continued right-angle spiral inside the logarithmic curve forming triangles ``ACB`` and ``DBC`` with labeled vertices ``A, B, C, D, E, F`` (``kind: diagram``, ``publish_png: true``, ``invert_png: true``), ``bbox [697, 1778, 1084, 2024]``.
+- **Section**: ``ch_01`` (Chapter One).

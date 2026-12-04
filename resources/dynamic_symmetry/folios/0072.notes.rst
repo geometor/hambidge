@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** Unnumbered tipped-in plate leaf facing p. 50 (``ch_04``).
+- **Role:** Full-page museum photographic plate (``plate``) with three-line caption only.
+- **Figures:**
+  - ``0072.g1.png`` (bbox ``[81, 157, 1416, 1851]``, ``kind: "plate"``, ``publish_png: true``, ``invert_png: false``): halftone photograph of the white-ground pyxis in the Metropolitan Museum of Art, New York, cropped tightly outside its ruled border frame and excluding the printed caption below.

@@ -1,0 +1,17 @@
+:folio: 0138
+:page: 99
+:section: ch_08
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0138.g1.png
+   :alt: Analytical geometric line diagram of a psykter in the Boston Museum, showing 1.2764 shape, whirling square rectangles AB, CD, and AE, 3.618 shape CF, and square AF
+   :caption: Fig. 17. Psykter in the Boston Museum. (Measured, drawn and analyzed by L. D. Caskey.)
+   :class: archival-plate
+
+A psykter in the Boston Museum, Fig. 17, has a 1.2764 shape. (See kalpis in this chapter.) The fraction .2764 is the reciprocal of 3.618. In Dr. Caskey's analysis AB and CD are whirling square rectangles. AE is also one and CF is the 3.618 and AF a square.
+
+.. picture:: 0138.g2.png
+   :alt: Analytical geometric line diagram of black-figured kalpis 06.1021.69 in the Metropolitan Museum, New York, showing containing rectangle and internal diagonals
+   :caption: Fig. 18. Black-figured Kalpis 06.1021.69 in the Metropolitan Museum, New York. (Measured and drawn by the Museum Staff.)
+   :class: archival-plate

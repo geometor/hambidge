@@ -1,0 +1,24 @@
+{
+  "folio": "0114",
+  "page": "81",
+  "section": "ch_07",
+  "role": "body",
+  "skip": false,
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0114.g1.png",
+      "svg_file": "",
+      "type": "diagram",
+      "kind": "diagram",
+      "bbox": [364, 744, 769, 1242],
+      "caption": "Fig. 7. Nolan Amphora 12.236.2 Metropolitan Museum, New York. (Measured and drawn by the Museum Staff.)",
+      "alt": "Nolan Amphora 12.236.2 Metropolitan Museum, New York (measured and drawn by the Museum Staff)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

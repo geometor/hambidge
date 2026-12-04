@@ -1,0 +1,7 @@
+Folio 0107 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed p. 76 (running header ``DYNAMIC SYMMETRY``).
+- **Continuity**: Opens mid-sentence continuing from p. 75 (``is the width of lip and foot.``); ends mid-sentence continuing to p. 77 (``...that is, 1.191, is found``).
+- **Line-break de-hyphenation**: ``ap-parent`` -> ``apparent``.
+- **Graphics**: One black-on-white line diagram cropped: ``0107.g1.png`` (Fig. 2, Large Stamnos 10.210.15 in the Metropolitan Museum; measured and drawn by the Museum Staff).

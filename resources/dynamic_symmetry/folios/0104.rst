@@ -1,0 +1,12 @@
+:folio: 0104
+:page:
+:section: ch_07
+:kind: plate
+:role: plate
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0104.g1.png
+   :alt: Large Bronze Hydria, Metropolitan Museum, New York
+   :caption: LARGE BRONZE HYDRIA, METROPOLITAN MUSEUM, NEW YORK — One of the most carefully worked designs in existence
+   :class: museum-plate

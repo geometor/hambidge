@@ -1,0 +1,24 @@
+{
+  "folio": "0101",
+  "page": "72",
+  "section": "ch_06",
+  "role": "body",
+  "skip": false,
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0101.g1.png",
+      "svg_file": "",
+      "type": "diagram",
+      "kind": "diagram",
+      "bbox": [446, 1048, 932, 1008],
+      "caption": "Fig. 14.",
+      "alt": "Geometric analysis diagram of Kalpis 91.224 in the Boston Museum",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

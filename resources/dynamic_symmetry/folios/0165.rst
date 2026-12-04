@@ -1,0 +1,19 @@
+.. figure:: 0165.g1.png
+   :alt: Fig. 8. Black-figured Kylix 06.1097, Metropolitan Museum, New York.
+   :class: archival-plate
+
+   Fig. 8. Black-figured Kylix 06.1097, Metropolitan Museum, New York. (Measured and drawn by the Museum Staff.)
+
+Ring-foot Kylix 01.8089, Museum of Fine Arts, Boston, Figs. 9\ *a* and 9\ *b*. Overall ratio 3.854, bowl, 2.854. Three whirling square rectangle reciprocals, .618, multiplied by three, equal 1.854, a common shape in Greek design, especially among the skyphoi. The ratios 3.854 and 2.854 are apparent. In one case it is 1.854 plus two squares, the other 1.854 plus one square.
+
+.. figure:: 0165.g2.png
+   :alt: Fig. 9a. Boston Kylix 01.8089.
+   :class: archival-plate
+
+   Fig. 9\ *a*.
+
+.. figure:: 0165.g3.png
+   :alt: Fig. 9b. Boston Kylix 01.8089.
+   :class: archival-plate
+
+   Fig. 9\ *b*. Boston Kylix 01.8089. (Measured, drawn and analyzed by L. D. Caskey.)

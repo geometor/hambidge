@@ -1,0 +1,8 @@
+Folio 0043 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 24, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter Two (``ch_02``).
+- **Typography**: Original comma after ``CD,`` in ``and CD, furnishes the side`` preserved verbatim. Faint reader pencil annotations beneath ``Fig. 11a.`` (``w``) and right of ``Fig. 11b.`` (``<5``) are ignored in transcription.
+- **Diagrams**: Three line diagrams cropped cleanly: ``0043.g1.png`` (Fig. 10, preserving top labels ``K``, ``B``, ``D``, ``F``, ``H``, ``J``, side/bottom labels ``A``, ``C``, ``E``, ``G``, ``I``, and all five bottom dimension bars ``√1`` through ``√5``), ``0043.g2.png`` (Fig. 11a), and ``0043.g3.png`` (Fig. 11b).
+- **Continuity**: Opens mid-word with ``fourth`` continuing ``one-`` from folio 0042 (p. 23); ends mid-sentence (``rectangle is``), continuing at the top of folio 0044 (p. 25).

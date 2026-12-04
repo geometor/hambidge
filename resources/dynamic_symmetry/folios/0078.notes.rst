@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** Unnumbered tipped-in plate leaf facing p. 54 (``ch_04``).
+- **Role:** Full-page museum photographic plate (``plate``) with three-line landscape caption only.
+- **Orientation:** Printed rotated 90 degrees counter-clockwise on the portrait leaf; ``0078.g1.png`` is cropped from source bbox ``[194, 319, 1247, 2153]`` and rotated 90 degrees clockwise to present the kylix upright in landscape orientation.
+- **Figures:**
+  - ``0078.g1.png`` (bbox ``[194, 319, 1247, 2153]``, rotated 90° clockwise, ``kind: "plate"``, ``publish_png: true``, ``invert_png: false``): halftone photograph of the early black-figured kylix (Tleson Painter) in the Boston Museum of Fine Arts, excluding the printed caption at right.

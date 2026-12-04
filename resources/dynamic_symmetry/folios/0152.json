@@ -1,0 +1,36 @@
+{
+  "folio": "0152",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "page": "109",
+  "section": "ch_09",
+  "role": "body",
+  "kind": "body",
+  "skip": false,
+  "running_header": "DYNAMIC SYMMETRY",
+  "language": "en",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0152.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [114, 191, 1226, 673],
+      "size": [1226, 673],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Fig. 10. Boston Skyphos 13.186."
+    },
+    {
+      "id": "g2",
+      "file": "0152.g2.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [174, 1269, 1074, 721],
+      "size": [1074, 721],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Fig. 11. Boston Skyphos 01.8076. (Measured, drawn and analyzed by L. D. Caskey.)"
+    }
+  ]
+}

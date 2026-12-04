@@ -1,0 +1,30 @@
+{
+  "folio": "0185",
+  "printed_page": "136",
+  "section": "ch_11",
+  "sections_present": [
+    "ch_11"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0185.g1",
+      "file": "0185.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        662,
+        197,
+        440,
+        1322
+      ],
+      "figure_number": "Fig. 15",
+      "label": "Fig. 15. Red-figured Lekythos 08.258.23, Metropolitan Museum, New York.",
+      "caption": "Fig. 15. Red-figured Lekythos 08.258.23, Metropolitan Museum, New York. (Measured and drawn by the Museum Staff.)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

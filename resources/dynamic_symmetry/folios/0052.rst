@@ -1,0 +1,28 @@
+:folio: 0052
+:page: 33
+:section: ch_03
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+The radius of a circle escribing a pentagon is 1, and the radius of the inscribed circle is .809. Therefore the area AB, in Fig. 10, is composed of two whirling square rectangles. The area BC plus AD is composed of eight squares and
+
+.. picture:: 0052.g1.png
+   :alt: Fig. 10 — Concentric escribed and inscribed circles of a pentagon framed by squares showing inner area AB of two whirling square rectangles WS
+   :caption: Fig. 10.
+   :class: archival-plate
+
+eight whirling square rectangles. If these areas BC, AD, are placed one over the other, the area is then expressed as 5.236, *i. e.*, 1.236 plus four squares. The reciprocal of 5.236 is .191. (Fig. 11.)
+
+.. picture:: 0052.g2.png
+   :alt: Fig. 11 — Horizontal strip of area 5.236 composed of four squares with cross marks plus 1.236
+   :caption: Fig. 11. The area 5.236.
+   :class: archival-plate
+
+The relation of the diameter of the inscribed circle of a pentagon to the diameter of the escribed circle is the ratio 1.236, *i. e.*, root five, 2.236, minus 1, or .618 multiplied by 2 (the reciprocal of 1.236 is .809). When the squares escribing these circles are placed in position, it will be apparent that the larger square is greater than the smaller square by sixteen whirling square rectangles and twelve squares. (Fig. 12.)
+
+.. picture:: 0052.g3.png
+   :alt: Fig. 12 — Concentric circles of ratio 1.236 framed by escribed squares labeled .809
+   :caption: Fig. 12.
+   :class: archival-plate
+
+When four squares are placed in the pentagonal construction, as AB in Fig. 13, the area shown by the heavy lines is composed of two rectangles, each of

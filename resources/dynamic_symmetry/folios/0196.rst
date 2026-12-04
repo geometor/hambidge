@@ -1,0 +1,35 @@
+:folio: 0196
+:page: 147
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+the angle made by the radii vectores of the points is a mean proportional between the radii. If :math:`c = 1` the ratio of two radii vectores corresponds to a number, and the angle between them to its logarithm; whence the name of the curve.
+
+The name logarithmic spiral is due to Jacques Bernoulli.\ [#f0196_1]_ The spiral has been called also the geometrical spiral,\ [#f0196_2]_ and the proportional spiral;\ [#f0196_3]_ but more commonly, because of the property observed by Descartes, the equiangular spiral.\ [#f0196_4]_
+
+Bernoulli (and Collins at an earlier date) noted the analogous generation of the spiral and loxodrome (“loxodromica”), the spherical curve which cuts all meridians under a constant angle. Credit for the first discovery that the loxodrome is the stereographic projection of a logarithmic spiral seems to be due to Collins.\ [#f0196_5]_
+
+As the result of Descartes’s letters distributed by Mersenne, Torricelli also studied the logarithmic spiral. He gave a definition which may be immediately translated into equation (1), and from it he obtained expressions for areas, and lengths of arcs. These results were rediscovered by John Wallis\ [#f0196_6]_ and published in 1659.\ [#f0196_7]_ Wallis states in this connection that Sir Christopher Wren had written about the logarithmic spiral and arrived at similar results.
+
+During 1691–93 Jacques Bernoulli gave the following theorems among others: (*a*) Logarithmic spirals defined by equations (1) for different values of :math:`k` are equal and have the same asymptotic point; (*b*) the evolute of a logarithmic spiral is another equal logarithmic spiral having the same asymptotic point;\ [#f0196_8]_ (*c*) the pedal of a logarithmic spiral with respect to its pole is an equal log-
+
+.. [#f0196_1] “Specimen alterum calculi differentialis in dimetienda Spirali Logarithmica Loxodromiis Nautarum . . . . . . . ,” “per J.B.,” *Acta eruditorum*, 1691, pp. 282–283; *Opera*, tome 1, Genevae, 1744, pp. 442–443. Loria’s references (*l. c.*, p. 61) to Varignon and Bernoulli are distinctly misleading. In 1675 John Collins used, in this connection, the expression “the spiral line is a logarithmic curve,” *Correspondence of Scientific Men of the Seventeenth Century*, vol. 1, 1841, p. 219; [Quoted in full in a later footnote, page 150].
+
+   In more than one place Bernoulli refers to the logarithmic spiral as the ‘Spira mirabilis,’ *e. g. Opera*, tome 1, pp. 491, 497, 554; also *Acta eruditorum*, 1692 and 1693.
+
+.. [#f0196_2] P. Nicolas, *De Novis Spiralibus, Exercitationes Duae* *In posteriori autem agitur de alia quadam spirali a prioribus longe diversa, de qua Vvallisius & Vvrenius insignes Geometrae scripserunt; & quae illi non attigere circa Tangentem hujus spiralis, spatiorum illa contentorum, & curvae ipsius dimensionem absolvuntur.* Tolosae, 1693. “Exercitatio II. De spiralibus geometricis” pp. 27–44. Appendix, pp. 45–51. The following quotation from page 27 may be given: “Esto curva BCDEF cujus sit talis proprietas, ut omnes radii AB, AC, AD, AE, AF constituentes angulos aequales in centro A sint inter se in continua proportione Geometrica. Propter hanc insignen proprietatam curvam BCDEF vocamus *Spiralem Geometricam* ut distinguatur à Spirali communi & Archimedea, cujus proprietas est ut radii aequales angulos ad centrum sive principium Spiralis constituentes sese aequaliter excedant, ac proinde servent proportionem Arithmeticam.”
+
+.. [#f0196_3] E. Halley, *Philosophical Transactions*, 1696. The lengths of segments cut off from a radius vector between successive whorls of the spiral form a geometric progression.
+
+.. [#f0196_4] A term originating with R. Cotes, *Philosophical Transactions*, 1714; reprinted after the death of Cotes in his *Harmonia Mensurarum*, Cantabrigiae, 1722 (“Aequiangula spiralis,” p. 19). The term was revived more recently by Whitworth in *Messenger of Mathematics*, 1862.
+
+.. [#f0196_5] See two letters of Collins, one undated and the other dated Sept. 30, 1675, in *Correspondence of Scientific Men of the Seventeenth Century* . . . Vol. 1, Oxford, University Press, 1841, pp. 144, 218–19. The result was first given in print by E. Halley, in *Philosophical Transactions*, 1696.
+
+   Cf. F. G. M., *Exercices de Géométrie Descriptive*, 4e éd., Paris, Mame, 1909, pp. 824–6. Chasles showed (*Aperçu historique, etc.*, . . . 2e éd., Paris, 1875, p. 299) that if the logarithmic curve generates a surface by revolving about its asymptote, and if this asymptote is the axis of a helicoidal surface, the two surfaces cut in a skew curve whose orthogonal projection on a plane perpendicular to the asymptote is a logarithmic spiral. See also H. Molins, *Mémoires de l’académie des sciences inscriptions et belles-lettres de Toulouse*, tome 7 (sem. 2), 1885, p. 293 f.; tome 8, 1886, p. 426. That the logarithmic spiral is a projection of a certain “elliptic logarithmic spiral” was shown in W. R. Hamilton, *Elements of Quaternions*, London, 1866, pp. 382–3. For other quaternion discussion of the logarithmic spiral see H. W. L. Hime, *The Outlines of Quaternions*, London, 1894, pp. 171–3.
+
+.. [#f0196_6] *Cf.* Turquan, “Démonstrations élémentaires de plusieurs propriétés de la spiral logarithmique,” *Nouvelles annales de mathématiques*, tome 5, 1846, pp. 88–97. “Note” by Terquem on page 97.
+
+.. [#f0196_7] J. Wallis, *Tractatus Duo*, 1659, pp. 106–107; also *Opera*, tome 1, 1695, pp. 559–561.
+
+.. [#f0196_8] Paragraph 9 of an article in *Acta eruditorum*, May, 1692, entitled “Lineae cycloidales, evolutae, antevolutae, causticae, anti-causticae, peri-causticae. Earum usus et simplex relatio ad se invicem. Spira mirabilis. Aliaque per I.B.” *Cf. Oeuvres Complètes de Christian Huygens.* Tome 10. La Haye, 1905, p. 119. The center of curvature at a point on a logarithmic spiral is the extremity of the polar subnormal of the point.

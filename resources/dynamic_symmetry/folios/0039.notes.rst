@@ -1,0 +1,8 @@
+Folio 0039 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 20, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter Two (``ch_02``).
+- **Typography & Endnote**: Superscript endnote call ``5`` after ``greater segment.`` preserved via ``:sup:``. Original punctuation ``*i. e.*,`` and ``E,—D`` preserved verbatim; hyphenation ``semi-circle`` preserved verbatim.
+- **Diagrams**: Four line diagrams cropped cleanly: ``0039.g1.png`` (Fig. 1a), ``0039.g2.png`` (Fig. 1b), ``0039.g3.png`` (Fig. 1c), and ``0039.g4.png`` (Fig. 2, preserving labels ``F``, ``B``, ``E``, ``D``, ``A``, ``C``).
+- **Continuity**: Continues mid-sentence from folio 0038 (p. [19]); ends mid-sentence (``parallel to``), continuing at the top of folio 0040 (p. 21).

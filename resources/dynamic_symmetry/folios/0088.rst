@@ -1,0 +1,11 @@
+.. figure:: 0088.g1.png
+   :alt: Geometric elevation drawing Fig. 2 of Nolan Amphora 01.8109 in the Boston Museum measured, drawn, and analyzed by L. D. Caskey, showing root-three construction lines and labeled points A, F, E, D, P, C, B, O, G, K, J, N, M, L, I, H
+   :class: archival-plate
+
+   Fig. 2. Nolan Amphora 01.8109 in the Boston Museum. (Measured, drawn and analyzed by L. D. Caskey.)
+
+HL. The point O is the intersection of the diagonal of a square on the base line with the side of a root-three rectangle. N is the center of the root-three rectangle at the base and fixes the base of the meander band.
+
+A small cup in the Stoddard Collection at Yale is a simple root-three rectangle divided dynamically, but use was made of the equilateral triangle in the arrangement of the three feet. These feet, however, follow the diagonal of the secondary root-three forms. The width of the base is the end of a root-three rectangle and the proportions of the painted bands near the top of the bowl are clearly shown in the diagram. (Fig. 3.)
+
+Skyphos 160 in the Stoddard Collection at Yale, Fig. 4, is a root-three shape and the detail is correlated by the application of squares on either end of the

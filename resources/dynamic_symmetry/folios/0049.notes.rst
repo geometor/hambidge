@@ -1,0 +1,7 @@
+Folio 0049 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), unnumbered chapter-opening page [30] (no running header or printed folio number).
+- **Section**: Opening of Chapter Three, ``CHAPTER THREE: THE LEAF`` (``ch_03``).
+- **Typography**: Five-line decorative hollow initial ``T`` followed by small-caps ``HE`` normalized to ``The``. Original punctuation (``appears, but seldom.``, ``diagonals, is apparent``), italics (``*per se*``), and ratio ``1 : .809`` (encoded via ``:math:``) preserved verbatim.
+- **Diagrams**: Two line diagrams cropped cleanly: ``0049.g1.png`` (Fig. 1a, maple leaf with radial veins) and ``0049.g2.png`` (Fig. 1b, regular pentagon with radial segments).

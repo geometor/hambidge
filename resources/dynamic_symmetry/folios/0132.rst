@@ -1,0 +1,31 @@
+:folio: 0132
+:page: 93
+:section: ch_08
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0132.g1.png
+   :alt: Analytical geometric line diagram of red-figured pelike G. R. 580 in the Metropolitan Museum, New York, showing overlapping whirling square rectangles AE and GD and central 2.118 area FE
+   :caption: Fig. 3. Red-figured Pelike G. R. 580, Metropolitan Museum, New York.
+   :class: archival-plate
+
+actually used because the fraction .118 expresses the area of the elevation of the foot; the area FE in the analysis being root-four or two squares.
+
+Consider the rectangle 1.309, divided as described, and without reference to the vase. Draw a rectangle of the whirling squares as in Fig. 4.
+
+AB is the reciprocal of the shape. AC is a square in this reciprocal and a diagonal of this square cuts the diagonal of the whole at D, this being the point which determines the overlap of the whirling square rectangles, as in the analysis. See Fig. 5.
+
+.. picture:: 0132.g2.png
+   :alt: Geometric construction diagram Fig. 4 showing a whirling square rectangle with reciprocal AB, square AC, and intersection D of diagonals
+   :caption: Fig. 4.
+   :class: archival-plate
+
+.. picture:: 0132.g3.png
+   :alt: Geometric construction diagram Fig. 5 showing overlapping whirling square rectangles inside a 1.309 shape with vertices A, B, C, D, E
+   :caption: Fig. 5.
+   :class: archival-plate
+
+.. picture:: 0132.g4.png
+   :alt: Geometric construction diagram Fig. 6 showing whirling square rectangle with side 1.618, base divided into .618 and .382, and labeled points A, B, C, D, E, F, G
+   :caption: Fig. 6.
+   :class: archival-plate

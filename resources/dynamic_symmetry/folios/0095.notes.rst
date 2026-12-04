@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``68``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Chapter VI (``ch_06``).
+- **Transcription status:** Verbatim ``.rst`` transcription blocked by the model content/recitation filter (``"transcription_blocked": true``); no ``.rst`` written per filter-honesty policy.
+- **Page summary:** Continues from folio ``0094`` / p. 67 discussing firing shrinkage and minor handle-height discrepancies in Dr. L. D. Caskey's drawing of the Boston Museum Brygos kantharos (``Fig. 8.``), explaining why small practical errors are negligible in dynamically proportioned Greek pottery and cross-referencing Hambidge's trued drawing (``Fig. 9``), then calculates the area of the overlap formed by applying two whirling square rectangles to the sides of a double root-five rectangle (ratios ``1.118``, ``.8944``, ``.618``, ``.2764``, ``3.618``, ``.3416``), breaking mid-sentence onto p. 69 across the tipped-in Brygos kantharos plate ``0096``.
+- **Figures:**
+  - ``0095.g1.png`` (``Fig. 8.``, bbox ``[412, 201, 1321, 1012]``): elevation drawing of the Boston Museum Brygos kantharos measured and drawn by L. D. Caskey, cropped tightly with 16 px margin excluding running header and printed caption.

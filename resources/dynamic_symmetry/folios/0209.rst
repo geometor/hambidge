@@ -1,0 +1,47 @@
+:folio: 0209
+:page: 160
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+square feet, and, somehow, stopped there. Theaetetus continues:—‘Then this sort of thing occurred to us, since the squares appear to be infinite in number, to try and comprise them in one term, by which to designate all these squares.’
+
+“*Socrates.* ‘Did you discover anything of the kind?’
+
+“*Theaetetus.* ‘In my opinion we did. Attend, and see whether you agree.’
+
+“*Socrates.* ‘Go on.’
+
+“*Theaetetus.* ‘We divided all number into two classes; comparing that number which can be produced by the multiplication of equal numbers to a square in form, we called it quadrilateral and equilateral.’
+
+“*Socrates.* ‘Very good.’
+
+“*Theaetetus.* ‘The numbers which lie between these, such as three and five, and every number which cannot be produced by the multiplication of equal numbers, but becomes either a larger number taken a lesser number of times, or a lesser taken a greater number of times (for a greater factor and a less always compose its sides); this we likened to an oblong figure, and called it an oblong number.’
+
+“*Socrates.* ‘Capital! What next?’
+
+“*Theaetetus.* ‘The lines which form as their squares an equilateral plane (square) number, we defined as length, *i. e.*, containing a certain number of linear units, and the lines which form as their squares an oblong number, we defined as dunameis, inasmuch as they have no common measure with the former in length, but in the surfaces of the squares, which are equivalent to these oblong numbers. And in like manner with solid numbers.’
+
+“*Socrates.* ‘The best thing you could do, my boys; no one could do better.’” Allman, 201–210. (These boys were working out root-rectangles, which seem to have been familiar to the elder Socrates, who, before he became a philosopher, was a stone-cutter.)
+
+NOTE XI.
+--------
+
+SEE the “Thirteen Books of Euclid’s Elements” by Thomas L. Heath and his reference to Proclus.
+
+NOTE XII.
+---------
+
+THE terms “ellipse,” “parabola” and “hyperbola” were first used in connection with this process of the “Application of Areas.” They were afterwards applied to conic sections. See Heath.
+
+NOTE XIII.
+----------
+
+THE Parthenon at Athens has been analyzed by dynamic symmetry and the proportions of the building determined to the minutest detail. The theme throughout is that of square and root five. This building, and other Greek temples, are examined exhaustively in monographs now in preparation.
+
+NOTE XIV.
+---------
+
+THE connection between the geometry of art and the geometry of science in Greece is shown by the history of the “Duplication of the cube problem.” In Greece, as in India, the geometry of art was used in architecture very early. In the former it is the Delian or duplication problem, in the latter “the rules of the chord,” both ideas being involved in altar ritual. The Greeks reduced the duplication problem to one of finding two mean proportionals between two lines. The artist uses the inverse of this idea in dynamic symmetry; he is constantly dealing with two mean proportionals between two lines. Allman’s suggestion that the problem arose in the needs of architecture is undoubtedly correct. The duplication of the cube problem arose naturally from the duplication of the square.
+
+“The Pythagoreans, as we have seen, had shown how to determine a square whose area was

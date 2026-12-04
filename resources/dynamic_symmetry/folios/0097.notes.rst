@@ -1,0 +1,7 @@
+Folio 0097 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), scan ``0097.png``.
+- **Role**: Blank verso of the tipped-in photographic plate preceding printed p. 69 (Chapter VI, ``ch_06``).
+- **Physical markings**: Rectangular library ink stamp near center reading ``THE NEW YORK / PUBLIC LIBRARY / ASTOR, LENOX / TILDEN FOUNDATIONS``; no printed text or figures.
+- **Assembly status**: Marked ``skip: true`` and ``role: blank``.

@@ -1,0 +1,21 @@
+Two white pyxides, ladies’ toilet boxes, one in the Museum of Fine Arts, Boston, and one in the Metropolitan Museum, New York, furnish examples of Greek design for comparative study. These two examples of the ancient potter’s craft are exactly of the same overall shape; the ratio in each case being 1.2071. This is a compound shape composed of the reciprocals of root four or half a square and root two, .5 plus .7071. The reciprocal of 1.2071 is .8284, and this divided by two equals .4142, or the difference between unity and the square root of two, 1.4142, *i. e.*, the square root of two minus 1. When a square is subtracted from a root-two rectangle the excess area is composed of a square and a root-two rectangle.
+
+.. figure:: 0067.g1.png
+   :alt: Diagram Fig. 7 showing a square S and excess .4142 strip subdivided into a root-two rectangle and a square S, with base markings .4142 and 1.
+   :class: archival-plate
+
+   Fig. 7.
+
+.. figure:: 0067.g2.png
+   :alt: Diagram Fig. 8 showing a containing rectangle divided into a root-two rectangle above two squares S, S
+   :class: archival-plate
+
+   Fig. 8.
+
+The containing rectangle of each pyxis design, therefore, is composed of two .4142 figures, *i. e.*, two squares plus a root-two rectangle. (Figs. 7 and 8.)
+
+The details of the two designs, however, are proportioned or themed differently. In the Boston example the line AB of the analysis passes through the center of the root-two shape. (Fig. 10.) The line AB is the top of the pyxis.
+
+The width of the bowl at its narrowest point is equal to the end of the major root-two rectangle, *i. e.*, it is the side of the square CD constructed in the center of this rectangle. (Fig. 9.) HI is a diagonal to a .4142 rectangle, *i. e.*, half the composing shape. This line cuts the diagonal of the square CD at J. Therefore the rectangle JK is a similar shape to the whole, two squares and a root-two rectangle, and is the containing rectangle of the knob. LK is composed of a square and a root-two rectangle. The line MN is a side of the square MNOP.
+
+When unity is applied to a 1.2071 rectangle the excess area is composed of two squares and two root-two rectangles. This is the elevation area of the foot.

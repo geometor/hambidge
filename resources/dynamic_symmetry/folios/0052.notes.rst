@@ -1,0 +1,8 @@
+Folio 0052 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 33, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter Three (``ch_03``).
+- **Typography**: Preserves ``*i. e.*,`` and two-line caption ``Fig. 11. / The area 5.236.`` combined cleanly into ``:caption: Fig. 11. The area 5.236.``. Notice the opening sentence splits visually across ``Fig. 10.``.
+- **Diagrams**: Three line diagrams cropped cleanly: ``0052.g1.png`` (Fig. 10, preserving corner labels ``A``, ``D``, ``B``, ``C``), ``0052.g2.png`` (Fig. 11), and ``0052.g3.png`` (Fig. 12).
+- **Continuity**: Ends mid-sentence (``each of``), continuing at the top of folio 0053 (p. 34).

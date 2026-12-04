@@ -1,0 +1,25 @@
+{
+  "folio": "0130",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "page": "91",
+  "section": "ch_08",
+  "role": "body",
+  "kind": "body",
+  "skip": false,
+  "running_header": "",
+  "language": "en",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0130.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [354, 100, 766, 1132],
+      "size": [766, 1132],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Fig. 1. Black-figured Amphora in the Boston Museum. (Measured and drawn by L. D. Caskey.)"
+    }
+  ]
+}

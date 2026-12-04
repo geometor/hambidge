@@ -1,0 +1,31 @@
+:folio: 0199
+:page: 150
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+discussed the tractrix and logarithmic spiral as correlative figures\ [#f0199_1]_—From logarithmic spirals H. Dittrich derived\ [#f0199_2]_ (according to Loria, *l. c.*) sum and difference spirals which he used for geometrical exposition of hyperbolic functions—If a logarithmic spiral roll on a straight line the locus of its center of curvature at the point of contact is another straight line (A. Mannheim, 1859)—The involutes of a logarithmic spiral are equal spirals (which is really the same as Bernoulli’s result for evolutes)—The inverse of a logarithmic spiral with respect to its pole is an equal spiral with the same pole—Coplanar logarithmic spirals and their orthogonal trajectories, which are again coplanar logarithmic spirals, come up (1) in the discussion of loxodromic substitutions\ [#f0199_3]_ and (2) in conformal representations.\ [#f0199_4]_ As a consequence of a general theory relative to linear transformations F. Klein and S. Lie obtained the following result:\ [#f0199_5]_ The logarithmic spiral is its own polar reciprocal with respect to any equilateral hyperbola which has its center at the pole and is tangent to the spiral.
+
+In 1833 T. Olivier described to the Société Philomathique, Paris, “un compass simple permettant de traces toutes les spirales logarithmiques,”\ [#f0199_6]_ and in a letter written by Collins for Tschirnhaus, Sept. 30, 1675,\ [#f0199_7]_ reference is made to “an instrument invented by M. Tschirnhaus” and its connection with the logarithmic spiral.
+
+The most practical form of a ship’s anchor was discussed in 1796 by F. H. Chapman, vice-admiral in the Swedish Marine.\ [#f0199_8]_ He found that the best form for each of the barbed arms would be an arc of a logarithmic spiral cutting the shank of the anchor at an angle of 67° 30′.
+
+.. [#f0199_1] *Mathesis*, tome 2, 1882, pp. 217–219.
+
+.. [#f0199_2] H. Dittrich, *Die logarithmische Spirale*, Progr. Breslau, 1872.
+
+.. [#f0199_3] F. Klein and R. Fricke, *Vorlesungen über die Theorie der elliptischen Modulfunctionen*, Band I, Leipzig, Teubner, 1890, p. 168.
+
+.. [#f0199_4] G. Holzmüller, *Einführung in die Theorie der isogonalen Verwandtschaften und der conformen Abbildung*, Leipzig, Teubner, 1882, pp. 65, 238–241; and “Ueber die logarithmische Abbildung und die aus ihr entspringenden Curvensysteme,” *Zeitschrift für Mathematik und Physik*, Band 16, 1871, pp. 269–289.
+
+.. [#f0199_5] *Mathematische Annalen*, Band 4, 1871, p. 77. Cf. *Encyklopädie der mathematischen Wissenschaften*, Band III\ :sub:`3`, Leipzig, 1903, pp. 210, 212; also Clebsch-Lindemann, *Vorlesungen über Geometrie*, Band I, Leipzig, Teubner, 1876, p. 995.
+
+.. [#f0199_6] This description may be found in T. Olivier, *Compléments de géométrie descriptive*, Paris, 1845, p. 445. See also T. Olivier, *Mémoires de géométrie descriptive*, Paris, 1851, p. 284.
+
+.. [#f0199_7] This letter is printed in *Correspondence of Scientific Men of the Seventeenth Century*, vol. 1, Oxford, 1841. The paragraphs of special interest in this connection are as follows: “As to the instrument invented by M. Tschirnhaus for dividing an angle in ratione data, we suppose he gives an angle as geometers do, ready drawn by accident or at pleasure, and then I conceive it an instrument worthy the author: whereas here (so far as I know) we have nothing but the old mechanism, viz. to measure the angle in degrees first, by aid of a sector or opening joint, and then set off the part proportional by aid of an arch or line of chords, which one of the legs may draw after it, which part proportional may be attained by a sliding scale with log\ :sup:`cal` lines upon it, which may be annexed to the other leg; but here I will a little enlarge on the use of M. Tschirnhaus’s invention.
+
+   “We have an instrument called the serpentine line, or, as Oughtred terms it the circles of proportion, in the use whereof, in relation to compound interest, it is often required to divide an angle in ratione data, or an angle being given to enlarge it in ratione data. Moreover, conceive the eye at the south pole, projecting the loxodromia or rumb of a ship’s course on the earth, on a plane touching the sphere at the north pole, the projected curve will be a spiral line, in which, if the polar rays PE, PD, PC, PÆ, [the figure of the letter is omitted] make equal angles at the pole P, those rays will be in continual geometrical proportion; and conceiving a circle described upon P as a centre, the equal segments of the arch in the circumference, made by the polar rays, will be an arithmetical progression, suited to a geometrical one; consequently the spiral line is a logarithmic curve and from hence the meridian line of the true sea chart may be demonstrated to be a line of logarithmic tangents, and the spiral line with M. Tschirnhaus’s angular instrument, makes the mesolabe [an instrument for finding mean proportionals between two numbers], which our late learned Oughtred said was hitherto tenebris obvolutum.
+
+   “To rectify or straighten this spiral, or part of it, as EÆ, is all one effect as to draw a touch-line to it, or to find the rumb between two places whose latitudes and difference of longitude are given which to perform in lines is a proposition of great use, and hitherto wanting in navigation, and depends on the quadrature of the hyperbola, as Dr. Barrow, at my instance, proved in his Geometrical Lectures. Moreover such a spiral, being once well described, may serve to take away the use of compasses in Galileus or our Gunter’s sector or joint for proportions, all which I thought not impertinent to hint.”
+
+.. [#f0199_8] “Om rätta Formen på Skepps-Ankrar,” *Svensk. Vetensk. Academ. nya Handl.*, 1796, Vol. 17, pp. 1–24.

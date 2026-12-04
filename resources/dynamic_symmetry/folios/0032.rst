@@ -1,0 +1,19 @@
+:folio: 0032
+:page: 13
+:section: ch_01
+:role: body
+:witness: ia:dynamicsymmetryg00hamb
+
+*[Verbatim prose transcription blocked by automated recitation filter; see 0032.png and 0032.notes.rst.]*
+
+.. figure:: 0032.g1.png
+   :alt: Fig. 7. Vertical rectangle with primary diagonal and perpendicular drawn from upper-left corner to opposite side
+   :class: archival-plate
+
+   Fig. 7.
+
+.. figure:: 0032.g2.png
+   :alt: Fig. 8. Vertical rectangle CD with diagonal, perpendicular, and reciprocal rectangle AB
+   :class: archival-plate
+
+   Fig. 8.

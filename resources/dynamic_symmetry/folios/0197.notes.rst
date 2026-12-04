@@ -1,0 +1,17 @@
+:folio: 0197
+:page: 148
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Philological & Archival Audit — Folio 0197 (p. 148)
+===================================================
+
+- **Witness**: Internet Archive ``ia:dynamicsymmetryg00hamb`` (1600×2524 px, ``white_point: [247, 247, 247]``).
+- **Section**: Notes — continuation of Note V (R. C. Archibald, *I. The Logarithmic Spiral*, verso page 148; running header ``DYNAMIC SYMMETRY``).
+- **Continuity**: Completes hyphenated ``log-`` / ``arithmic`` from folio ``0196`` (p. 147) and continues mid-sentence onto folio ``0198`` (p. 149).
+- **Typography & Printed Forms Preserved Verbatim**:
+  - ``spiralio logarithmicae`` in Grandi quotation (p. 148, line 25), ``Zuelechemi`` in footnote 6, and ``des science`` (sic) in footnote 7 are preserved verbatim.
+  - Footnote 1 displays the :math:`n`\ th positive pedal equation :math:`\rho = k \sin^n \phi . e^{c n (\frac{\pi}{2} - \phi)} . e^{c\theta}` with baseline multiplication periods as printed.
+  - Footnotes 1–7 are scoped as ``[#f0197_1]`` through ``[#f0197_7]``.
+- **Figure Inventory**: None (pure prose, equations, and scholarly footnotes).

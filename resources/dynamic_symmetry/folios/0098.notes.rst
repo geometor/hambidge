@@ -1,0 +1,8 @@
+Folio 0098 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed p. 69 (running header ``DYNAMIC SYMMETRY``).
+- **Continuity**: Opens mid-sentence continuing from p. 68 (``and is the reciprocal of 2.927.``); ends mid-sentence continuing to p. 70 (``...or the ratio 2.764 in``).
+- **Line-break de-hyphenation**: ``rec-tangles`` joined to ``rectangles``.
+- **Orthography**: Preserved verbatim British/Yale spelling ``equalling`` and spaced italic ``*i. e.*,``.
+- **Graphics**: Three black-on-white line diagrams cropped: ``0098.g1.png`` (Fig. 9, Boston Kantharos elevation with corrected handles), ``0098.g2.png`` (Fig. 10, subdivision of 2.927 into ``1.``, ``.309``, ``1.118``), and ``0098.g3.png`` (Fig. 11, subdivision of 2.927 into ``1.``, ``.618``, ``1.``, ``.309``).

@@ -1,0 +1,47 @@
+{
+  "folio": "0187",
+  "printed_page": "138",
+  "section": "ch_12",
+  "sections_present": [
+    "ch_12"
+  ],
+  "running_header": null,
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "0187.g1",
+      "file": "0187.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        657,
+        1050,
+        423,
+        230
+      ],
+      "figure_number": "Fig. 1",
+      "label": "Fig. 1. Circle packing generating a network of squares.",
+      "caption": "Fig. 1.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0187.g2",
+      "file": "0187.g2.png",
+      "kind": "diagram",
+      "bbox": [
+        593,
+        1587,
+        551,
+        231
+      ],
+      "figure_number": "Fig. 2",
+      "label": "Fig. 2. Circle packing generating a network of equilateral triangles.",
+      "caption": "Fig. 2.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

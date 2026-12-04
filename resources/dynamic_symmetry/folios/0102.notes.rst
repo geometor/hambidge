@@ -1,0 +1,7 @@
+Folio 0102 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed p. 73 (running header ``DYNAMIC SYMMETRY``).
+- **Continuity**: Opens mid-sentence continuing from p. 72 (``*i. e.*, 2.236 minus 2.``); ends mid-sentence continuing to p. 74 (``FG is a line``).
+- **Line-break de-hyphenation**: ``rec-tangles`` -> ``rectangles``, ``re-member`` -> ``remember``, ``gener-ations`` -> ``generations``, ``Mu-seum`` -> ``Museum``.
+- **Graphics**: One black-on-white line diagram cropped: ``0102.g1.png`` (Fig. 15, Drawing of large Volute Krater in the Boston Museum, measured, drawn and analyzed by L. D. Caskey).

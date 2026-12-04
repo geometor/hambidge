@@ -1,0 +1,46 @@
+{
+  "folio": "0166",
+  "printed_page": "121",
+  "section": "ch_10",
+  "sections_present": [
+    "ch_10"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0166.g1",
+      "file": "0166.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        94,
+        543,
+        1272,
+        614
+      ],
+      "figure_number": "Fig. 10",
+      "label": "Fig. 10. Kylix 01.8022, Museum of Fine Arts, Boston.",
+      "caption": "Fig. 10. (Measured, drawn and analyzed by L. D. Caskey.)",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0166.g2",
+      "file": "0166.g2.png",
+      "kind": "diagram",
+      "bbox": [
+        84,
+        1453,
+        1302,
+        546
+      ],
+      "figure_number": "Fig. 11",
+      "label": "Fig. 11. Attic black-figured Kylix 01.8057, Museum of Fine Arts, Boston.",
+      "caption": "Fig. 11. (Measured, drawn and analyzed by L. D. Caskey.)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

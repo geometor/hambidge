@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``121``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Continues Chapter X (``ch_10``).
+- **Print condition:** Crisp scan; all diagram lines, lettering, drawn ratio schematics, and body prose cleanly legible.
+- **Figures:**
+  - ``0166.g1.png`` — Fig. 10, Kylix ``M.F.A. 01.8022`` with drawn schematic key ``Shape 3.236 = [W][W]``, ``Bowl 2.618 = [S][W][S]`` (``[94, 543, 1366, 1157]``, 1272 × 614 px).
+  - ``0166.g2.png`` — Fig. 11, Attic black-figured Kylix ``M.F.A. 01.8057`` with drawn key ``Ratio: 3.236 = [W][W]`` (``[84, 1453, 1386, 1999]``, 1302 × 546 px).

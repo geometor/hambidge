@@ -1,0 +1,23 @@
+:folio: 0110
+:page: 77
+:section: ch_07
+:kind: body
+:role: body
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+in a pyxis 92.108 in the Boston Museum. AB, or the vase without its cover, is the .809 ratio. AC, or the area of the cover, is the .382 shape. The point H is the eye of the whirling square rectangle AJ. Consequently, the area of half the foot is a root-five rectangle and the whole area of the foot is equal to two such shapes or a root-twenty rectangle. F is the eye of the whirling square rectangle KE. DE is a whirling square rectangle. AM is a whirling square and N is its center. Dr. Caskey’s small drawing shows clearly the composing units of the area.
+
+.. picture:: 0110.g1.png
+   :alt: R. F. Pyxis 92.108 in the Boston Museum, measured, drawn and analyzed by L. D. Caskey
+   :caption: Fig. 3a. R. F. Pyxis in the Boston Museum. (Measured, drawn and analyzed by L. D. Caskey.)
+   :class: archival-plate
+
+.. picture:: 0110.g2.png
+   :alt: Composing units diagram of the 1.191 area of R. F. Pyxis 92.108 (subdivided into .382, .809, .2236, S, W, and root-5)
+   :caption: Fig. 3b. R. F. Pyxis in the Boston Museum. (Measured, drawn and analyzed by L. D. Caskey.)
+   :class: archival-plate
+
+Nolan amphora 10.184, Boston Museum, has an area ratio 1.691, Fig. 4. This is a shape which appears in the angle column adjustment of the Parthenon. AB and AC are squares. CD is a root-five rectangle. CO is a whirling square rectangle in the root-five shape CD. EB and GF are two root-five rectangles. FI is a 1.809 shape and HI is its major square. GK is a 2.618 shape. The line which marks the juncture of neck and bowl is equal in length to the width of the foot. The diagonal to the square AC is used to fix the length of this line. Its relation to the root-five shape GF is shown at U.
+
+Nolan amphora 136 in the Stoddard Collection at Yale, Fig. 5, has an overall

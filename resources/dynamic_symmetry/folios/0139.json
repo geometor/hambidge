@@ -1,0 +1,25 @@
+{
+  "folio": "0139",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "page": "100",
+  "section": "ch_08",
+  "role": "body",
+  "kind": "body",
+  "skip": false,
+  "running_header": "DYNAMIC SYMMETRY",
+  "language": "en",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0139.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [428, 862, 930, 926],
+      "size": [930, 926],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Fig. 19. Kalpis in the Metropolitan Museum, New York. (Drawn and measured by the Museum Staff.)"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+:folio: 0130
+:page: 91
+:section: ch_08
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+CHAPTER EIGHT: FURTHER ANALYSES OF VASE FORMS
+---------------------------------------------
+
+.. picture:: 0130.g1.png
+   :alt: Analytical geometric line diagram of black-figured amphora 13.76 in the Boston Museum, with labeled dynamic symmetry rectangles and diagonals (G, N, Q, E, C, K, O, P, L, M, A, D, F, H, I, B, J)
+   :caption: Fig. 1. Black-figured Amphora in the Boston Museum. (Measured and drawn by L. D. Caskey.)
+   :class: archival-plate
+
+A handsome black-figured amphora, 13.76 in the Boston Museum, Fig. 1, has a ratio of 1.528 (compare Lekythos G. R. 589 New York Museum, page 137). The fraction .528 equals a square plus two root-five rectangles. AC is the .528 shape. This fraction is the reciprocal of 1.8944. The square is DE. GD and CF are two root-five shapes. The diagonals to a square and a root-five shape intersect at L and M. The area OQ is a whirling square rectangle and KN, PC are two squares. The centers of these squares fix the width of the lip. The area KC is a .382 shape and GK is one-fourth of CB. AB is the major square. HB is a similar shape to KC. The areas HI, JB are two whirling square rectangles and

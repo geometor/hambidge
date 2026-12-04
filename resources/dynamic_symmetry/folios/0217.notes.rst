@@ -1,0 +1,12 @@
+:folio: 0217
+:page:
+:section: backmatter
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Philological & Archival Audit — Folio 0217 (Blank Rear Flyleaf)
+===============================================================
+
+- **Witness**: Internet Archive ``ia:dynamicsymmetryg00hamb`` (1600×2524 px, ``white_point: [245, 245, 245]``).
+- **Section**: Backmatter — blank rear flyleaf/endleaf (``role: "blank"``, ``skip: true``), with foxing/mottling paper texture and no text or graphics.
+- **Figure Inventory**: None.

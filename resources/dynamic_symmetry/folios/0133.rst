@@ -1,0 +1,29 @@
+:folio: 0133
+:page: 94
+:section: ch_08
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+AB is a whirling square rectangle, as is also CD, and AE is a 1.309 shape, Fig. 5.
+
+This construction furnishes a remarkable arrangement in proportion as will be seen in Fig. 7, where the proportional subdivisions are briefly indicated.
+
+This vase also furnishes a good example for arithmetical analysis. In Fig. 6, the length AB equals 1.618, BC 1, DC .382, BD .618.
+
+By geometrical construction a line through the point G cuts the whirling square rectangle EF from the square BF; consequently there are two rectangles of the whirling squares, side by side, EF and FC. But the length DC equals .382, therefore ED equals .382 and .382 multiplied by two equals .764 and this fraction divided into 1.618 equals 2.118, the area of the shape CE in the analysis of the vase. This arithmetic method may be readily applied to any construction or analysis, provided the larger units are known, as, of course, they aways are in dynamic symmetry.
+
+.. picture:: 0133.g1.png
+   :alt: Geometric subdivision diagram Fig. 7 of a 1.309 rectangle showing points A through N and edge ratios .809 and .5
+   :caption: Fig. 7.
+   :class: archival-plate
+
+In Fig. 7 the 1.309 is subdivided into the following series of proportional areas:
+
+.. math::
+
+   \begin{array}{l@{\qquad}l@{\qquad}l}
+   AB = 1.236 & CG = \sqrt{4} & CJ = 1.236 \\
+   CD = 2.118 & FK = 3.236    & IJ = 2.618 \\
+   ED = \sqrt{4} & GH = \text{WS} & AK = \text{Sq.} \\
+   BF = \sqrt{4} & AI = 1.309 & HJ = 1.309,\ \text{etc.}
+   \end{array}

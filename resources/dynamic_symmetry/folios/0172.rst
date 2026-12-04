@@ -1,0 +1,9 @@
+.. figure:: 0172.g1.png
+   :alt: Fig. 3. Lekythos 111 at Yale.
+   :class: archival-plate
+
+   Fig. 3. Lekythos 111 at Yale. (Measured by Prof. P. V. C. Baur of Yale University.)
+
+foot at its juncture with the bowl. The line VI is the center of the root-two rectangle AD. This is the line on which the figures of the picture stand. O is the intersection of a diagonal of the whole with the diagonal to the two squares AP. The point U is the intersection of the diagonal to two squares with the diagonal to the root-two rectangle NS. The points H and W are fixed by a line from C to I. The point K is on the diagonal to the area CJ.
+
+The ratio of a small white lekythos, 06.1021.125 in the Metropolitan Museum, New York, Fig. 4, is 2.7071, which is .7071, the reciprocal of root-two,

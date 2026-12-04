@@ -1,0 +1,18 @@
+:folio: 0102
+:page: 73
+:section: ch_06
+:kind: body
+:role: body
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+*i. e.*, 2.236 minus 2. It is the reciprocal of 4.236 or two whirling square rectangles plus a square, 1.618 multiplied by two plus one. .118 is the reciprocal of two such shapes lying end to end or 8.472 or four whirling square rectangles plus two squares.
+
+It must be stressed repeatedly that these curious areas which are found so abundantly in nature and in Greek art, cannot be too carefully studied. And for that purpose it is necessary to have recourse to arithmetic. We must remember that we are dealing with forms of design used by the best artists and craftsmen the world has known, who worked without stint of labor for generations. If we followed the steps of the Greeks and acquired our knowledge of these shapes entirely by geometrical construction, the labor would be too great for an ordinary lifetime. By using arithmetic in conjunction with geometrical construction, an ordinary student may acquire a working use of dynamic symmetry in a few months.
+
+The double root-five rectangle is found in two kalpides in the Boston Museum, Nos. 91.224 and 91.225. The plan scheme of the first, 91.224, Fig. 14, is simple. AB is a whirling square rectangle applied to the end of the shape and CD, CE are two squares. AJ and HI are two whirling square rectangles which overlap to the extent of the width of the foot. The lip width is clear. FG is a line
+
+.. picture:: 0102.g1.png
+   :alt: Drawing of large Volute Krater in the Boston Museum, measured, drawn and analyzed by L. D. Caskey
+   :caption: Fig. 15. Drawing of large Volute Krater in the Boston Museum. (Measured, drawn and analyzed by L. D. Caskey.)
+   :class: archival-plate

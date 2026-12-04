@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``49``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Chapter IV (``ch_04``).
+- **Cross-folio continuity:** Opens with a new paragraph discussing ``Fig. 9`` (following the tipped-in Boston pyxis plate ``0068`` / blank verso ``0069``) and ends mid-sentence (``HQ is a`` continuing onto folio ``0071`` / p. 50).
+- **Orthography & typography:** Preserved verbatim comma in ``not occupied by the design, may be expressed`` and ``Dr. L. D. Caskey, of the Boston Museum of Fine Arts.``.
+- **Figures:**
+  - ``0070.g1.png`` (``Fig. 9.``, cropped tightly around all outer vertex letters ``O``, ``C``, ``H``, ``K``, ``G``, ``P``, ``M``, ``I``, ``N`` with 16 px whitespace margin, excluding running header and printed caption).

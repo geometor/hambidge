@@ -1,0 +1,26 @@
+:folio: 0051
+:page: 32
+:section: ch_03
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+The total distance AB in Fig. 7, is 1.809. BC is .809, CD is .309, AC is 1 or unity, and AD is unity minus .309, or .691. This fraction .691, is the reciprocal of 1.4472, or a square plus a root-five rectangle. ED is this shape, the key to the Parthenon plan and many other Greek designs. It is a favorite shape for many vases.\ :sup:`12`
+
+.. picture:: 0051.g1.png
+   :alt: Fig. 7 — Regular pentagon in circle and square with right-hand vertical divisions labeled A, .691, D, .309, C, .809, B, .191
+   :caption: Fig. 7.
+   :class: archival-plate
+
+The intersection of two diagonals to the pentagon, in Fig. 8, determines the area shown by the heavy lines, which is composed of two squares and two root-five rectangles or the ratio 1.382.
+
+.. picture:: 0051.g2.png
+   :alt: Fig. 8 — Intersection of two pentagon diagonals determining in heavy lines the 1.382 area composed of two squares and two root-five rectangles
+   :caption: Fig. 8.
+   :class: archival-plate
+
+The distance AB in Fig. 9, is the difference between 1.809 and 2, or .191, and this fraction multiplied by 2 equals .382, the reciprocal of 2.618. Therefore the area AD is composed of four shapes, two squares and two whirling square rectangles.
+
+.. picture:: 0051.g3.png
+   :alt: Fig. 9 — Pentagon in square showing bottom strip AD of width .191 divided into four shapes (two squares and two whirling square rectangles)
+   :caption: Fig. 9.
+   :class: archival-plate

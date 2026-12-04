@@ -1,0 +1,24 @@
+{
+  "folio": "0106",
+  "page": "75",
+  "section": "ch_07",
+  "role": "body",
+  "skip": false,
+  "running_header": "",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0106.g1.png",
+      "svg_file": "",
+      "type": "diagram",
+      "kind": "diagram",
+      "bbox": [199, 126, 1067, 1077],
+      "caption": "Fig. 1. Bronze Hydria, Metropolitan Museum, New York. (Measured and drawn by the Museum Staff.)",
+      "alt": "Bronze Hydria, Metropolitan Museum, New York (measured and drawn by the Museum Staff)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

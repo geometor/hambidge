@@ -1,0 +1,13 @@
+:folio: 0211
+:page: [162]
+:section: backmatter
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Philological & Archival Audit — Folio 0211 (Colophon Verso)
+===========================================================
+
+- **Witness**: Internet Archive ``ia:dynamicsymmetryg00hamb`` (1600×2299 px, ``white_point: [250, 250, 250]``).
+- **Section**: Backmatter — unnumbered verso of page 161 (``[162]``) carrying the centered Yale University Press imprint colophon ``PRINTED IN THE UNITED STATES OF AMERICA``.
+- **Condition**: Heavily mottled/water-stained scan texture on verso leaf; text is crisp and fully legible.
+- **Figure Inventory**: None.

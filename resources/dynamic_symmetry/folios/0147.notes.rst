@@ -1,0 +1,7 @@
+Folio 0147 (Blank Verso of Plate) — Diplomatic Notes
+====================================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Role / Kind**: ``blank`` (``skip: true``) — blank verso of the tipped-in glossy photographic plate of the black-figured skyphos (Folio ``0146``, facing p. 105).
+- **Provenance Stamp**: Bears centered rectangular library ownership stamp ``THE NEW YORK PUBLIC LIBRARY / ASTOR, LENOX / TILDEN FOUNDATIONS``; omitted from text stream.
+- **Graphics**: None (``graphics: []``).

@@ -1,0 +1,9 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``139``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Continues Chapter XII (``ch_12``).
+- **Print condition:** Crisp typography, radical expressions, and three line diagrams; light marginal foxing.
+- **Cross-folio continuity:** Bottom line ends mid-sentence (``form the base of most of the``, continuing on p. 140 / folio ``0189``).
+- **Figures:**
+  - ``0188.g1.png`` — Fig. 3, Equilateral triangle with inscribed and escribed circles, labeled ``A, B, C, D`` (``[281, 200, 614, 514]``, 333 × 314 px).
+  - ``0188.g2.png`` — Fig. 4, Concentric series of equilateral triangles and binary circles (``[849, 193, 1174, 514]``, 325 × 321 px).
+  - ``0188.g3.png`` — Fig. 5, Square with inscribed/escribed circles and rotated inscribed square, labeled ``A, B, C, D, E, F`` (``[591, 1330, 861, 1592]``, 270 × 262 px).

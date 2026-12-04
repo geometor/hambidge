@@ -1,0 +1,13 @@
+.. figure:: 0161.g1.png
+   :alt: Fig. 1. Black-figured Kylix 03.784 in the Boston Museum.
+   :class: archival-plate
+
+   Fig. 1. Black-figured Kylix 03.784 in the Boston Museum. (Measured, drawn and analyzed by L. D. Caskey.)
+
+.. figure:: 0161.g2.png
+   :alt: Fig. 2. Boston Eye Kylix 13.83.
+   :class: archival-plate
+
+   Fig. 2. Boston Eye Kylix 13.83. (Measured, drawn and analyzed by L. D. Caskey.)
+
+A large Boston eye kylix, Fig. 2, is a theme in root-two. The overall area ratio is 3.0606. The bowl area is 2.3535. The two handle areas, added, represent .7071, the reciprocal of root-two, and therefore a root-two shape. Each handle area must then be composed of two root-two areas. The bowl area, 2.3535 is composed of two squares plus .7071 divided by two, or two plus .3535. BE, FC are the squares and FG is the area composed of two root-two figures. The areas HI and JK are each a root-two rectangle and JF is the difference between .7071 and unity or .2929.

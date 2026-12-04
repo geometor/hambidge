@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``136``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Continues Chapter XI (``ch_11``).
+- **Print condition:** Light marginal foxing; diagram and text cleanly legible.
+- **Cross-folio continuity:** Opens mid-sentence (``equals .764...``, continuing from p. 135 / folio ``0184``) and ends mid-sentence (``The general construction of the lip``, continuing on p. 137 / folio ``0186``).
+- **Figures:**
+  - ``0185.g1.png`` — Fig. 15, Red-figured Lekythos 08.258.23, Metropolitan Museum, New York (``[662, 197, 1102, 1519]``, 440 × 1322 px). Measured and drawn by the Museum Staff; includes drawn labels ``A, B, C, D``.

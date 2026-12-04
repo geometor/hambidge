@@ -1,0 +1,28 @@
+:folio: 0061
+:page: 42
+:section: ch_03
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Euclid further shows in this proposition that the comprehension of the icosahedron in the same sphere with the other four regular solids involves the side of the hexagon, the side of the decagon and the side of a pentagon inscribed in the same circle. AK, BL are two sides of the decagon and KL, KH, LM or HM the side of the hexagon, and MB is the side of a pentagon.
+
+The geometrical constructions used by Euclid for the comprehension of the five regular solids in the same sphere, suggest another method of determining the root rectangles of dynamic symmetry in a square. This method is based upon the fact that an angle in a semicircle is necessarily a right angle.
+
+.. picture:: 0061.g1.png
+   :alt: Fig. 35 — Square AD with inscribed semicircle on base AC and right-angled triangle ABC meeting at square center B
+   :caption: Fig. 35.
+   :class: archival-plate
+
+.. picture:: 0061.g2.png
+   :alt: Fig. 36 — Root-two rectangle AEFC constructed inside a square by revolving CB to E, with reciprocal diagonal cutting the whole diagonal at G on the semicircle
+   :caption: Fig. 36.
+   :class: archival-plate
+
+The simplest example of this is shown in Fig. 35, where ABC is a right angled triangle. B is also the center of the square AD.
+
+In Fig. 36 the line CB is revolved until it coincides with the side of the square, to determine the point E. The area AEFC is a root-two rectangle. It will be noticed that the diagonal of the reciprocal of the root-two rectangle AEFC cuts the diagonal of the whole at G, and that this point lies on the arc of the semicircle. If the line GC is revolved until it coincides with CE it will determine the point for a root-three rectangle. The poles or eyes of all the root rectangles, that is, the points where the diagonals of their reciprocals cut the diagonals of the whole will lie on the arc of this semicircle and in each case the lines similar to GC of the root-two rectangle will determine the points on CE for each successive rectangle. Fig. 37 suggests the construction for this.
+
+.. picture:: 0061.g3.png
+   :alt: Fig. 37 — Semicircle construction of successive root rectangles (sqrt(1) through sqrt(5)) inside a square using poles lying on the semicircle arc
+   :caption: Fig. 37.
+   :class: archival-plate

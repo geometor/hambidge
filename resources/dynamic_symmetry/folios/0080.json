@@ -1,0 +1,31 @@
+{
+  "folio": "0080",
+  "printed_page": "55",
+  "section": "ch_04",
+  "sections_present": [
+    "ch_04"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0080.g1",
+      "file": "0080.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        232,
+        185,
+        1101,
+        1060
+      ],
+      "figure_number": "16",
+      "label": "Fig. 16. Boston Black-figured Hydria 95.62",
+      "caption": "Fig. 16. Boston Black-figured Hydria 95.62. (Measured and drawn by L. D. Caskey.)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

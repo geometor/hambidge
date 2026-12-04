@@ -1,0 +1,16 @@
+:folio: 0038
+:page: 19
+:section: ch_02
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+CHAPTER TWO: THE ROOT RECTANGLES
+--------------------------------
+
+The determination of the root rectangles seems to have been one of the earliest accomplishments of Greek geometers.\ :sup:`9` In fact, geometry did not become a science until developed by the Greeks from the Egyptian method of planning and surveying. The development of the two branches of the same idea went together. Greek artists, working upon this basis to elaborate and perfect a scheme of design, labored side by side with Greek philosophers, who examined the idea to the end that its basic principles might be understood and applied to the solution of problems of science. How well this work was done, Greek art and Greek geometry testify.
+
+As early as the Sixth Century B. C. Greek geometers were able to “determine a square which would be any multiple of a square on a linear unit.” It is evident that in order to construct such squares the root rectangle must be employed. We find the Greek point of view essentially different from ours, in considering areas of all kinds. We regard a rectangular area as a space inclosed by lines, and the ends and sides of the majority of root rectangles, because these lines are incommensurable, would now be called irrational. The Greeks, however, put them in the rational class, because these lines are commensurable in square.\ :sup:`6` This conception leads directly to another Greek viewpoint which resulted in the evolution of a method employed by them for the solution of geometric problems, to wit, “the application of areas.”\ :sup:`10` Analysis of Greek design shows a similar idea was used in art when rectangular areas were exhausted by the application of other areas, for example, the exhaustion of a rectangle by the application of the squares on the end and the side, in order that the area receiving the application might be clearly understood and its proportional parts used as elements of design. If the square on the end of a root-two rectangle be applied to the area of the rectangle, it “falls short,” is “elliptic,” and the part left over is composed of a square and a root-two rectangle. (See Fig. 1\ *a*.) If the same square be applied to the other end, so as to overlap the first applied square, the area of the rectangle is divided into three squares and three root-two rectangles. (See Fig. 1\ *b*.) And, if the square on the side of a root-two rectangle be applied, it “exceeds,” is “hyperbolic,” and the excess is composed of two squares and one root-two rectangle.\ :sup:`11` (See Fig. 1\ *c*.)
+
+This idea is quite unknown to modern art, but that it is of the utmost importance will be shown in this book by the analyses of the Greek vases.
+
+Let us now consider various methods of construction of the root rectangles,

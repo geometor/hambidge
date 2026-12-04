@@ -1,0 +1,31 @@
+{
+  "folio": "0084",
+  "printed_page": "57",
+  "section": "ch_04",
+  "sections_present": [
+    "ch_04"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0084.g1",
+      "file": "0084.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        329,
+        782,
+        772,
+        1238
+      ],
+      "figure_number": "19",
+      "label": "Fig. 19. Nolan Amphora from Yale",
+      "caption": "Fig. 19. Nolan Amphora from Yale.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

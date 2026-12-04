@@ -1,0 +1,18 @@
+:folio: 0114
+:page: 81
+:section: ch_07
+:kind: body
+:role: body
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+unnecessary. The point A is the intersection of a diagonal of the whole with the diagonal of a whirling square rectangle. The line DE cuts a rectangle of the whirling squares from the square BC.
+
+The width of the bowl divides the total height into two squares, *i. e.*, the width of the bowl is half the height of the vase. The point F, the base of the meander band under the composition, is the center of one of these squares. The error, due to distortion, is shown by the lip at the top of the rectangle.
+
+The scheme of the large dinos and stand, page 83, is a square plus a root-five rectangle, the ratio being 1.4472, the reciprocal .691. This is a monumental piece of pottery and the theme of the design is worth careful study. The general shape appears repeatedly in both archaic and classic Greek art and is the basic motif in
+
+.. picture:: 0114.g1.png
+   :alt: Nolan Amphora 12.236.2 Metropolitan Museum, New York (measured and drawn by the Museum Staff)
+   :caption: Fig. 7. Nolan Amphora 12.236.2 Metropolitan Museum, New York. (Measured and drawn by the Museum Staff.)
+   :class: archival-plate

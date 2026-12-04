@@ -1,0 +1,6 @@
+Folio 0003 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Condition & Content**: Blank front pastedown endpaper with surface mottling and binding hinge on the right margin.
+- **Role**: ``blank`` (skipped in codex assembly).

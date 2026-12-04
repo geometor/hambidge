@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``50``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Chapter IV (``ch_04``).
+- **Cross-folio continuity:** Opens mid-sentence (``square, HL two squares...`` continuing ``HQ is a`` from folio ``0070`` / p. 49).
+- **Orthography & typography:** De-hyphenated intra-page line breaks (``de-pends``, ``en-closing``). Preserved verbatim punctuation (``AB in Fig. 11, is a square``, ``The sides of this square produced, determine``), ``*i. e.*,``, and original subject-verb agreement (``The intersection ... determine`` in the final paragraph). Minor ink flaw on the ``o`` of ``root-two`` on line 1 (unambiguously ``root-two``).
+- **Figures:** Two side-by-side line diagrams cropped individually excluding printed captions:
+  - ``0071.g1.png`` (``Fig. 10.``, bbox ``[317, 457, 828, 1062]``).
+  - ``0071.g2.png`` (``Fig. 11.``, bbox ``[866, 452, 1380, 1055]``).

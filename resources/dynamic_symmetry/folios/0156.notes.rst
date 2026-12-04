@@ -1,0 +1,8 @@
+Folio 0156 (Page 113) — Diplomatic Notes
+========================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: ``DYNAMIC SYMMETRY`` (top center) — ``113`` (top right); omitted from ``0156.rst`` body.
+- **Section**: ``ch_09`` (closing page of Chapter Nine: Skyphoi).
+- **Graphics**: ``0156.g1.png`` — Fig. 18, Yale Skyphos 400 (Stoddard Collection), ``bbox: [187, 166, 1107, 621]``, preserving perimeter labels ``A``, ``F``, ``G``, ``J``, ``I``.
+- **Continuity**: Closes Chapter Nine cleanly; Chapter Ten (Kylikes) begins on p. 114 following any tipped-in plate.

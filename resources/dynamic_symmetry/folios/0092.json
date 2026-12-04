@@ -1,0 +1,48 @@
+{
+  "folio": "0092",
+  "printed_page": "65",
+  "section": "ch_06",
+  "sections_present": [
+    "ch_06"
+  ],
+  "running_header": null,
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0092.g1",
+      "file": "0092.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        417,
+        769,
+        627,
+        318
+      ],
+      "figure_number": "1",
+      "label": "Fig. 1. Half of a root-five rectangle (1 : 1.118) composed of two stacked root-five rectangles",
+      "caption": "Fig. 1.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0092.g2",
+      "file": "0092.g2.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        572,
+        1559,
+        322,
+        287
+      ],
+      "figure_number": "2",
+      "label": "Fig. 2. Double root-five shape subdivided into two squares and four whirling square rectangles",
+      "caption": "Fig. 2.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

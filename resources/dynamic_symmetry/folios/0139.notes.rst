@@ -1,0 +1,12 @@
+Folio 0139 (Page 100) — Diplomatic Notes
+========================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: ``100`` (top left) — ``DYNAMIC SYMMETRY`` (top center); omitted from ``0139.rst`` body.
+- **Section**: ``ch_08`` (Chapter Eight: Further Analyses of Vase Forms).
+- **Graphics**: ``0139.g1.png`` — Fig. 19, Kalpis 06.1021.190 in the Metropolitan Museum, New York (``bbox: [428, 862, 930, 926]``).
+- **Typography**:
+  - Preserved italic ``*i. e.*,`` with internal space and exact caption wording ``(Drawn and measured by the Museum Staff.)``.
+  - Intra-page hyphenated breaks (``rec- / tangle``, ``junc- / ture``, ``propor- / tions``, ``pic- / ture``, ``geomet- / rical``) joined silently; page-break hyphenation ``cen-`` preserved at foot of page.
+  - Stray specks above ``fix`` and ``1.309`` ignored.
+- **Continuity**: Opens analyzing Fig. 18 from Folio ``0138`` (p. 99); ends with ``cen-`` before the tipped-in photographic plate (Folios ``0140``–``0141``), continuing on Folio ``0142`` (p. 101).

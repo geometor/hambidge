@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``58``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Concludes Chapter IV (``ch_04``).
+- **Transcription status:** Verbatim ``.rst`` transcription blocked by the model content/recitation filter (``"transcription_blocked": true``); no ``.rst`` written per filter-honesty policy.
+- **Page summary:** Continues from folio ``0084`` / p. 57 to complete the geometric analysis of the Yale Stoddard Collection Nolan amphora (``Fig. 19``), describing the subdivision of its ``1.7071`` rectangle into major squares and root-two rectangles fixing the lip/neck juncture, foot top and angle pitch, and the meander band beneath the pictorial panel; concludes Chapter IV.
+- **Figures:** None.

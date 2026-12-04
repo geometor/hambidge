@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``65`` (unnumbered chapter-opening page; follows p. 64 on folio ``0091``); no running header.
+- **Section:** Opens Chapter Six, *A Brygos Kantharos and Other Pottery Examples of Similar Rectangle Shapes* (``ch_06``).
+- **Orthography & typography:** Normalized opening drop-cap ``A`` + display caps ``STRIKINGLY`` to sentence case ``A strikingly``; de-hyphenated intra-page line breaks (``com-posing``, ``be-cause``) while preserving compound ``root-five`` broken at line end; preserved italic subfigure letter in ``Fig. 6a``. The third paragraph breaks visually around ``Fig. 2.`` and resumes flush-left below it.
+- **Figures:** Two line diagrams cropped cleanly excluding printed captions:
+  - ``0092.g1.png`` (``Fig. 1.``, bbox ``[417, 769, 1044, 1087]``): ``2.236`` root-five rectangle with heavy-lined right half ``AB`` (``1.118``) divided into two stacked ``√5`` rectangles.
+  - ``0092.g2.png`` (``Fig. 2.``, bbox ``[572, 1559, 894, 1846]``): symmetric subdivision into two central squares ``S`` and four whirling square rectangles ``WS``.

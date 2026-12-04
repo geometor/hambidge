@@ -1,0 +1,9 @@
+.. figure:: 0185.g1.png
+   :alt: Fig. 15. Red-figured Lekythos 08.258.23, Metropolitan Museum, New York.
+   :class: archival-plate
+
+   Fig. 15. Red-figured Lekythos 08.258.23, Metropolitan Museum, New York. (Measured and drawn by the Museum Staff.)
+
+equals .764, the reciprocal of 1.309, or it may be treated as a square plus .528. This fraction is the reciprocal of 1.8944, *i. e.*, a square plus two root-five rectangles. Analysis shows that the second was the method of subdivision used by the Greek designer.
+
+AB is the major square and BC the rectangle consisting of a square and two root-five rectangles. DE is this secondary square and DC, EB the two root-five shapes. GH are two points obtained by the intersection of the diagonal of the whole with the side of the major square. The general construction of the lip

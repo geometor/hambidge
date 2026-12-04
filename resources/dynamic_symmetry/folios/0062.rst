@@ -1,0 +1,19 @@
+:folio: 0062
+:page: 43
+:section: ch_03
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+The geometrical fact established by Euclid that if a circle is described with a side of a whirling square rectangle as radius, this line equals the side of a hexagon, the end of the rectangle, the side of a decagon and the diagonal of the rectangle, the side of a pentagon, all inscribed in this same circle, suggests the construction of Figs. 39 and 40.
+
+.. picture:: 0062.g1.png
+   :alt: Fig. 39 — Circle with radius AB inscribed in square JK showing whirling square rectangle with diagonal AC, pentagon side AD, decagon side AE, and derived proportional areas
+   :caption: Fig. 39.
+   :class: archival-plate
+
+.. picture:: 0062.g2.png
+   :alt: Fig. 40 — Circle of radius AC with hexagon side AB, equilateral triangle sides BD and EF, four bisected whirling square rectangles AH, AG, CI, CJ, and root-three area DF
+   :caption: Fig. 40.
+   :class: archival-plate
+
+In Fig. 39, AC is the diagonal of a whirling square rectangle, BC the end and AB the side. AD is the side of a pentagon and AE is the side of a decagon. The line DG is a diagonal of a pentagon inscribed in the circle, and it cuts the side of the whirling square rectangle at H. The area BH is equal to two squares and AH is composed of two root-five rectangles, while HM is equal to four such shapes. The line PI passes through the point E of the decagon. AI is equal to two whirling square rectangles, while PC is equal to a 1.309 shape. NL is an area represented by the ratio 2.118 or 1.618 plus .5. This area is also equal to two root-five rectangles plus a square, 1.118 plus 1. JK is a square escribing the circle with radius AB and ML is a whirling square rectangle in the center. The areas MJ and LK are each composed of two whirling square rectangles plus two squares. In Fig. 40 AB is the side of a hexagon equal to AC, the radius of the circle. BD, EF are sides of two equilateral triangles. These two lines divide each of the four whirling square rectangles AH, AG, CI and CJ into two equal parts. The area DF is a root-three rectangle.

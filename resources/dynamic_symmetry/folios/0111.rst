@@ -1,0 +1,18 @@
+:folio: 0111
+:page: 78
+:section: ch_07
+:kind: body
+:role: body
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0111.g1.png
+   :alt: Nolan Amphora 10.184, Boston Museum (geometric analysis diagram)
+   :caption: Fig. 4. Nolan Amphora 10.184, Boston Museum.
+   :class: archival-plate
+
+shape of 1.809 and the bowl width is exactly one half the height. The meander at the base of the composition is placed on the half division of the square AB. The foot is exactly one-half the width of the square AB. The whirling square rectangle intersection of the diagonal of AH with the diagonal of LM determines the juncture of neck and body. The rectangle NO, which encloses the foot, is composed of two root-five shapes. IJ is equal to the width of the foot.
+
+Nolan amphora 01.18 in the Boston Museum apparently has the same ratio as 01.16, Fig. 6, *a* and *b*. The paintings seem to be by the same hand. In this example, however, there is a slight error as shown by the handles. The two vases have exactly the same height but the bowl of 01.18 is wider than 01.16. Otherwise the proportions are nearly the same.
+
+The ratio 1.809 appears in amphora 01.16. This area is composed of a square

@@ -1,0 +1,7 @@
+Folio 0055 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 36, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter Three (``ch_03``).
+- **Typography**: Original punctuation (``Fig. 21, has``), ``*i. e.*,``, and non-hyphenated ``root five`` in paragraph 2 (alongside hyphenated ``root-five`` elsewhere) preserved verbatim.
+- **Diagrams**: Four line diagrams cropped cleanly: ``0055.g1.png`` (Fig. 18), ``0055.g2.png`` (Fig. 19), ``0055.g3.png`` (Fig. 20), and ``0055.g4.png`` (Fig. 21), splitting Figs. 18 and 19 cleanly in the blank channel (x=858..864) between Fig. 18's right dimension labels and Fig. 19's left letter labels.

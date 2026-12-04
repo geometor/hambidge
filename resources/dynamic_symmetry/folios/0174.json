@@ -1,0 +1,30 @@
+{
+  "folio": "0174",
+  "printed_page": "127",
+  "section": "ch_11",
+  "sections_present": [
+    "ch_11"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0174.g1",
+      "file": "0174.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        457,
+        685,
+        612,
+        496
+      ],
+      "figure_number": "Fig. 5",
+      "label": "Fig. 5. Dinos 13.205, Boston Museum.",
+      "caption": "Fig. 5. Dinos 13.205, Boston Museum. (Measured and drawn by L. D. Caskey.)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

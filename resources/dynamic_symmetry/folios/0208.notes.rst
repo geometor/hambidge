@@ -1,0 +1,18 @@
+:folio: 0208
+:page: 159
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Philological & Archival Audit — Folio 0208 (p. 159)
+===================================================
+
+- **Witness**: Internet Archive ``ia:dynamicsymmetryg00hamb`` (1600×2524 px, ``white_point: [246, 246, 246]``).
+- **Section**: Notes — concludes Note VII, presents **NOTE VIII.** (drop-cap ``R``) and **NOTE IX.** (drop-cap ``T``), and opens **NOTE X.** (drop-cap ``T``) on recto page 159 (running header ``DYNAMIC SYMMETRY``).
+- **Transcription Status**: ``transcription_blocked: true`` — verbatim RST transcription was blocked by automated recitation/content safety filters and is omitted cleanly per filter-honesty protocol.
+- **Content Overview**:
+  - **Note VII (conclusion)**: Reciprocal of :math:`\sqrt{5}` (``2.236`` and ``.4472``; five reciprocal areas comprise the root-five rectangle; perpendicular diagonals of reciprocals). Faint reader pencil double-slash marks appear in the right margin beside lines 6–7.
+  - **Note VIII**: Observes that root-two and root-three rectangles do not combine with root-five and whirling-square themes and do not appear in plants, human anatomy, or Greek statuary.
+  - **Note IX**: Substitute extreme-and-mean-ratio summation series ``118, 191, 309, 500, 809, 1309, 2118, 3427, 5545, 6854, 8972, 14517`` (note printed arithmetic slip ``5 into 1309`` where ``500`` was intended, and ``5545 + 3427 = 8972`` with ``6854`` interleaved; ratios ``1.618``, ``2.618``, ``4.236``).
+  - **Note X (opening)**: Construction of root rectangles via "string stretching" and Pythagorean right triangles, quoting Allman (*Greek Geometry*, p. 24) and Plato's *Theaetetus* on Theodorus (continuing onto folio ``0209``).
+- **Figure Inventory**: None (pure prose).

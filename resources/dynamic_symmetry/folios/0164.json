@@ -1,0 +1,46 @@
+{
+  "folio": "0164",
+  "printed_page": "119",
+  "section": "ch_10",
+  "sections_present": [
+    "ch_10"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0164.g1",
+      "file": "0164.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        147,
+        192,
+        1196,
+        434
+      ],
+      "figure_number": "Fig. 6",
+      "label": "Fig. 6. Kylix 06.1021.167, Metropolitan Museum, New York.",
+      "caption": "Fig. 6. Kylix 06.1021.167, Metropolitan Museum, New York. (Measured and drawn by the Museum Staff.)",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0164.g2",
+      "file": "0164.g2.png",
+      "kind": "diagram",
+      "bbox": [
+        138,
+        856,
+        1221,
+        432
+      ],
+      "figure_number": "Fig. 7",
+      "label": "Fig. 7. Boston Kylix 95.35.",
+      "caption": "Fig. 7. Boston Kylix 95.35. (Measured, drawn and analyzed by L. D. Caskey.)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

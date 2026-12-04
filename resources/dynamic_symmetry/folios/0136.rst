@@ -1,0 +1,26 @@
+:folio: 0136
+:page: 97
+:section: ch_08
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+tangle and represents the difference between the root-five rectangle AB and the double whirling square area AH. The meander bands, which define the limits of the pictorial composition, are related to the general proportion of the 1.382 rectangle.
+
+.. picture:: 0136.g1.png
+   :alt: Geometric construction diagram Fig. 13 showing a .382 area composed of a square and whirling square rectangle AB, major square AC, and diagonal intersection D
+   :caption: Fig. 13.
+   :class: archival-plate
+
+.. picture:: 0136.g2.png
+   :alt: Geometric construction diagram Fig. 14 showing a 1.382 rectangle divided into two halves, each composed of a square S plus a root-five figure
+   :caption: Fig. 14.
+   :class: archival-plate
+
+When a 1.382 rectangle is divided into two parts, as in Fig. 14, each half is composed of a square plus a root-five figure. The bottom of the meander band at the base of the figure composition passes through the center of this square. The .382 area of a 1.382 rectangle is composed of a square plus a whirling square rectangle, see Fig. 13.
+
+AB is the whirling square rectangle. AC is its major square and D is the intersection of diagonals to these two shapes. This point marks the top of the mean-
+
+.. picture:: 0136.g3.png
+   :alt: Geometric construction diagram Fig. 15 showing vertical pelike containing rectangle with labeled points A, B, C, D, E, F marking meander band and handle proportions
+   :caption: Fig. 15.
+   :class: archival-plate

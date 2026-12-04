@@ -1,0 +1,19 @@
+“defect” and the area left over is composed of two squares and one root-two rectangle, as shown in *b*, Fig. 4. The same construction is used, working from the other end of the major shape, as shown in Fig. 4\ *c*.
+
+.. figure:: 0066.g1.png
+   :alt: Diagram Fig. 5 showing secondary square and root-two rectangle determined by lines through the centers of the four small corner squares
+   :class: archival-plate
+
+   Fig. 5.
+
+Through the centers of the small squares on each corner, lines are drawn parallel to the sides of the major figure. These lines determine the secondary square and root-two rectangle, shown in Fig. 5. A diagonal to this secondary shape determines the angle pitch of the lip, and its thickness, also the width of its base, and the width of the neck. (See Fig. 1.) LK is this line.
+
+The foot of the amphora is proportioned by the small root-two figure and two squares at the base. DE is the root-two rectangle. A square is placed in the center of this shape, being CB. The width of the ring above the foot is the side of this square. The width of the top of the foot exhibits an interesting manipulation of the square and root-two figures at the base of the design. The line AB in Fig. 1 brings out the point. AB is a derived root-two rectangle, and its diagonal is cut at J by a line through the point I. The thickness of the foot and its width at the bottom are determined by the diagonal and perpendicular of the root-two shape DE. (Fig. 1.)
+
+The thickness of the ring above the foot is established by the line AB, in Fig. 6, a diagonal to a square and a root-two rectangle, intersecting the side of the square at C.
+
+.. figure:: 0066.g2.png
+   :alt: Diagram Fig. 6 showing a square and adjacent root-two rectangle with diagonal AB intersecting the side of the square at C
+   :class: archival-plate
+
+   Fig. 6.

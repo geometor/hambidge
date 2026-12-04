@@ -1,0 +1,31 @@
+{
+  "folio": "0075",
+  "printed_page": "52",
+  "section": "ch_04",
+  "sections_present": [
+    "ch_04"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0075.g1",
+      "file": "0075.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        513,
+        229,
+        725,
+        994
+      ],
+      "figure_number": "13",
+      "label": "Fig. 13. Bronze Oinochoe in the Boston Museum",
+      "caption": "Fig. 13. Bronze Oinochoe in the Boston Museum. (Measured and drawn by L. D. Caskey.)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

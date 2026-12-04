@@ -1,0 +1,8 @@
+Folio 0057 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 38, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter Three (``ch_03``).
+- **Footnote**: Bottom-of-page asterisk footnote (``* Euclid, XIII, I, in substance proves...``) encoded as folio-scoped footnote ``[#f0057_1]_``; original Roman numeral ``I`` in ``XIII, I`` preserved verbatim.
+- **Typography**: Original comma placement (``expressed also, as``, ``Fig. 28, consists``) preserved verbatim. Note that on the facing page (folio 0058, p. 39), the captions for Figs. 27 and 28 are printed transposed relative to the descriptions at the bottom of this page.
+- **Diagrams**: Three line diagrams cropped cleanly: ``0057.g1.png`` (Fig. 24), ``0057.g2.png`` (Fig. 25), and ``0057.g3.png`` (Fig. 26), cleanly split in the blank channel (x=873..879) between Fig. 25's right-edge labels and Fig. 26's left border.

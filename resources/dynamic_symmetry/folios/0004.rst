@@ -1,0 +1,8 @@
+:folio: 0004
+:section: frontmatter
+:role: blank
+:witness: ia:dynamicsymmetryg00hamb
+
+*[Front free endpaper recto bearing handwritten library call number "3-MPEK" at lower right and Internet Archive 2008 digitization watermark ("Digitized by the Internet Archive in 2008 with funding from Microsoft Corporation", http://www.archive.org/details/dynamicsymmetryg00hamb).]*
+
+*[No original publisher text or illustrations present.]*

@@ -1,0 +1,30 @@
+{
+  "folio": "0176",
+  "printed_page": null,
+  "section": "ch_11",
+  "sections_present": [
+    "ch_11"
+  ],
+  "running_header": null,
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "plate",
+  "graphics": [
+    {
+      "id": "0176.g1",
+      "file": "0176.g1.png",
+      "kind": "plate",
+      "bbox": [
+        118,
+        93,
+        1305,
+        1825
+      ],
+      "figure_number": null,
+      "label": "A Black Glaze Oinochoe from the Stoddard Collection at Yale",
+      "caption": "A BLACK GLAZE OINOCHOE FROM THE STODDARD COLLECTION AT YALE. A theme in square and root-five.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "folio": "0125",
+  "page": "88",
+  "section": "ch_07",
+  "role": "body",
+  "skip": false,
+  "transcription_blocked": true,
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0125.g1.png",
+      "svg_file": "",
+      "type": "diagram",
+      "kind": "diagram",
+      "bbox": [421, 208, 924, 817],
+      "caption": "Fig. 15. Large Bell Krater 10.185 with lug handles in the Boston Museum. (Drawn, measured and analyzed by L. D. Caskey.)",
+      "alt": "Large Bell Krater 10.185 with lug handles in the Boston Museum, drawn, measured and analyzed by L. D. Caskey",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Folio 0132 (Page 93) — Diplomatic Notes
+=======================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: ``DYNAMIC SYMMETRY`` (top center) — ``93`` (top right); omitted from ``0132.rst`` body.
+- **Section**: ``ch_08`` (Chapter Eight: Further Analyses of Vase Forms).
+- **Graphics** (4 analytical diagrams):
+  - ``0132.g1.png`` — Fig. 3, Red-figured Pelike G. R. 580, Metropolitan Museum, New York (``bbox: [410, 186, 617, 799]``).
+  - ``0132.g2.png`` — Fig. 4, whirling square rectangle with reciprocal ``AB``, square ``AC``, and diagonal intersection ``D`` (``bbox: [132, 1484, 360, 548]``).
+  - ``0132.g3.png`` — Fig. 5, overlapping whirling square rectangles ``A, B, C, D, E`` (``bbox: [504, 1484, 434, 549]``).
+  - ``0132.g4.png`` — Fig. 6, whirling square rectangle with numerical edge labels ``1.618``, ``.618``, ``.382`` and points ``A``–``G`` (``bbox: [936, 1484, 376, 558]``).
+- **Layout Note**: Figs. 4, 5, and 6 are printed side-by-side in a horizontal row across the bottom of p. 93 and are cropped cleanly as three separate graphics.
+- **Continuity**: Opens mid-sentence (``actually used because...``) continuing from Folio ``0131`` (p. 92); ends cleanly with ``See Fig. 5.`` followed by Figs. 4–6.

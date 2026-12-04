@@ -1,0 +1,11 @@
+Folio 0145 (Page 104) — Diplomatic Notes
+========================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: ``104`` (top left) — ``DYNAMIC SYMMETRY`` (top center); omitted from ``0145.rst`` body.
+- **Section**: ``ch_08`` (closing page of Chapter Eight: Further Analyses of Vase Forms).
+- **Graphics**: None (``graphics: []``).
+- **Typography**:
+  - Preserved italic ``*i. e.*,`` with internal space in both paragraphs.
+  - Intra-page hyphenated breaks (``rec- / tangle``, ``com- / posed``) joined silently.
+- **Continuity**: Opens continuing ``It / also cuts...`` from Folio ``0144`` (p. 103); closes Chapter Eight cleanly at ``or the ratio 4.236.``.

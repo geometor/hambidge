@@ -1,0 +1,31 @@
+{
+  "folio": "0163",
+  "printed_page": "118",
+  "section": "ch_10",
+  "sections_present": [
+    "ch_10"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "0163.g1",
+      "file": "0163.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        257,
+        787,
+        1224,
+        450
+      ],
+      "figure_number": "Fig. 5",
+      "label": "Fig. 5. New York Kylix by Nikosthenes.",
+      "caption": "Fig. 5. New York Kylix by Nikosthenes. (Measured and drawn by the Museum Staff.)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

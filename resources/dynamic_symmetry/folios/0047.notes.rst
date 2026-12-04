@@ -1,0 +1,8 @@
+Folio 0047 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 28, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter Two (``ch_02``).
+- **Typography**: Preserves original spacing in ``at the points D F.`` (no conjunction or comma between ``D`` and ``F``).
+- **Diagrams**: Two line diagrams cropped cleanly: ``0047.g1.png`` (Fig. 17, preserving exterior labels ``A`` and ``B`` on right and interior labels ``C``, ``D``, ``F``, ``G``, ``E``) and ``0047.g2.png`` (Fig. 18, Egyptian bas-relief line drawing).
+- **Continuity**: Resumes mid-sentence from folio 0045 (p. 26) across full-page illustration folio 0046 (p. 27).

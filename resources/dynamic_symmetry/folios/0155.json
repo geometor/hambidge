@@ -1,0 +1,36 @@
+{
+  "folio": "0155",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "page": "112",
+  "section": "ch_09",
+  "role": "body",
+  "kind": "body",
+  "skip": false,
+  "running_header": "DYNAMIC SYMMETRY",
+  "language": "en",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0155.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [364, 209, 1100, 612],
+      "size": [1100, 612],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Fig. 16. Yale Skyphos 397."
+    },
+    {
+      "id": "g2",
+      "file": "0155.g2.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [373, 1265, 1095, 620],
+      "size": [1095, 620],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Fig. 17. Yale Skyphos 399."
+    }
+  ]
+}

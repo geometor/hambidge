@@ -1,0 +1,75 @@
+{
+  "folio": "0058",
+  "printed_page": "39",
+  "section": "ch_03",
+  "sections_present": [
+    "ch_03"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0058.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        228,
+        183,
+        398,
+        384
+      ],
+      "caption": "Fig. 27.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "g2",
+      "file": "0058.g2.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        818,
+        184,
+        381,
+        379
+      ],
+      "caption": "Fig. 28.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "g3",
+      "file": "0058.g3.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        230,
+        1021,
+        366,
+        354
+      ],
+      "caption": "Fig. 29. The Pythagorean Pentagram Symbol.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "g4",
+      "file": "0058.g4.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        824,
+        1021,
+        370,
+        352
+      ],
+      "caption": "Fig. 30. Diagram from Euclid XIII, 8.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

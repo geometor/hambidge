@@ -1,0 +1,8 @@
+Folio 0034 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 15, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter 1 (``ch_01``).
+- **Orthography**: Preserves original hyphenation distinction (``one third`` twice in line 2, ``one-third`` in line 9, ``one-fourth`` in the final paragraph), absence of serial comma in ``AB, BC and CD``, and exact printed caption ``Fig. 13`` without trailing period (contrasting with ``Fig. 14a.`` and ``Fig. 14b.``).
+- **Diagrams**: Three line diagrams cropped cleanly: ``0034.g1.png`` (Fig. 13, labeled ``A``, ``B``, ``C``, ``D`` along the right vertical edge), ``0034.g2.png`` (Fig. 14a), and ``0034.g3.png`` (Fig. 14b).
+- **Continuity**: Opens mid-word with ``tangle`` continuing ``rec-`` from folio 0033 (p. 14); ends mid-sentence (``the area of``), continuing at the top of folio 0035 (p. 16).

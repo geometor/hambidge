@@ -1,0 +1,17 @@
+"systems" of proportion which have been produced. Indeed, so many of these "systems" have appeared during the past fifty or seventy-five years that a list of even their names would be wearisome.\ [#f0189_1]_
+
+.. figure:: 0189.g1.png
+   :alt: Fig. 6. Concentric series of squares and binary circles.
+   :class: archival-plate
+
+   Fig. 6.
+
+The discovery of the design value of the regular figures of area is spontaneous. These shapes appear in the decoration, and often in the building construction, of many peoples. Apparently continued use of these elementary forms inevitably produces a system that is eventually recognizable as a definite art product of a people or an age. This is true of Saracenic, Byzantine, Norman or Gothic art. In decoration, especially, the themes are recognizable by inspection. The student of symmetry can hardly make a mistake in following out the pattern theme in any style of art where the regular figures are used. In many styles of architecture and decoration, other than the Greek and the Egyptian, root-two and root-three rectangles often may be found but they are always used in the static manner. In Greece or in Egypt they were used in the dynamic manner. In static symmetry these two rectangles are produced as logical divisions of some regular figure. The central area of a hexagon, as in Fig. 7, is a root-three rectangle.
+
+The heavy line part of Fig. 8 is a root-two rectangle.
+
+Either of these rectangles would be obtained in a multiplicity of ways from the simple pattern forms made by squares and equilateral triangles.
+
+That squares and equilateral triangles are not found oftener in Greek and Egyptian design is indeed remarkable. The Choragic Monument of Lysicrates is a Greek example of a building in which an equilateral triangle appears and
+
+.. [#f0189_1] The reader is referred to Gwilt's "Encyclopedia of Architecture," section on Proportion, for a fairly complete list, with some detailed explanation, of these "systems." Also Leonardo da Vinci's sketch books, the Note Book of Villars de Honecourt, a Twelfth Century French architect, and the published works of Viollet le Duc.

@@ -1,0 +1,13 @@
+:folio: 0103
+:page: 74
+:section: ch_06
+:kind: body
+:role: body
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+through the center of the overall shape. The points K and L lie on the diagonals to the two squares CD and CE. The points M and N are intersections of the diagonals of the whole with the diagonals of the whirling square rectangle.
+
+The arrangement and proportioning of detail in kalpis 91.225 differs but little from that of 91.224 except in size, the latter being slightly larger.
+
+A large volute krater in the Boston Museum, 90.153, is composed in a double root-five rectangle. AB, BC are the two root-five shapes and GE is a square. A slight error is shown at the top where the handle volutes exceed the containing area. The large square, however, and the complete theme in the arrangement of detail, justify the analysis. The width of the foot as end and the height of the bowl furnish another root-five rectangle of which SU is the square and QS, UR are two whirling square rectangles.

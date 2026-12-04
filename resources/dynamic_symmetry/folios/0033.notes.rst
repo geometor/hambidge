@@ -1,0 +1,8 @@
+Folio 0033 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 14, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter 1 (``ch_01``).
+- **Endnote Calls**: Superscript references ``6`` (after ``square.``) and ``7`` (after ``whole.``) appear in the prose without bottom-of-page footnote text on this folio (notes are collected later in the volume); preserved verbatim via ``:sup:``.
+- **Diagrams**: Six line diagrams cropped cleanly with 14 px margins: ``0033.g1.png`` (Fig. 9, labeled ``A``, ``B``, ``C``, ``D`` with side dots), ``0033.g2.png`` (Fig. 10), ``0033.g3.png`` (Fig. 11a), ``0033.g4.png`` (Fig. 11b), ``0033.g5.png`` (Fig. 12a, labeled ``E``, ``D``, ``A``, ``B``, ``C``), and ``0033.g6.png`` (Fig. 12b).
+- **Continuity**: Final word ``rec-`` is hyphenated across the page break and continues as ``tangle`` at the top of folio 0034 (p. 15).

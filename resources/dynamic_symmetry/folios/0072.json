@@ -1,0 +1,31 @@
+{
+  "folio": "0072",
+  "printed_page": null,
+  "section": "ch_04",
+  "sections_present": [
+    "ch_04"
+  ],
+  "running_header": null,
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "plate",
+  "graphics": [
+    {
+      "id": "0072.g1",
+      "file": "0072.g1.png",
+      "kind": "plate",
+      "type": "plate",
+      "bbox": [
+        81,
+        157,
+        1335,
+        1694
+      ],
+      "figure_number": null,
+      "label": "A White-Ground Pyxis, Metropolitan Museum, New York",
+      "caption": "A WHITE-GROUND PYXIS, METROPOLITAN MUSEUM, NEW YORK (Compare with the Boston White-Ground Pyxis) — A theme in root-two",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

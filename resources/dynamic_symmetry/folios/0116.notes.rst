@@ -1,0 +1,6 @@
+Folio 0116 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), unnumbered tipped-in museum photographic plate between printed pp. 82 and 83 (Chapter VII, ``ch_07``).
+- **Printed caption layout**: Two centered lines below the black-bordered halftone photograph: line 1 in all capitals ``A DINOS AND STAND, MUSEUM OF FINE ARTS, BOSTON``; line 2 in roman ``A design theme in square and root-five``.
+- **Graphics**: One halftone museum photographic plate cropped: ``0116.g1.png`` (``kind: plate``, ``invert_png: false``, ``:class: museum-plate``).

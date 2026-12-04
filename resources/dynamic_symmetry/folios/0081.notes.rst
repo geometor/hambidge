@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``56``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Chapter IV (``ch_04``).
+- **Cross-folio continuity:** Opens mid-sentence (``composed of two squares...`` continuing ``The excess area FB is`` from folio ``0080`` / p. 55) and ends mid-sentence (``diagonal of the`` continuing on folio ``0084`` / p. 57 after the tipped-in Boston hydria plate ``0082`` and its blank verso ``0083``).
+- **Orthography & typography:** De-hyphenated intra-page line break (``de-termines``); preserved verbatim hyphenation ``angle-pitch``.
+- **Figures:** Two line diagrams cropped cleanly excluding running header, prose lines, and printed captions:
+  - ``0081.g1.png`` (``Fig. 17.``, bbox ``[302, 203, 1432, 725]``): Fogg Museum black-figured kylix elevation including outer vertex labels ``A``, ``N``, ``E``, ``J``, ``G``, ``S``, ``O``, ``T``, ``I``, ``F``.
+  - ``0081.g2.png`` (``Fig. 18.``, bbox ``[511, 1061, 1247, 2051]``): Boston Museum root-two oinochoe elevation.

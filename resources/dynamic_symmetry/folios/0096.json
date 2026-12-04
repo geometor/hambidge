@@ -1,0 +1,31 @@
+{
+  "folio": "0096",
+  "printed_page": null,
+  "section": "ch_06",
+  "sections_present": [
+    "ch_06"
+  ],
+  "running_header": null,
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "plate",
+  "graphics": [
+    {
+      "id": "0096.g1",
+      "file": "0096.g1.png",
+      "kind": "plate",
+      "type": "plate",
+      "bbox": [
+        42,
+        391,
+        1459,
+        1331
+      ],
+      "figure_number": null,
+      "label": "Brygos Kantharos, Museum of Fine Arts, Boston",
+      "caption": "IN THE WRITER’S OPINION THIS KANTHAROS IS ONE OF THE FINEST OF GREEK CUPS — A theme in double root-five",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

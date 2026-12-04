@@ -1,0 +1,7 @@
+Folio 0015 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Condition & Content**: Unnumbered copyright verso of the title page bearing two centered lines (``COPYRIGHT, 1920, BY / YALE UNIVERSITY PRESS``). Bears NYPL accession stamp at top center (``THE NEW YORK PUBLIC LIBRARY / 872746 / ASTOR, LENOX AND TILDEN FOUNDATIONS / R 1920 L``) and the reverse of the blind perforated library stamp at lower left (both omitted from diplomatic transcription).
+- **Figures / Plates**: None.
+- **Section**: ``frontmatter`` (copyright verso).

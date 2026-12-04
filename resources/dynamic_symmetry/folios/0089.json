@@ -1,0 +1,48 @@
+{
+  "folio": "0089",
+  "printed_page": "62",
+  "section": "ch_05",
+  "sections_present": [
+    "ch_05"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0089.g1",
+      "file": "0089.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        443,
+        200,
+        811,
+        482
+      ],
+      "figure_number": "3",
+      "label": "Fig. 3. Small Cup in the Stoddard Collection at Yale",
+      "caption": "Fig. 3. Small Cup in the Stoddard Collection at Yale. (A theme in root-three.)",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0089.g2",
+      "file": "0089.g2.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        334,
+        1129,
+        1061,
+        621
+      ],
+      "figure_number": "4",
+      "label": "Fig. 4. Skyphos 160 in the Stoddard Collection at Yale",
+      "caption": "Fig. 4. Skyphos 160 in the Stoddard Collection at Yale.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

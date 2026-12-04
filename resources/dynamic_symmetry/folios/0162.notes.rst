@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``117``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Continues Chapter X (``ch_10``).
+- **Print condition:** Crisp typography and diagrams; minor paper grain.
+- **Figures:**
+  - ``0162.g1.png`` — Fig. 3, Yale Kylix 167 (``[139, 195, 1340, 701]``, 1201 × 506 px). Includes vertices ``A``–``Q`` and baseline ratio ticks ``.3455, .559, .809, .559, .3455``.
+  - ``0162.g2.png`` — Fig. 4, Kylix 92.2654, Boston (``[144, 1315, 1370, 1988]``, 1226 × 673 px). Includes drawn geometric construction lines and labels ``A, B, C, D, E, F, G``.

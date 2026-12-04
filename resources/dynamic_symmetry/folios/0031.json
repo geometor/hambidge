@@ -1,0 +1,78 @@
+{
+  "folio": "0031",
+  "printed_page": "12",
+  "section": "ch_01",
+  "sections_present": [
+    "ch_01"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0031.g1",
+      "file": "0031.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        601,
+        380,
+        566,
+        272
+      ],
+      "figure_number": 3,
+      "label": "Fig. 3",
+      "caption": "Fig. 3. Right triangle with mean proportional altitude B on hypotenuse segments A and C.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0031.g2",
+      "file": "0031.g2.png",
+      "kind": "diagram",
+      "bbox": [
+        708,
+        853,
+        360,
+        252
+      ],
+      "figure_number": 4,
+      "label": "Fig. 4",
+      "caption": "Fig. 4. Three equi-angular radii vectors drawn in the logarithmic shell curve.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0031.g3",
+      "file": "0031.g3.png",
+      "kind": "diagram",
+      "bbox": [
+        700,
+        1261,
+        379,
+        247
+      ],
+      "figure_number": 5,
+      "label": "Fig. 5",
+      "caption": "Fig. 5. Right triangle ACB inscribed in the logarithmic spiral.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0031.g4",
+      "file": "0031.g4.png",
+      "kind": "diagram",
+      "bbox": [
+        697,
+        1778,
+        387,
+        246
+      ],
+      "figure_number": 6,
+      "label": "Fig. 6",
+      "caption": "Fig. 6. Right triangle DBC and continued right-angle spiral inscribed in the logarithmic curve.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "folio": "0065",
+  "printed_page": "46",
+  "section": "ch_04",
+  "sections_present": [
+    "ch_04"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0065.g1",
+      "file": "0065.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        662,
+        320,
+        444,
+        445
+      ],
+      "figure_number": "2",
+      "label": "Fig. 2. Rectangle of the Amphora design",
+      "caption": "Fig. 2. The shaded area shows the rectangle of the Amphora design.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0065.g2",
+      "file": "0065.g2.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        592,
+        1013,
+        616,
+        499
+      ],
+      "figure_number": "3a, 3b",
+      "label": "Fig. 3a and Fig. 3b. Square and diagonal construction",
+      "caption": "Fig. 3a. and Fig. 3b.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0065.g3",
+      "file": "0065.g3.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        378,
+        1625,
+        1062,
+        499
+      ],
+      "figure_number": "4a, 4b, 4c",
+      "label": "Fig. 4a, Fig. 4b, and Fig. 4c. Applied root-two rectangle in defect",
+      "caption": "Fig. 4a., Fig. 4b., and Fig. 4c.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

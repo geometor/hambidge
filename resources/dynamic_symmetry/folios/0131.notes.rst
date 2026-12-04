@@ -1,0 +1,12 @@
+Folio 0131 (Page 92) — Diplomatic Notes
+=======================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: ``92`` (top left) — ``DYNAMIC SYMMETRY`` (top center); omitted from ``0131.rst`` body.
+- **Section**: ``ch_08`` (Chapter Eight: Further Analyses of Vase Forms).
+- **Graphics**: ``0131.g1.png`` — black-on-white analytical line diagram of Fig. 2, Pelike 03.793, Boston Museum, cropped tightly to ``bbox: [561, 197, 634, 813]``.
+- **Notation & Typography**:
+  - ``1 : 1.854`` and ``.618 x 3 = 1.854`` encoded with ``:math:``.
+  - Hyphenated line breaks (``rela- / tion``, ``rec- / tangles``, ``ex- / pressed``, ``Arithmeti- / cally``) joined silently.
+  - Stray paper/ink specks above ``1.309`` and ``small`` ignored.
+- **Continuity**: Opens continuing the final sentence of Folio ``0130`` (``IJ is a 1.382 shape.`` — wait: Folio ``0130`` ends ``...rectangles and`` so ``and IJ is a 1.382 shape.`` merges seamlessly across the page break even though Fig. 2 sits at the top of p. 92); ends mid-sentence (``...plus a small fraction was``), continuing on Folio ``0132`` (p. 93).

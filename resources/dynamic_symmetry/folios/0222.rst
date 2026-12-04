@@ -1,0 +1,8 @@
+:folio: 0222
+:page:
+:section: backmatter
+:role: cover
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. Rear cover / Internet Archive ColorChecker calibration target scan (non-content).

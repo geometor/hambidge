@@ -1,0 +1,31 @@
+{
+  "folio": "0074",
+  "printed_page": "51",
+  "section": "ch_04",
+  "sections_present": [
+    "ch_04"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0074.g1",
+      "file": "0074.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        270,
+        190,
+        879,
+        1051
+      ],
+      "figure_number": "12",
+      "label": "Fig. 12. Drawing of Pyxis in the Metropolitan Museum, New York",
+      "caption": "Fig. 12. Drawing of Pyxis in the Metropolitan Museum, New York. (Measurements checked by member Museum Staff.)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

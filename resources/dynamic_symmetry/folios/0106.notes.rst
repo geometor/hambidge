@@ -1,0 +1,8 @@
+Folio 0106 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), chapter-opening p. 75 (unnumbered on the printed page; no running header).
+- **Layout note**: On the printed page, Fig. 1 appears as a headpiece above the three-line display heading ``CHAPTER SEVEN: A HYDRIA, / A STAMNOS, A PYXIS AND / OTHER VASE FORMS``. In RST, the ``----`` chapter heading is placed first so Fig. 1 sits cleanly inside Chapter Seven.
+- **Typography**: Opening drop-cap ``A`` followed by small capitals ``BRONZE`` normalized to prose case ``A bronze``; line-break de-hyphenations: ``fre-quently`` -> ``frequently``, ``pen-tagon`` -> ``pentagon``, ``sub-division`` -> ``subdivision``, ``rec-tangles`` -> ``rectangles``.
+- **Continuity**: Opens Chapter VII (``ch_07``); ends mid-sentence continuing to p. 76 (``The end of this root-five rectangle``).
+- **Graphics**: One black-on-white line diagram cropped: ``0106.g1.png`` (Fig. 1, Bronze Hydria, Metropolitan Museum, New York; measured and drawn by the Museum Staff).

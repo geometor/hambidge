@@ -1,0 +1,12 @@
+:folio: 0146
+:page: unnumbered
+:section: ch_09
+:role: plate
+:kind: plate
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0146.g1.png
+   :alt: Halftone museum photograph of a black-figured skyphos in the Metropolitan Museum, New York, decorated with wrestling figures, rotated upright from landscape plate orientation
+   :caption: A BLACK-FIGURED SKYPHOS, METROPOLITAN MUSEUM, NEW YORK — (See Adams Skyphos in the Boston Museum) — A theme in three whirling square rectangles
+   :class: museum-plate

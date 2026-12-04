@@ -1,0 +1,7 @@
+Folio 0048 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 29, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter Two (``ch_02``), concluding page of Chapter Two.
+- **Typography & Endnote**: Preserves original grammar ``combinations of form, ... confirms this`` [sic], punctuation ``AB, CD, AE and FG, are``, ``MD, DI and``, and superscript endnote call ``2`` after ``universe.`` via ``:sup:``.
+- **Diagrams**: Two line diagrams cropped cleanly below the running header: ``0048.g1.png`` (Fig. 19a, preserving exterior right labels ``G`` and ``D``) and ``0048.g2.png`` (Fig. 19b).

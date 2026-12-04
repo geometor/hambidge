@@ -1,0 +1,6 @@
+:folio: 0020
+:section: frontmatter
+:role: frontmatter
+:witness: ia:dynamicsymmetryg00hamb
+
+TO M. L. C.

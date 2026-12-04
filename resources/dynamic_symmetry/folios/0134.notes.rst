@@ -1,0 +1,9 @@
+Folio 0134 (Page 95) — Diplomatic Notes
+=======================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: ``DYNAMIC SYMMETRY`` (top center) — ``95`` (top right); omitted from ``0134.rst`` body.
+- **Section**: ``ch_08`` (Chapter Eight: Further Analyses of Vase Forms).
+- **Graphics**: ``0134.g1.png`` — Fig. 8, Pelike 06.1021.191, Metropolitan Museum, New York, cropped tightly to ``bbox: [372, 180, 720, 1003]`` preserving the fine bottom dimension scale (``.1382``, ``.4472``, ``.1382``, ``.7236``) without including the printed caption below.
+- **Typography**: Stray paper specks near ``stage of`` and ``AE, BF`` ignored.
+- **Continuity**: Opens a new vase analysis (Pelike 06.1021.191); ends mid-sentence (``...AE, BF, CG and DH are each composed``), continuing on Folio ``0135`` (p. 96).

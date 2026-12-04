@@ -1,0 +1,21 @@
+:folio: 0054
+:page: 35
+:section: ch_03
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+A line drawn through the intersection of two diagonals of a pentagon divides the area of the major square as in Fig. 16, into three shapes, two of which are rectangles of the whirling squares and one is composed of a square and a root-five rectangle.
+
+.. picture:: 0054.g1.png
+   :alt: Fig. 16 — Major square divided by a horizontal line through the intersection of two pentagon diagonals into an upper 1+sqrt(5) shape (height 1.382) and two lower whirling square rectangles WS (height .618)
+   :caption: Fig. 16.
+   :class: archival-plate
+
+When the area of a major square is subdivided, as in Fig. 17, four very interesting shapes result. AB is a rectangle of the whirling squares. BC is represented by the ratio 1.1708, this being composed of .618 plus .5528, the latter ratio being the reciprocal of 1.809 or a square plus two whirling square rectangles. The ratio 1.1708 could be expressed by .4472 plus .7236. The rectangle BD is the ratio 1.7236, a square plus .7236, this fraction being the reciprocal of 1.382. The area BE, representing the ratio 1.099, is a complicated but very important shape. That it was used by the Greeks with telling effect is evidenced by a bronze wine container of the Fifth Century B. C., now in the Museum of Fine Arts in Boston.
+
+.. picture:: 0054.g2.png
+   :alt: Fig. 17 — Major square subdivided into four shapes: BD (1.7236), BC (1.1709), BE (1.309/1.191 = 1.099), and AB (WS), with exterior dimensions 1.191, .809, .691, and 1.309
+   :caption: Fig. 17.
+   :class: archival-plate
+
+Two of the four rectangles in Fig. 18 have been described. The area BD, being 1.0652, consists of a whirling square rectangle plus a root-five rectangle, .618 plus .4472. BE is a 1.382 rectangle.

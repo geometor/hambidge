@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``52``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Chapter IV (``ch_04``).
+- **Cross-folio continuity:** Opens mid-sentence (``the base of this square, ML, ...`` continuing ``fixes the top of the lip;`` from folio ``0074`` / p. 51).
+- **Orthography & typography:** De-hyphenated intra-page line breaks (``perpen-diculars``, ``displac-ing``). Preserved verbatim commas (``HI, determine``, ``BO, establishes``, ``vase, at the base,``).
+- **Figures:**
+  - ``0075.g1.png`` (``Fig. 13.``, bbox ``[513, 229, 1238, 1223]``): elevation drawing of the Boston Museum bronze oinochoe with twin goats' heads, cropped cleanly excluding running header and printed caption.

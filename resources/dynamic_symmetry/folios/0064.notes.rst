@@ -1,0 +1,9 @@
+Folio 0064 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 45, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter Four (``ch_04``).
+- **Typography**: Preserves ``*i. e.*, 1. plus .7071`` (trailing period on ``1.``) and caption ``Fig. 1. Nolan Amphora in the Fogg Museum at Harvard.`` (note folio 0063 prose says ``Fogg Museum in Boston``).
+- **Scan Condition**: Small ink bleed-through spot from the ink blot on folio 0063 appears behind ``of on`` on the final line; text remains clearly legible as ``instead of on the side``.
+- **Diagrams**: One large proportional vase elevation line diagram cropped cleanly: ``0064.g1.png`` (Fig. 1, Nolan Amphora with construction grid and interior labels).
+- **Continuity**: Continues mid-sentence from folio 0063 (p. [44]); ends with hyphenated ``con-`` continuing onto folio 0065 (p. 46).

@@ -1,0 +1,12 @@
+:folio: 0129
+:page: 90
+:section: ch_07
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+plus .7071. In the root-two rectangle, AB, DC are squares; AC, DB, are rectangles, each consisting of a square plus a root-two rectangle. The two small squares and their subdivisions which fix the proportions of both foot and neck, and the dotted line which shows the relationship of the foot to the neck, do not need explanation.
+
+.. picture:: 0129.g1.png
+   :alt: Analytical geometric line diagram of Bell Krater 07.286.81 in the Metropolitan Museum, New York, showing root-two rectangle subdivisions fixing body, neck, handles, and foot
+   :caption: Fig. 17. A Bell Krater 07.286.81 in the Metropolitan Museum, New York. (Measured and drawn by the Museum Staff.)
+   :class: archival-plate

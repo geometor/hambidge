@@ -1,0 +1,43 @@
+:folio: 0033
+:page: 14
+:section: ch_01
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0033.g1.png
+   :alt: Fig. 9 — Vertical root-two rectangle ABCD with diagonal, perpendicular AB from corner A, and midpoint dots on the vertical sides
+   :caption: Fig. 9.
+   :class: archival-plate
+
+.. picture:: 0033.g2.png
+   :alt: Fig. 10 — Root-two rectangle with its reciprocal constructed at right angles, equal to half the whole
+   :caption: Fig. 10.
+   :class: archival-plate
+
+The student may draw all the rectangles of Dynamic Symmetry with a right angle and a decimally divided scale, preferably one divided into millimeters.
+
+It will be noticed that the number 1.4142 is an indeterminate fraction. In other words, while the end and the side of this rectangle are incommensurable in line, they are commensurable in square.\ :sup:`6` This rectangle we may call a root-two rectangle. It is found to possess properties of great importance to design. It is the rectangle whose reciprocal is equal to half the whole.\ :sup:`7`
+
+.. picture:: 0033.g3.png
+   :alt: Fig. 11a — Horizontal root-two rectangle showing two perpendiculars and rectangular spirals wrapping around two poles or eyes
+   :caption: Fig. 11a.
+   :class: archival-plate
+
+.. picture:: 0033.g4.png
+   :alt: Fig. 11b — Horizontal root-two rectangle with four dashed perpendiculars to the two diagonals and orthogonal subdivisions through the intersections
+   :caption: Fig. 11b.
+   :class: archival-plate
+
+Fig. 11\ *a* shows two perpendiculars in the rectangle, and rectangular spirals wrapping around two poles or eyes. If, as in Fig. 11\ *b*, four perpendiculars are drawn to the two diagonals, and then lines at right angles to the sides and ends through the intersections, the area of the rectangle will be divided into similar figures to the whole, the ratio of division being two.
+
+.. picture:: 0033.g5.png
+   :alt: Fig. 12a — Vertical root-two rectangle E-D-A-B-C subdivided through the eye of the spiral into similar shapes with ratio three
+   :caption: Fig. 12a.
+   :class: archival-plate
+
+.. picture:: 0033.g6.png
+   :alt: Fig. 12b — Horizontal root-two rectangle divided by lines through the spiral eyes into a three-by-three grid of similar rectangles
+   :caption: Fig. 12b.
+   :class: archival-plate
+
+If, instead of lines coinciding with the spiral wrapping, as in Fig. 11\ *a*, lines are drawn through the eyes, and at right angles to the sides and ends, the rec-

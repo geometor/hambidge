@@ -1,0 +1,31 @@
+:folio: 0055
+:page: 36
+:section: ch_03
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0055.g1.png
+   :alt: Fig. 18 — Major square subdivided into four rectangles: 1.7236, 1.1708, 1.191/1.118 = 1.0652, and 1.382
+   :caption: Fig. 18.
+   :class: archival-plate
+
+.. picture:: 0055.g2.png
+   :alt: Fig. 19 — Major square divided into twelve shapes: two squares S, two 2.618 rectangles AB, four .854 shapes BC, and four 2.618 rectangles CD
+   :caption: Fig. 19.
+   :class: archival-plate
+
+The area of the major square in Fig. 19 is divided into twelve shapes. Two are squares. AB consists of two .382 or 2.618 rectangles, CD four such figures, while BC consists of four .854 shapes. This .854 shape is valuable. It consists of .618 plus .236; the latter being the reciprocal of 4.236 or root-five plus two. The ratio .854 is the reciprocal of 1.1708.
+
+Seven of the thirteen subdivisional figures in Fig. 20 are squares. AB is a square and BC consists of a square plus two root-five rectangles, the ratio being 1.8944, and its reciprocal .528. The area BD is represented by the ratio 2.118, *i. e.*, root five, 2.236 divided by two, 1.118, plus one.
+
+.. picture:: 0055.g3.png
+   :alt: Fig. 20 — Major square subdivided into thirteen shapes (seven squares S and six root-five rectangles) with exterior dimensions .309, .309, .691, and .618
+   :caption: Fig. 20.
+   :class: archival-plate
+
+The rectangle AB in Fig. 21, has a ratio of 1.4472; a square plus a root-five rectangle, .4472 being one-fifth of 2.236 and a reciprocal of that number.
+
+.. picture:: 0055.g4.png
+   :alt: Fig. 21 — Pentagon in circle and square showing 1.4472 subdivision into squares S and root-five rectangles
+   :caption: Fig. 21.
+   :class: archival-plate

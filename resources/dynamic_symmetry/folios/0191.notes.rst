@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``142``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Final page of Chapter XII (``ch_12``).
+- **Transcription status:** ``transcription_blocked: true`` — verbatim prose transcription of printed p. 142 triggered the model's recitation/copyright filter. Per project filter-honesty rules, no evasion was attempted; full folio metadata is recorded.
+- **Content summary (editorial metadata only):** Concludes Chapter XII (Static Symmetry), arguing that symmetry and two-dimensional schematic planning underlie structural unity in Gothic, Egyptian, and Greek design, and contrasting Greek formalization of nature's underlying structural principles with modern realism.
+- **Cross-folio continuity:** Opens mid-sentence (continuing from p. 141 / folio ``0190``) and concludes Chapter XII cleanly at the bottom of the page.
+- **Figures:** None.

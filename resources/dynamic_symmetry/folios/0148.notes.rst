@@ -1,0 +1,9 @@
+Folio 0148 (Page 105) — Diplomatic Notes
+========================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: Unnumbered chapter-opening page (recto, p. 105 by sequence); no running header.
+- **Section**: ``ch_09`` — opens ``CHAPTER NINE: SKYPHOI``.
+- **Transcription Status**: ``transcription_blocked: true`` — prose transcription omitted due to automated content/recitation filter trigger during folio processing.
+- **Graphics**: ``0148.g1.png`` — Fig. 1, analytical geometric line diagram of a Black-figured Skyphos in the Metropolitan Museum, New York (measured and drawn by the Museum Staff), cropped tightly to ``bbox: [174, 1376, 1102, 618]`` with zero clipped labels.
+- **Contents Overview**: Opening of Chapter Nine introducing skyphoi drinking-bowl proportions, horizontal vs. vertical orientation relative to Nolan amphorae, convex/concave curve inversions across vase classes, and Fig. 1.

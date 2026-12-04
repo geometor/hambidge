@@ -1,0 +1,8 @@
+Folio 0022 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Condition & Content**: Unnumbered recto leaf printing the original Table of Contents (``CONTENTS``) with dot leaders and old-style lining/non-lining numerals for page numbers (9–138). Clean letterpress impression.
+- **Editorial Decisions**: Authentic printed Table of Contents preserved verbatim as a two-column ``.. list-table::``; end-of-line hyphen in ``EX-/AMPLES`` (Chapter Six) joined. Note that the unpaginated/preceding *Foreword* (pp. 7–8) is omitted from the printed Contents table.
+- **Figures / Plates**: None.
+- **Section**: ``frontmatter`` (Table of Contents).

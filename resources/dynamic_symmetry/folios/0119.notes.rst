@@ -1,0 +1,7 @@
+Folio 0119 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed p. 84 (running header ``DYNAMIC SYMMETRY``).
+- **Continuity**: Opens with a new paragraph continuing the discussion of the 1.472 amphora introduced at the end of p. 83; ends mid-sentence continuing to p. 85 (``The width of the lip``).
+- **Line-break de-hyphenation**: ``rep-resents`` -> ``represents``.
+- **Graphics**: Two black-on-white line diagrams cropped: ``0119.g1.png`` (Fig. 10, five-panel development of the Boston Dinos plan theme, preserving the manuscript label ``16 Squares + 16 √5`` under panel 3) and ``0119.g2.png`` (Fig. 11, Amphora from the Boston Museum, drawn, measured and analyzed by L. D. Caskey).

@@ -1,0 +1,17 @@
+:folio: 0152
+:page: 109
+:section: ch_09
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0152.g1.png
+   :alt: Analytical geometric line diagram of Boston Skyphos 13.186 showing 1.809 overall area, 1.309 bowl ratio, whirling square rectangle AB, square DE, and labeled points C, F, G, H
+   :caption: Fig. 10. Boston Skyphos 13.186.
+   :class: archival-plate
+
+Skyphos 13.186 in the Boston Museum, Fig. 10, has a bowl ratio of 1.309 and an overall area of 1.809. The whirling square rectangle AB is derived from the overall shape. The center of the square DE fixes the width of the bowl. The relation of the bowl to the meander band beneath the picture is shown by C and F. The points G H show that the meander band at the top of the picture is related to the foot.
+
+.. picture:: 0152.g2.png
+   :alt: Analytical geometric line diagram of Boston Skyphos 01.8076 with dashed containing rectangle, internal construction lines, and hand-lettered label M.F.A. 01.8076
+   :caption: Fig. 11. Boston Skyphos 01.8076. (Measured, drawn and analyzed by L. D. Caskey.)
+   :class: archival-plate

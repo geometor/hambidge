@@ -1,0 +1,7 @@
+Folio 0054 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 35, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter Three (``ch_03``).
+- **Numerical Variant**: In the prose, ratio BC is given twice as ``1.1708``, whereas the engraved diagram ``Fig. 17.`` labels the same upper-right rectangle ``1.1709``; both preserved verbatim in their respective media. Original spacing ``B. C.`` preserved.
+- **Diagrams**: Two line diagrams cropped cleanly: ``0054.g1.png`` (Fig. 16, preserving left-edge ``1.382``, ``.618`` and bottom ``1.``, ``1.`` labels) and ``0054.g2.png`` (Fig. 17, preserving exterior labels ``D``, ``1.191``, ``.809``, ``.691``, ``1.309``).

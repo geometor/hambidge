@@ -1,0 +1,8 @@
+Folio 0035 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 16, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter 1 (``ch_01``).
+- **Transcription Status**: ``transcription_blocked: true`` — verbatim RST transcription of this page triggered the output recitation filter and was omitted per filter-honesty protocol.
+- **Page Content Overview**: Completes the root-four rectangle discussion (referencing Fig. 14b), introduces the root-five rectangle (ratio 1 to 2.236 / square root of 5, dividing by ratios 5 and 6; endnote superscript ``8``), and introduces the Fibonacci summation series (1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, ...) attributed to Leonardo da Pisa (continuing mid-sentence onto folio 0036, p. 17).
+- **Diagrams**: Two line diagrams cropped cleanly with 14 px margins: ``0035.g1.png`` (Fig. 15a, vertical root-five rectangle with 5 horizontal subdivisions) and ``0035.g2.png`` (Fig. 15b, vertical root-five rectangle subdivided into 6x6 similar rectangles through the spiral eyes).

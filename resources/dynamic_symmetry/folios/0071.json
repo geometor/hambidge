@@ -1,0 +1,48 @@
+{
+  "folio": "0071",
+  "printed_page": "50",
+  "section": "ch_04",
+  "sections_present": [
+    "ch_04"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0071.g1",
+      "file": "0071.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        317,
+        457,
+        511,
+        605
+      ],
+      "figure_number": "10",
+      "label": "Fig. 10. Diagonal intersections subdividing the root-two rectangle of the New York pyxis",
+      "caption": "Fig. 10.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0071.g2",
+      "file": "0071.g2.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        866,
+        452,
+        514,
+        603
+      ],
+      "figure_number": "11",
+      "label": "Fig. 11. Square AB and produced sides determining root-two rectangle BC and base points D and E",
+      "caption": "Fig. 11.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

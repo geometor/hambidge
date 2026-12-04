@@ -1,0 +1,7 @@
+.. figure:: 0075.g1.png
+   :alt: Geometric elevation drawing Fig. 13 of the Fifth Century B.C. bronze oinochoe in the Boston Museum measured and drawn by L. D. Caskey, showing twin goats' heads and root-two construction grid
+   :class: archival-plate
+
+   Fig. 13. Bronze Oinochoe in the Boston Museum. (Measured and drawn by L. D. Caskey.)
+
+the base of this square, ML, establishes the bottom of the lip. Diagonals and perpendiculars to the root-two figure HI, determine other proportions of the lip and handle juncture. A line drawn through the center of the root-two figure BO, establishes the two root-two figures PO, PQ. The width of the vase, at the base, is fixed by the centers of the two squares SO, RQ. The sides of these squares produced, as from T to I, cut the diagonals of the whole and perpendiculars, as at T and U. This fixes the figure UV, of which TW is a square. Diagonals to half the area of this square, as WX, determine the triangle in which the goats’ heads are drawn. The beard of one of these heads is shorter than that of the other, probably due to the molten bronze not entirely displacing the wax in the casting. If a square is applied to the other end of the shape occupied by the heads of the goats, other details are obtained. This design may now be understood as a theme in root-two and square. The drawing was made exactly the size of the original and no other analysis is possible.

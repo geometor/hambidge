@@ -1,0 +1,8 @@
+Folio 0045 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 26, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter Two (``ch_02``).
+- **Diagrams**: One large line diagram cropped cleanly: ``0045.g1.png`` (Fig. 14, square Egyptian bas-relief composition with overlaid geometric construction lines and top-center intersection mark preserved).
+- **Scan Condition**: Faint diagonal archival mending-tape trace in the blank bottom margin below prose; does not affect printed text or diagram.
+- **Continuity**: Continues mid-sentence from folio 0044 (p. 25); ends mid-sentence (``composition is a``), which resumes on folio 0047 (p. 28) across the full-page illustration folio 0046 (p. 27).

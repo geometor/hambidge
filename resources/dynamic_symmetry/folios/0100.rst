@@ -1,0 +1,20 @@
+:folio: 0100
+:page: 71
+:section: ch_06
+:kind: body
+:role: body
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+lip is projected until it meets the diagonal of a square drawn from A. From this point, at right angles, it is carried until it intersects the diagonal of a square drawn from the corner E, where it meets the projection of the top of the foot. We may see by this that the lip and foot are the same thickness because their projections both meet the diagonal of a square. Also it is apparent that the width of the bowl is related to both foot and neck on the proportion of a square.
+
+The two bands at the base of the pictorial composition are determined by the points L and M. The diagonal of the square BC meets the diagonal of the whole at L. The diagonal of the square BC meets the diagonal of two squares at M.
+
+This kalpis shows, unmistakably, that the picture is secondary. The shape of the vessel is determined with great care while the picture is ordinary. Even the height of the male figure is miscalculated, as he is not standing on the same level with the female figure. The hands of the female figure and the right arm and hand of the male figure are badly drawn.
+
+Two root-five rectangles furnish the overall shape for Kalpis 08.417 in the Boston Museum, Fig. 13. The width of the bowl as an end and the height of the
+
+.. picture:: 0100.g1.png
+   :alt: Kalpis 08.417, Boston Museum (double root-five geometric analysis)
+   :caption: Fig. 13. Kalpis, 08.417, Boston Museum.
+   :class: archival-plate

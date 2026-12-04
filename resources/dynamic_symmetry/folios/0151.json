@@ -1,0 +1,36 @@
+{
+  "folio": "0151",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "page": "108",
+  "section": "ch_09",
+  "role": "body",
+  "kind": "body",
+  "skip": false,
+  "running_header": "DYNAMIC SYMMETRY",
+  "language": "en",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0151.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [344, 199, 1128, 587],
+      "size": [1128, 587],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Fig. 8. Black-glaze Skyphos at Yale. (Measured and curves traced by Prof. P. V. C. Baur.)"
+    },
+    {
+      "id": "g2",
+      "file": "0151.g2.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [345, 985, 1143, 628],
+      "size": [1143, 628],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Fig. 9. Skyphos 76.49, Boston. (Drawn, measured and analyzed by L. D. Caskey.)"
+    }
+  ]
+}

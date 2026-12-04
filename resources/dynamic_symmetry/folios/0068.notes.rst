@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** Unnumbered tipped-in plate leaf facing p. 48 (``ch_04``).
+- **Role:** Full-page museum photographic plate (``plate``) with three-line caption only.
+- **Figures:**
+  - ``0068.g1.png`` (bbox ``[75, 157, 1413, 1863]``, ``kind: "plate"``, ``publish_png: true``, ``invert_png: false``): halftone photograph of the white-ground pyxis in the Museum of Fine Arts, Boston, cropped tightly outside its thin ruled border frame and excluding the printed caption below.

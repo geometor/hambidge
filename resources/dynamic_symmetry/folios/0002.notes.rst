@@ -1,0 +1,6 @@
+Folio 0002 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (New York Public Library Research Libraries copy, barcode ``3 3433 07213493 9``).
+- **Condition & Content**: Buckram library rebinding front cover with NYPL barcode sticker affixed at top-left; no publisher stamping or illustrations.
+- **Role**: ``cover`` (skipped in codex assembly).

@@ -1,0 +1,27 @@
+:folio: 0036
+:page: 17
+:section: ch_01
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+notation. Gerard, a Flemish mathematician of the 17th century, also drew attention to this strange system of numbers because of its connection with a celebrated problem of antiquity, namely, the eleventh proposition of the second book of Euclid. Its relation to the phenomena of plant growth is admirably brought out by Church,\ :sup:`5` who uses a sunflower head to explain the phenomena.
+
+What is called normal phyllotaxis or leaf distribution in plants is represented or expressed by this summation series of numbers. The sunflower is generally accepted as the most convenient illustration of this law of leaf distribution. An average head of this flower possesses a phyllotaxis ratio of :math:`34 \times 55`. These numbers are two terms of the converging summation series.
+
+The present inquiry is concerned with only two aspects of the phyllotaxis phenomena: the character of the curve, and the summation series of numbers which represents the growth fact approximately.\ :sup:`9` The actual ratio can be expressed only by an indeterminate fraction. The plant, in the distribution of its form elements, produces a certain ratio, 1.618, which is obtained by dividing any one term of the summation series by its predecessor. This ratio of 1.618 is used with unity to form a rectangle which is divided by a diagonal and a perpendicular to the diagonal, as in the root rectangles. (Fig. 19.)
+
+.. picture:: 0036.g1.png
+   :alt: Fig. 19 — Rectangle of whirling squares (1 by 1.618) divided into unit square and .618 reciprocal by diagonal and perpendicular intersecting at O
+   :caption: Fig. 19.
+   :class: archival-plate
+
+.. picture:: 0036.g2.png
+   :alt: Fig. 20 — Whirling squares rectangle showing successive numbered squares 1, 2, 3, 4, 5, 6 spiraling inward toward the pole
+   :caption: Fig. 20.
+   :class: archival-plate
+
+..
+
+   “A fairly large head, 5 to 6 inches in diameter in the fruiting condition, will show exactly 55 long curves crossing 89 shorter ones. A head slightly smaller, 3 to 5 inches across the disk, exactly 34 long and 55 short; very large 11 inch heads give 89 long and 144 short; the smallest tertiary heads reduce to 21 and 34 and ultimately 13 and 21 may be found; but these being developed late in the season are frequently distorted and do not set fruit well. A record head grown at Oxford in 1899 measured 22 inches in diameter, and, though it was not counted, there is every reason to believe that it belonged to a still higher series (144 and 233).
+
+   “Under normal conditions of growth the ratio of the curves is practically constant. Out of 140 plants counted by Weisse, 6 only were anomalous, the error thus being only 4 per cent.” A. H. Church, “On the Relation of Phyllotaxis to Mechanical Law.”\ :sup:`5`

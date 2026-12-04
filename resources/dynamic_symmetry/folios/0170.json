@@ -1,0 +1,30 @@
+{
+  "folio": "0170",
+  "printed_page": null,
+  "section": "ch_11",
+  "sections_present": [
+    "ch_11"
+  ],
+  "running_header": null,
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "plate",
+  "graphics": [
+    {
+      "id": "0170.g1",
+      "file": "0170.g1.png",
+      "kind": "plate",
+      "bbox": [
+        260,
+        112,
+        1009,
+        1820
+      ],
+      "figure_number": null,
+      "label": "An Early Black-Figured Lekythos, Stoddard Collection at Yale",
+      "caption": "AN EARLY BLACK-FIGURED LEKYTHOS, STODDARD COLLECTION AT YALE. A theme in root-two within two squares.",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

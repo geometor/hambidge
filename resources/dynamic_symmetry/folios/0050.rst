@@ -1,0 +1,39 @@
+:folio: 0050
+:page: 31
+:section: ch_03
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0050.g1.png
+   :alt: Fig. 2 — Regular pentagon inscribed in circle and escribed square highlighting 1.809 rectangle composed of square A and two whirling square rectangles B
+   :caption: Fig. 2.
+   :class: archival-plate
+
+.. picture:: 0050.g2.png
+   :alt: Fig. 3 — Division of the pentagon with its escribed square producing two 1.809 rectangular areas
+   :caption: Fig. 3.
+   :class: archival-plate
+
+In Fig. 4, the point B in reference to the center A, is eighteen degrees and the natural sine of eighteen degrees or the line AC, is .309. This fraction multiplied by 2 equals .618. The rectangle AB, therefore, is composed of two whirling square rectangles, placed end to end, a common shape in Greek design. The entire area shown by the heavy lines in Fig. 5, is composed of four whirling square rectangles, two perpendicular side by side, and two horizontal end to end.
+
+.. picture:: 0050.g3.png
+   :alt: Fig. 4 — Pentagon in circle showing eighteen-degree point B relative to center A with sine segment AC = .309 defining rectangle AB
+   :caption: Fig. 4.
+   :class: archival-plate
+
+.. picture:: 0050.g4.png
+   :alt: Fig. 5 — Area in heavy lines composed of four whirling square rectangles labeled WS
+   :caption: Fig. 5.
+   :class: archival-plate
+
+A root-five rectangle is composed of a whirling square rectangle, plus its reciprocal, or 1.618 plus .618. Consequently the area shown by the heavy lines in Fig. 6\ *a* is composed of two root-five rectangles, and the area in *b*, defined by heavy lines, is equal to four root-five rectangles.
+
+.. picture:: 0050.g5.png
+   :alt: Fig. 6a — Pentagon in circle highlighting in heavy lines an area composed of two root-five rectangles
+   :caption: Fig. 6a.
+   :class: archival-plate
+
+.. picture:: 0050.g6.png
+   :alt: Fig. 6b — Pentagon in circle highlighting in heavy lines an area composed of four root-five rectangles labeled sqrt(5)
+   :caption: Fig. 6b.
+   :class: archival-plate

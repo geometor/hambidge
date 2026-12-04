@@ -1,0 +1,9 @@
+Folio 0058 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 39, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter Three (``ch_03``).
+- **Transcription Status**: ``transcription_blocked: true`` — verbatim RST transcription of this page triggered the output recitation filter and was omitted per filter-honesty protocol.
+- **Page Content Overview**: Displays Figs. 27–30 and discusses Euclid's *Elements*, Book XIII — specifically Prop. 8 (pentagon diagonals cutting in extreme and mean ratio and the Pythagorean Pentagram), Props. 1–6 (especially Prop. 1 yielding the .809 by 1.809 root-five rectangle), Prop. 9 (hexagon plus decagon side cut in extreme and mean ratio, referring to Fig. 31), and Prop. 10 (the right-angled triangle relation among the inscribed pentagon, hexagon, and decagon sides, referring to Fig. 31a).
+- **Printer Error & Reader Marginalia**: In the 1920 Yale printing, the captions ``Fig. 27.`` (left) and ``Fig. 28.`` (right) are transposed relative to the text descriptions at the bottom of folio 0057 (p. 38); a former reader penciled ``28`` beside ``Fig. 27.``, ``27`` beside ``Fig. 28.``, and letter labels ``A``/``B`` near the diagrams. Printed captions are preserved verbatim in ``0058.json``, and reader pencil marks outside the frames are excluded from crops.
+- **Diagrams**: Four line diagrams cropped cleanly: ``0058.g1.png`` (Fig. 27, six WS rectangles with .927 side label), ``0058.g2.png`` (Fig. 28, two squares, two root-five rectangles, and WS), ``0058.g3.png`` (Fig. 29, Pythagorean Pentagram), and ``0058.g4.png`` (Fig. 30, Euclid XIII, 8 diagram).

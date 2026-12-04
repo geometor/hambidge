@@ -1,0 +1,21 @@
+:folio: 0048
+:page: 29
+:section: ch_02
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0048.g1.png
+   :alt: Fig. 19a — Plan scheme showing four overlapping root-two rectangles AB, CD, AE, and FG subdividing a major square into five squares and four root-two rectangles
+   :caption: Fig. 19a.
+   :class: archival-plate
+
+.. picture:: 0048.g2.png
+   :alt: Fig. 19b — Direct application of the root-two subdivision scheme to the hawk, lotus, and hippopotamus bas-relief with labeled vertices J, A, L, H, I, B, D, E, G, C, K, M
+   :caption: Fig. 19b.
+   :class: archival-plate
+
+The plan scheme of this design is shown in Fig. 19\ *a*. AB, CD, AE and FG, are four root-two rectangles overlapping each other in the major square, and the side of each, as CG, is equal to half the diagonal of the major shape. These rectangles subdivide the area of the major square into five squares and four root-two rectangles. In Fig. 19\ *b*, the use of this spacing, in its direct application to the design, is shown. The central portion of the major square, composed of the square HG and the root-two rectangle HL, is divided by the diagonals and perpendiculars of this rectangle. B is the center of the semicircle and BC is made equal to BA. This fixes the proportion of space to be occupied by the hawk and the field of formalized lotus flowers. MJ is composed of the two squares MD, DI and the root-two rectangle IJ. The square MD is divided into three parts and one of these parts forms the platform on which stands the hippopotamus god. This god is placed within the space KI. The same construction applies to the other side of the composition.
+
+The examples of Egyptian bas-relief compositions described are, with one exception, arrangements within a square. These are used because of their obvious character. Like Greek temples and vase designs, the best Egyptian bas-relief plans are composed within the figures of dynamic symmetry, both simple and compound.
+
+The Egyptians were regarded by the Greeks as masters of figure dissection. The rational combinations of form, which we may recover from their designs, confirms this and sheds some light on the significance of the ceremonial when “the king, with the golden hammer,” drove the pins at the points established by the harpedonaptae, the surveyors or “rope-stretchers,” who “corded the temple” and related the four corners of the building with the four corners of the universe.\ :sup:`2`

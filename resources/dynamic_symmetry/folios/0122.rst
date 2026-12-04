@@ -1,0 +1,18 @@
+:folio: 0122
+:page: 85
+:section: ch_07
+:kind: body
+:role: body
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0122.g1.png
+   :alt: A Perfume Vase in the Boston Museum, measured and drawn by L. D. Caskey
+   :caption: Fig. 12. A Perfume Vase in the Boston Museum. (Measured and drawn by L. D. Caskey.)
+   :class: archival-plate
+
+is also the side of a square constructed in the whirling square rectangle CD. This is shown by the point F, the center of the whirling square rectangle DE. The effect upon the proportions of the top of the vase of the diagonal to this square QR is shown by the points S and T. The whirling square rectangle LP, by construction, establishes the proportions of the foot.
+
+The shape of a perfume vase, Fig. 12, is interesting because it shows that the design of the bowl and lid was planned by two separate, but proportional, rectangles. The area occupied by the bowl and foot is shown by the rectangle RO, and consists of the square NO, plus the square RM and the rectangle MP, which is composed of two root-five rectangles. The ratio is 1.472. The fraction .472 equals :math:`.236 \times 2` and is the reciprocal of 2.118 or root-five divided by two plus one. The shape of the rectangle of the lid and handle is 4.236, the reciprocal of which is .236 or two squares plus a root-five rectangle. This shape equals half of the area NP. A, C, B, E, D are squares. NO is a square and PQ is a square. G, H and I are areas represented by root-five, 2.236 divided by two. JK is a root-five rectangle. LM is a whirling square rectangle in the square RM. Every detail of the vase may be expressed in terms of the major shape.
+
+An early black-figured krater, 07.286.76, Fig. 13, in the Metropolitan Museum, New York, is an illustration of extreme distortion in a classic shape. One side of

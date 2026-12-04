@@ -1,0 +1,13 @@
+:folio: 0013
+:section: frontmatter
+:role: plate
+:witness: ia:dynamicsymmetryg00hamb
+
+.. figure:: 0013.g1.png
+   :alt: An unusually handsome Nolan amphora, Fogg Museum at Harvard
+   :class: museum-plate
+
+   AN UNUSUALLY HANDSOME NOLAN AMPHORA,
+   FOGG MUSEUM AT HARVARD
+
+   A theme in root-two

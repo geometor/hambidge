@@ -1,0 +1,26 @@
+:folio: 0053
+:page: 34
+:section: ch_03
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+which consists of a square and two whirling square rectangles or the ratio 1.309.
+
+.. picture:: 0053.g1.png
+   :alt: Fig. 13 — Pentagonal construction with four top squares S and two lower 1.309 rectangles
+   :caption: Fig. 13.
+   :class: archival-plate
+
+The area AB, in Fig. 14, is composed of a square and a root-five rectangle, as is also the area BC. The areas BD, BE, are 1.309 rectangles.
+
+.. picture:: 0053.g2.png
+   :alt: Fig. 14 — Pentagonal construction dividing the escribed square into upper 1+sqrt(5) shapes AB, BC and lower 1.309 rectangles BD, BE
+   :caption: Fig. 14.
+   :class: archival-plate
+
+The ratio 1.382 is obtained by dividing 1.309 into 1.809. It is represented by the area AB in Fig. 15, and consists of a square plus .382 and this fraction is the reciprocal of 2.618, *i. e.*, a square plus a whirling square rectangle. Also, if this ratio of 1.382 is divided by two, it will be noticed that the area could be expressed by two .691 shapes, each of which is the reciprocal of 1.4472 or a square plus a root-five rectangle. The area BC is a whirling square rectangle, .691 divided into 1.118 producing 1.618. The area CD is a square.
+
+.. picture:: 0053.g3.png
+   :alt: Fig. 15 — Pentagonal subdivision of the 1.809 height into area AB (1.809/1.309 = 1.382), square CD (.691), and whirling square rectangle BC (1.118 by .691)
+   :caption: Fig. 15.
+   :class: archival-plate

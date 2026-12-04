@@ -1,0 +1,26 @@
+:folio: 0149
+:page: 106
+:section: ch_09
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+The two skyphoi, Figs. 1 and 4 of this chapter, should be compared. The elevation of each shows the same rectangle. One vase is in the Metropolitan Museum, New York, the other in the Museum of Fine Arts, Boston. The rectangle was a favorite as it appears repeatedly.
+
+.. picture:: 0149.g1.png
+   :alt: Geometric diagram Fig. 2 showing a 1.854 rectangle subdivided into three vertical whirling square rectangles labeled W.S.
+   :caption: Fig. 2.
+   :class: archival-plate
+
+.. picture:: 0149.g2.png
+   :alt: Geometric diagram Fig. 3 showing two overlapping whirling square rectangles (1.618) with a central 1.382 overlap
+   :caption: Fig. 3.
+   :class: archival-plate
+
+The early black-figured skyphos in the New York Museum, 06.1021.49, Fig. 1, has an overall ratio of 1.854, three whirling square rectangles, :math:`.618 \times 3`, AC, CD and DB. The bowl ratio, however, is 1.382, GI. By construction, as shown by the line GH and the area HB, it will be noticed that the general scheme is that of two overlapping whirling square rectangles, IB and AG, the overlap being the 1.382 shape in the middle.
+
+Fig. 2 shows the three whirling square rectangles. Fig. 3 shows the overlapping whirling square rectangles. A 1.382 shape divided by two equals two square and root-five areas, IK, KH, and IJ, JH in Fig. 1 are squares, MK, KL two root-
+
+.. picture:: 0149.g3.png
+   :alt: Analytical geometric line diagram of the Adams Skyphos in the Boston Museum, showing 1.854 containing rectangle, diagonals, and base proportional subdivisions .236, .382, .618, .382, .236
+   :caption: Fig. 4. Adams Skyphos in the Boston Museum. (Measured, drawn and analyzed by L. D. Caskey.)
+   :class: archival-plate

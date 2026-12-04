@@ -1,0 +1,30 @@
+{
+  "folio": "0037",
+  "printed_page": "18",
+  "section": "ch_01",
+  "sections_present": [
+    "ch_01"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0037.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        493,
+        680,
+        760,
+        376
+      ],
+      "caption": "Fig. 21.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

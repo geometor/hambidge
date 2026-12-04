@@ -1,0 +1,21 @@
+:folio: 0113
+:page: 80
+:section: ch_07
+:kind: body
+:role: body
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0113.g1.png
+   :alt: Nolan Amphora 01.16 in the Boston Museum, measured, drawn and analyzed by L. D. Caskey
+   :caption: Fig. 6a. Two Nolan Amphorae in the Boston Museum, 01.16 and 01.18. (Measured, drawn and analyzed by L. D. Caskey.)
+   :class: archival-plate
+
+.. picture:: 0113.g2.png
+   :alt: Nolan Amphora 01.18 in the Boston Museum, measured, drawn and analyzed by L. D. Caskey
+   :caption: Fig. 6b. Two Nolan Amphorae in the Boston Museum, 01.16 and 01.18. (Measured, drawn and analyzed by L. D. Caskey.)
+   :class: archival-plate
+
+.309 or two rectangles of the whirling squares. EI is 4.236, or two rectangles of the whirling squares plus a square. The bowl juncture with the foot is a side of this small square. The area GH equals the area BC. The proportions of the neck and lip are apparent. The width of the bowl, with the total height is the ratio 1.927, the fraction .927 being .309 multiplied by 3. The ratio 1.764 may also be considered as .882 multiplied by two, and also as the ratio 2.764 minus one. The ratio 2.764 is equal to a square plus root-five multiplied by four, *i. e.*, :math:`.691 \times 4`.
+
+Nolan Amphora 12.236.1, Metropolitan Museum, New York, on page 82, Fig. 8, is the rectangle 1.854 (see various skyphoi). This ratio is obtained by multiplying .618 by 3. The proportional details are so clear that explanation is

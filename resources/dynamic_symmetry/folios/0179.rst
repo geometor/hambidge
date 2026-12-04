@@ -1,0 +1,9 @@
+.. figure:: 0179.g1.png
+   :alt: Fig. 9. Boston Amphora 10.178.
+   :class: archival-plate
+
+   Fig. 9. Boston Amphora 10.178.
+
+Lekythos 13.195 in the Boston Museum, Fig. 10, has an overall ratio of two and a half and the area is divided in terms of this shape, consequently it is a static example. AB is a diagonal of the whole. It intersects the halfway division of the square IO at H and the side of two squares AC at D. The line DT cuts the diagonal of the square SL at M. A line parallel with the base meets the diagonal of the whole at U. This fixes the foot width. The line FHQ is clear. The width of the lip is the side of the square FG and the entire lip is composed of two squares. The point N is clear, the intersection of diagonals of the half and whole. The three squares LW fix the proportions of the foot. The essential design idea in this example is the use of a series of correlated elements obtained by the diagonal of a rectangle made by two and a half squares cutting the sides of two squares. These two squares are placed at both top and bottom of the rectangle.
+
+An early black-figured lekythos, 95.15, Fig. 11, has an overall ratio of two squares and the method of subdivision shows that this is a static shape. About five per cent, even less, of classic Greek design is static. The Greek designers

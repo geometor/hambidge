@@ -1,0 +1,7 @@
+Folio 0061 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 42, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter Three (``ch_03``).
+- **Typography**: Preserves unhyphenated ``right angled triangle`` and original comma placement (``same sphere, suggest``) verbatim.
+- **Diagrams**: Three line diagrams cropped cleanly: ``0061.g1.png`` (Fig. 35, labels ``D``, ``B``, ``A``, ``C``), ``0061.g2.png`` (Fig. 36, labels ``F``, ``E``, ``B``, ``G``, ``A``, ``C``), and ``0061.g3.png`` (Fig. 37, preserving right-edge radical labels ``√1`` through ``√5`` and bottom corners ``A``, ``C``).

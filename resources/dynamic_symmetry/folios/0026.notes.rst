@@ -1,0 +1,8 @@
+Folio 0026 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Condition & Content**: Unnumbered recto opening page of the ``FOREWORD`` (logically page [7], preceding printed page 8 on folio 0027). Opens with a five-line outline drop-cap initial ``S`` and contains three complete paragraphs plus the opening line of a fourth paragraph continuing onto folio 0027. Distinguishes active (dynamic) and passive (static) symmetry in natural form and in Egyptian and Greek art, explaining why Greek vases provide primary architectural evidence. Faint pencil reader marks appear beneath the third paragraph.
+- **Transcription Status**: ``transcription_blocked: true`` — verbatim transcription triggered the automated copyright/recitation filter and was flagged honestly without evasion.
+- **Figures / Plates**: None (decorative outline drop-cap initial ``S`` only).
+- **Section**: ``foreword`` (starts here).

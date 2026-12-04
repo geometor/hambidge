@@ -1,0 +1,11 @@
+Folio 0155 (Page 112) — Diplomatic Notes
+========================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: ``112`` (top left) — ``DYNAMIC SYMMETRY`` (top center); omitted from ``0155.rst`` body.
+- **Section**: ``ch_09`` (Chapter Nine: Skyphoi).
+- **Graphics** (2 analytical diagrams):
+  - ``0155.g1.png`` — Fig. 16, Yale Skyphos 397 (``bbox: [364, 209, 1100, 612]``).
+  - ``0155.g2.png`` — Fig. 17, Yale Skyphos 399 (``bbox: [373, 1265, 1095, 620]``).
+- **Typography**: Intra-page hyphenated break ``with- / out`` joined silently; stray ink dots near ``overall`` and ``root-four`` ignored.
+- **Continuity**: Self-contained analyses of Figs. 16 and 17.

@@ -1,0 +1,8 @@
+Folio 0038 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), unnumbered chapter-opening page [19] (no running header or printed folio number).
+- **Section**: Opening of Chapter Two, ``CHAPTER TWO: THE ROOT RECTANGLES`` (``ch_02``).
+- **Typography**: Five-line decorative hollow initial ``T`` followed by small-caps ``HE`` normalized to ``The``. Original spelling ``inclosed`` and spacing ``B. C.`` preserved verbatim. Endnote superscript calls ``9``, ``6``, ``10``, and ``11`` preserved via ``:sup:``.
+- **Reader Annotations**: Faint pencil underlines by a prior library reader under ``side by side with Greek philosophers``, ``on the end``, and ``on the side`` are ignored in transcription.
+- **Continuity**: Final paragraph ends mid-sentence after comma (``root rectangles,``) and continues at the top of folio 0039 (p. 20).

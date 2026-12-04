@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``48``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Chapter IV (``ch_04``).
+- **Orthography & typography:** De-hyphenated intra-page line breaks (``pot-ter’s``, ``differ-ently``, ``cen-ter``, ``There-fore``) while preserving compound ``root-two`` broken at line end. Preserved ``*i. e.*,`` with internal space. On line 3 of the fourth paragraph, ``(Fig. 9.)`` prints an italic/swash ``9`` sort in the original type (normalized to Roman ``(Fig. 9.)``). Underneath Fig. 8, the initial ``F`` in ``Fig. 8.`` is chipped/dropped in print (``"ig. 8.``); cropped out of the figure PNG and restored in caption as ``Fig. 8.``.
+- **Figures:** Two side-by-side line diagrams cropped individually:
+  - ``0067.g1.png`` (``Fig. 7.``, bbox ``[344, 799, 940, 1241]``): square ``S`` plus ``.4142`` excess (``√2`` and ``S``), including bottom dimension markings ``× .4142 × 1. ×``.
+  - ``0067.g2.png`` (``Fig. 8.``, bbox ``[1048, 787, 1408, 1215]``): rectangle divided into ``√2`` above two squares ``S``, ``S``.

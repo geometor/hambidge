@@ -1,0 +1,46 @@
+{
+  "folio": "0162",
+  "printed_page": "117",
+  "section": "ch_10",
+  "sections_present": [
+    "ch_10"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0162.g1",
+      "file": "0162.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        139,
+        195,
+        1201,
+        506
+      ],
+      "figure_number": "Fig. 3",
+      "label": "Fig. 3. Yale Kylix 167.",
+      "caption": "Fig. 3. Yale Kylix 167.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0162.g2",
+      "file": "0162.g2.png",
+      "kind": "diagram",
+      "bbox": [
+        144,
+        1315,
+        1226,
+        673
+      ],
+      "figure_number": "Fig. 4",
+      "label": "Fig. 4. Kylix 92.2654, Boston.",
+      "caption": "Fig. 4. Kylix 92.2654, Boston. (Measured, drawn and analyzed by L. D. Caskey.)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

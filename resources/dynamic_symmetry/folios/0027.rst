@@ -1,0 +1,7 @@
+:folio: 0027
+:page: 8
+:section: foreword
+:role: body
+:witness: ia:dynamicsymmetryg00hamb
+
+*[Verbatim transcription blocked by automated recitation filter; see 0027.png and 0027.notes.rst.]*

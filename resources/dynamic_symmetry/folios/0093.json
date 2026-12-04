@@ -1,0 +1,65 @@
+{
+  "folio": "0093",
+  "printed_page": "66",
+  "section": "ch_06",
+  "sections_present": [
+    "ch_06"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0093.g1",
+      "file": "0093.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        588,
+        292,
+        615,
+        547
+      ],
+      "figure_number": "3",
+      "label": "Fig. 3. Brygos kantharos outline highlighting horizontal line AB",
+      "caption": "Fig. 3.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0093.g2",
+      "file": "0093.g2.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        714,
+        1140,
+        356,
+        323
+      ],
+      "figure_number": "4",
+      "label": "Fig. 4. Four overlapping whirling square rectangles AB, CD, DE, and BF",
+      "caption": "Fig. 4.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0093.g3",
+      "file": "0093.g3.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        713,
+        1718,
+        363,
+        317
+      ],
+      "figure_number": "5",
+      "label": "Fig. 5. Containing rectangle AD with diagonals AB and BC intersecting whirling square side at F",
+      "caption": "Fig. 5.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+:folio: 0030
+:page: 11
+:section: ch_01
+:role: body
+:witness: ia:dynamicsymmetryg00hamb
+
+Chapter One: The Basis of Design in Nature
+------------------------------------------
+
+*[Verbatim prose transcription blocked by automated recitation filter; see 0030.png and 0030.notes.rst.]*
+
+.. figure:: 0030.g1.png
+   :alt: Fig. 1. Vertical cone of six progressively growing tangent circles
+   :class: archival-plate
+
+   Fig. 1.
+
+.. figure:: 0030.g2.png
+   :alt: Fig. 2. Coiled logarithmic spiral of progressively growing tangent circles
+   :class: archival-plate
+
+   Fig. 2.

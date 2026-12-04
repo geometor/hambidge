@@ -1,0 +1,48 @@
+{
+  "folio": "0066",
+  "printed_page": "47",
+  "section": "ch_04",
+  "sections_present": [
+    "ch_04"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0066.g1",
+      "file": "0066.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        573,
+        306,
+        282,
+        446
+      ],
+      "figure_number": "5",
+      "label": "Fig. 5. Secondary square and root-two rectangle via corner-square centers",
+      "caption": "Fig. 5.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0066.g2",
+      "file": "0066.g2.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        256,
+        1705,
+        890,
+        288
+      ],
+      "figure_number": "6",
+      "label": "Fig. 6. Diagonal AB to square and root-two rectangle intersecting at C",
+      "caption": "Fig. 6.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

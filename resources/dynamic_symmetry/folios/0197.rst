@@ -1,0 +1,37 @@
+:folio: 0197
+:page: 148
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+arithmic spiral;\ [#f0197_1]_ (*d*) the caustics by reflection and refraction of a logarithmic spiral for rays emanating from the pole as a luminous point are equal logarithmic spirals.
+
+The discovery of such “perpetual renascence” of the spiral delighted Bernoulli. “Warmed with the enthusiasm of genius he desired, in imitation of Archimedes, to have the logarithmic spiral engraved on his tomb, and directed, in allusion to the sublime tenet of the resurrection of the body, this emphatic inscription to be affixed—Eadem mutata resurgo.”\ [#f0197_2]_ The engraved spiral (very inaccurately executed) and inscription, in accordance with Bernoulli’s desire, may be seen to-day on his tomb in the cloister of the cathedral at Basel.\ [#f0197_3]_
+
+The logarithmic spiral appears in three propositions of Newton’s “Principia” (1687).\ [#f0197_4]_ From the first there develops that if the force of gravity had been inversely as the cube, instead of the square, of the distance, the planets would have all shot off from the sun in “diffusive logarithmic spirals.”\ [#f0197_5]_ In the second proposition Newton showed that the logarithmic spiral would also be described by a particle attracted to the pole by a force proportional to the square of the density of the medium in which it moves, while this density is at each point inversely proportional to its distance from the pole. In the third proposition the second was generalized by the substitution of “inversely proportional to any power of its distance” for “inversely proportional to its distance”—a result which has been attributed to Jacques Bernoulli (for example, by Gomes Teixeira, *l. c.*).
+
+There is also considerable discussion of the logarithmic spiral by Guido Grandi in various parts of his *Geometria Demonstratio Theorematum Hugenianorum circa Logisticam seu Logarithmicam Lineam* . . . , Florentiae, 1701.\ [#f0197_6]_ A section in the first chapter deals with “spiralio logarithmicae per duos motus descriptio,” and points are found (page 8) “in Spirali Logistica, aliis Spiralis Logarithmicae, quibusdam Spiralis Geometricae nomine appellata” (evidently referring to P. Nicolas, *l. c.*). In a letter to Ceva, printed at the end of the volume, the gauche spiral cutting the generators of a right circular cone under a constant angle was studied for the first time, and it was shown, by purely geometric methods, that this spiral may be projected into a logarithmic spiral.
+
+In a memoir read by Pierre Varignon before the French Academy in 1704\ [#f0197_7]_ he discussed a transformation equivalent to :math:`x = \rho`, :math:`y = l\omega`, where :math:`\rho` and :math:`\omega` are the polar coordinates of the point corresponding to :math:`(x, y)`, and :math:`l` is a constant. Varignon found, in particular, that from the logarithmic curve :math:`x^{-h} = e^y` is derived the logarithmic spiral :math:`\rho = e^{-\frac{l}{h}\omega}`. So also, if :math:`l = 1`, the
+
+.. [#f0197_1] The :math:`n`\ th positive pedal of the spiral :math:`\rho = k e^{c\theta}` with respect to the pole is
+
+   .. math::
+
+      \rho = k \sin^n \phi . e^{c n \left(\frac{\pi}{2} - \phi\right)} . e^{c\theta}
+
+   (J. Edwards, *Elementary Treatise on the Differential Calculus*, 3d edition, London, Macmillan, 1896, p. 167).
+
+.. [#f0197_2] *Acta eruditorum*, 1706, p. 44. *Cf. Acta eruditorum*, 1692, p. 212; also *Opera*, tome 1, Genevae, 1744, p. 502, and p. 30 of “Vita.”
+
+.. [#f0197_3] *Cf.* L. Isely, “Epigraphes tumulaires de mathématiciens,” *Bull. de la société des sciences naturelles de Neuchâtel*, tome 27, 1899, p. 171. See also W. W. Rupert, *Famous Geometrical Theorems and Problems* (Heath’s Mathematical Monographs, part 4), Boston, 1901, p. 99.
+
+.. [#f0197_4] Book I, proposition 9, and book II, propositions 15 and 16.
+
+.. [#f0197_5] The hodograph of an equiangular spiral is an equiangular spiral (W. Walton, *Collection of Problems in Illustration of the Principles of Theoretical Mechanics*, 3d ed., Cambridge, 1876, p. 296). In a chapter on electromagnetic observations in J. C. Maxwell’s *Treatise on Electricity and Magnetism* (vol. 2, Oxford, Clarendon Press, 1873, pp. 336–8) the discussion calls for the investigation of the motion of a body subject to an attraction varying as the distance and to a resistance varying as the velocity. This leads to the reproduction of Tait’s application (*Proc. Royal Society of Edinburgh*, vol. 6, 1867, p. 221 f.) of the principle of the hodograph to investigate this kind of motion by means of the logarithmic spiral.
+
+   “If a particle be describing a logarithmic spiral under the action of a force to the pole, and simultaneously the law of force be altered to the inverse biquadrate and the velocity to :math:`\sqrt{\frac{2}{3}} \times` its previous value, the particle will proceed to describe a cardioide.” Purkiss, *Messenger of Mathematics*, vol. 2, 1864. For other results of this type, involving the spiral, see Newton’s *Principia*, first book, sections I–III, with notes and illustrations by P. Frost, London, 1880, p. 203.
+
+.. [#f0197_6] Also in *Christiani Hugenii Zuelechemi* . . . *Opera Reliqua*, tome 1, Amstelodami, 1728, pp. 136–288.
+
+.. [#f0197_7] “Nouvelle formation de spirales,” *Histoire de l’académie royale des science*, année 1704, Paris, 1706, pp. 69–131; see especially pp. 113f.

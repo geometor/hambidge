@@ -1,0 +1,11 @@
+Folio 0151 (Page 108) — Diplomatic Notes
+========================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: ``108`` (top left) — ``DYNAMIC SYMMETRY`` (top center); omitted from ``0151.rst`` body.
+- **Section**: ``ch_09`` (Chapter Nine: Skyphoi).
+- **Graphics** (2 analytical diagrams):
+  - ``0151.g1.png`` — Fig. 8, Black-glaze Skyphos at Yale (Prof. P. V. C. Baur), ``bbox: [344, 199, 1128, 587]``, preserving base measurements ``.4142``, ``.2929``, ``.7071``, ``.2929``, ``.4142``.
+  - ``0151.g2.png`` — Fig. 9, Skyphos 76.49, Boston (L. D. Caskey), ``bbox: [345, 985, 1143, 628]``.
+- **Typography**: Intra-page hyphenated break ``eleva- / tion`` joined silently; stray ink dots near ``and`` and ``clear.`` ignored.
+- **Continuity**: Displays Fig. 8 (analyzed on Folio ``0150``, p. 107) and self-contained Fig. 9 with its prose analysis.

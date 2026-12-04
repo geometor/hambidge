@@ -1,0 +1,9 @@
+Folio 0029 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Printed Page**: Unnumbered verso (listed as page ``10`` in the printed Table of Contents on folio 0022). No running header.
+- **Condition & Content**: Full-page English translation of Edmond Pottier's 1906 remark from the Louvre catalog (*Vases antiques III*, p. 659), headed ``PREDICTION BY EDMOND POTTIER IN 1906 RELATIVE TO GREEK SYMMETRY`` with a five-line outline drop-cap initial ``I`` followed by ``WILL`` (normalized to ``I will``). Clean impression on toned paper.
+- **Editorial Decisions**: End-of-line hyphens in ``dimen-/sions``, ``our-/selves``, and ``sub-/mit`` joined; small-caps ``POTTIER`` rendered as ``Pottier``; printed ``c. CIV`` (for French *t. CIV*) preserved diplomatically; italics on *cf.*, *Griechische Vasenmalerei*, *Revue des Deux Mondes*, and *Monuments Piot* preserved faithfully.
+- **Figures / Plates**: None (decorative outline drop-cap initial ``I`` only).
+- **Section**: ``foreword`` (Pottier epigraph page [10], concluding the preliminary essays before Chapter One).

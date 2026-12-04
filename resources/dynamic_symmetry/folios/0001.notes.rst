@@ -1,0 +1,6 @@
+Folio 0001 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (New York Public Library copy, digitized via Internet Archive).
+- **Condition & Content**: Textured protective backing / outer cover scan preceding the front cloth board; no printed text, stamps, or diagrams.
+- **Role**: ``cover`` (skipped in codex assembly).

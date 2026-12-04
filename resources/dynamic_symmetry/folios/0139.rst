@@ -1,0 +1,14 @@
+:folio: 0139
+:page: 100
+:section: ch_08
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+The ratio of 1.0225 appears in an early black-figured kalpis, 06.1021.69 in the New York Museum, Fig. 18. This shape is composed of .618 plus .4045, the latter fraction being the reciprocal of 2.472 or .618 multiplied by four. The rectangle contains a whirling square rectangle plus four such shapes standing on top of it. The width of the bowl, however, with the height of the vase is a 1.309 rectangle, *i. e.*, a square AB plus two whirling square rectangles, AC. It will be noticed that the side of the square AB coincides with the neck and bowl juncture. T, QN and L are points which fix compositional divisions in the painting. SR, RC are two whirling square rectangles. The diagonal SR cuts GF produced at T. The diagonals of the two whirling square rectangles AC proportion the lip and neck at F and G. The whirling square rectangle IJ fixes foot proportions at K. The line NO relates the foot to the painted band under the picture. AD is a square.
+
+.. picture:: 0139.g1.png
+   :alt: Analytical geometric line diagram of red-figured kalpis 06.1021.190 in the Metropolitan Museum, New York, contained in an exact square with central 1.309 bowl rectangle
+   :caption: Fig. 19. Kalpis in the Metropolitan Museum, New York. (Drawn and measured by the Museum Staff.)
+   :class: archival-plate
+
+The red-figured kalpis, 06.1021.190, Fig. 19, Metropolitan Museum, New York City, has a major shape of an exact square. The width of the bowl divided into a side of the major form produces, exactly, a 1.309 rectangle. The simple geometrical constructions incident to the comprehension of a 1.309 figure in the cen-

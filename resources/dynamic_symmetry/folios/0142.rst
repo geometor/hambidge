@@ -1,0 +1,26 @@
+:folio: 0142
+:page: 101
+:section: ch_08
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+ter of a square and the resultant combinations of form are shown in the small diagrams. It is significant that the angle pitch of the lip is the diagonal of a .309 rectangle, *i. e.*, ML, Fig. 19, is a .309 rectangle. The width of the lip as shown by NL is one-half the width of the bowl. The width of the neck at its narrowest point is equal to the width of the juncture of the foot with the body.
+
+.. picture:: 0142.g1.png
+   :alt: Composite six-panel analytical diagram Fig. 20 (sub-figures 1 through 6) illustrating constructions of a 1.309 shape within a square, its subdivisions into squares, whirling square rectangles, and root-five figures, and the .309 lip angle construction
+   :caption: Fig. 20.
+   :class: archival-plate
+
+Fig. 1 shows the geometrical method of constructing a 1.309 shape in the center of a square. AB is a whirling square rectangle comprehended in a square. The diagonals of two squares, CD and DE, cut the side of the whirling square shape AB at F and G.
+
+Fig. 2. EC is a 1.309 rectangle. AB is the diagonal to two squares. DF is a square and DE two whirling square rectangles. The point G fixes the two composing elements of the 1.309 rectangle.
+
+Fig. 3. A 1.309 rectangle is divided into two parts. Each part is composed of a square plus a square and two root-five shapes.
+
+Fig. 4. A whirling square rectangle applied to a 1.309 rectangle leaves a square plus a root-five shape.
+
+Fig. 5. The construction for the lip angle of the kalpis, AB and DC are .309 shapes. The remaining area in the center of the square is a .382 shape.
+
+Fig. 6 is a .691 shape applied to a square. The .309 remainder is divided into two shapes, one being .191 and the other .118.
+
+Analysis of design for symmetry is slow and often difficult. Especially is this

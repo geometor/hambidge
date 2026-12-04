@@ -1,0 +1,14 @@
+Folio 0138 (Page 99) — Diplomatic Notes
+=======================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: ``DYNAMIC SYMMETRY`` (top center) — ``99`` (top right); omitted from ``0138.rst`` body.
+- **Section**: ``ch_08`` (Chapter Eight: Further Analyses of Vase Forms).
+- **Graphics** (2 analytical diagrams):
+  - ``0138.g1.png`` — Fig. 17, Psykter in the Boston Museum (L. D. Caskey), ``bbox: [510, 200, 451, 548]``.
+  - ``0138.g2.png`` — Fig. 18, Black-figured Kalpis 06.1021.69 in the Metropolitan Museum, New York, ``bbox: [323, 1143, 825, 852]``.
+- **Provenance & Copy Artifacts**:
+  - Stamped library accession number ``872746`` in lower-right margin omitted from transcription.
+  - Note: Fig. 18 prints accession number ``06.1021.69`` (identical to Fig. 16 on p. 98); preserved diplomatically as printed.
+  - Tight kerning in ``(See kalpis`` normalized with standard word space; stray ink speck above ``CD`` ignored.
+- **Continuity**: Self-contained discussion of Fig. 17 followed by Fig. 18, whose prose analysis continues on Folio ``0139`` (p. 100).

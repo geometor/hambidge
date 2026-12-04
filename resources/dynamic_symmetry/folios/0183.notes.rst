@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``134``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Continues Chapter XI (``ch_11``).
+- **Print condition:** Light marginal foxing; diagram and text clearly legible.
+- **Cross-folio continuity:** Bottom line ends with a hyphenated word (``bot-``), continuing ``tom of the enclosing rectangle`` on p. 135 / folio ``0184``.
+- **Figures:**
+  - ``0183.g1.png`` — Fig. 13, Lekythos 12.229.10, Metropolitan Museum, New York (``[630, 232, 1180, 1864]``, 550 × 1632 px). Measured and drawn by the Museum Staff.

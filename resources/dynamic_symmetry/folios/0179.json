@@ -1,0 +1,30 @@
+{
+  "folio": "0179",
+  "printed_page": "130",
+  "section": "ch_11",
+  "sections_present": [
+    "ch_11"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0179.g1",
+      "file": "0179.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        592,
+        194,
+        649,
+        1010
+      ],
+      "figure_number": "Fig. 9",
+      "label": "Fig. 9. Boston Amphora 10.178.",
+      "caption": "Fig. 9. Boston Amphora 10.178.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

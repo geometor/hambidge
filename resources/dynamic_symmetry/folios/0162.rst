@@ -1,0 +1,13 @@
+.. figure:: 0162.g1.png
+   :alt: Fig. 3. Yale Kylix 167.
+   :class: archival-plate
+
+   Fig. 3. Yale Kylix 167.
+
+A heavy red-figured kylix at Yale, Fig. 3, has an overall area ratio of 2.618. The bowl ratio is 1.927, the fraction being .618 plus .309. The width of the foot is the end of an .809 shape. The major area is divided curiously. The total area of the handles gives a .691 shape, one-half of which is .3455. The area AO, therefore, is a square and a root-five; AP is also such a figure, consequently it is the reciprocal of AO, and the diagonals to both shapes meet at right angles at Q. EF is composed of four root-five rectangles. FG equals two whirling square rectangles; AH and ID are square plus root-five shapes. The points J, K, L, M, N are clear.
+
+.. figure:: 0162.g2.png
+   :alt: Fig. 4. Kylix 92.2654, Boston.
+   :class: archival-plate
+
+   Fig. 4. Kylix 92.2654, Boston. (Measured, drawn and analyzed by L. D. Caskey.)

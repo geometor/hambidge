@@ -1,0 +1,6 @@
+Folio 0012 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Condition & Content**: Blank recto (reverse of the tipped-in frontispiece leaf) carrying only the centered NYPL ink stamp ``THE NEW YORK PUBLIC LIBRARY / ASTOR, LENOX / TILDEN FOUNDATIONS``.
+- **Role**: ``blank`` (skipped in codex assembly).

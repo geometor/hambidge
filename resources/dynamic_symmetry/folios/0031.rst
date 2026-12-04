@@ -1,0 +1,39 @@
+:folio: 0031
+:page: 12
+:section: ch_01
+:role: body
+:witness: ia:dynamicsymmetryg00hamb
+
+Greeks covered the point geometrically when they established the fact that in a right triangle, a line drawn perpendicular to the hypotenuse to meet the intersection of the legs, is the side of a square equal in area to the rectangle formed by the two segments of the hypotenuse. (Fig. 3.)
+
+.. figure:: 0031.g1.png
+   :alt: Fig. 3. Right triangle with altitude B perpendicular to hypotenuse segments A and C
+   :class: archival-plate
+
+   Fig. 3.
+
+These three lines C, B, A, constitute three terms in a continued proportion.
+
+When the three radii vectors are drawn from the center to the circumference of the shell curve, as in Fig. 4,
+
+.. figure:: 0031.g2.png
+   :alt: Fig. 4. Logarithmic shell spiral with three equi-angular radii vectors from the pole
+   :class: archival-plate
+
+   Fig. 4.
+
+and these points of intersection with the spiral are connected by two straight lines, a right angle is created at C and a right triangle formed, ACB. (Fig. 5.)
+
+.. figure:: 0031.g3.png
+   :alt: Fig. 5. Right triangle ACB inscribed in the logarithmic spiral with pole O
+   :class: archival-plate
+
+   Fig. 5.
+
+If the mean proportional line of this right triangle, ACB, that is, if the line CO be produced through the pole or center of the spiral to the opposite side of the curve, obviously another right angle is created as at B, and by drawing the line BD, the right triangle DBC is formed. (Fig. 6.)
+
+.. figure:: 0031.g4.png
+   :alt: Fig. 6. Continued right-angle spiral inscribed in the logarithmic curve showing triangles ACB and DBC and points A, B, C, D, E, F
+   :class: archival-plate
+
+   Fig. 6.

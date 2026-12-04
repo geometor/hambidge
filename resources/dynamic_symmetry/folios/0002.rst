@@ -1,0 +1,8 @@
+:folio: 0002
+:section: frontmatter
+:role: cover
+:witness: ia:dynamicsymmetryg00hamb
+
+*[Exterior front cloth binding board of the New York Public Library copy, bearing barcode label "NYPL RESEARCH LIBRARIES / 3 3433 07213493 9" at upper left.]*
+
+*[No original publisher text or illustrations present.]*

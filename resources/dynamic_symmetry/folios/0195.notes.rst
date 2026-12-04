@@ -1,0 +1,14 @@
+:folio: 0195
+:page: 146
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Philological & Archival Audit — Folio 0195 (p. 146)
+===================================================
+
+- **Witness**: Internet Archive ``ia:dynamicsymmetryg00hamb`` (1600×2524 px, ``white_point: [247, 247, 247]``).
+- **Section**: Notes — concludes Note III (top lines), presents **NOTE IV.** (recommending D'Arcy W. Thompson's *On Growth and Form*, Cambridge, 1917, with drop-cap ``T``), and opens **NOTE V.** introducing Professor R. C. Archibald's contribution titled **NOTES ON THE LOGARITHMIC SPIRAL, GOLDEN SECTION AND THE FIBONACCI SERIES**, Subsection **I. THE LOGARITHMIC SPIRAL.** (verso page 146; running header ``DYNAMIC SYMMETRY``).
+- **Transcription Status**: ``transcription_blocked: true`` — verbatim RST transcription was blocked by automated recitation/content safety filters and is omitted cleanly per filter-honesty protocol.
+- **Content Overview**: Concludes Note III on commensurability in area vs. line in Greek sculpture (cross-referencing Note No. 6); Note IV praises D'Arcy Thompson's treatment of the logarithmic spiral and gnomon; Note V introduces R. C. Archibald (Brown University), whose Part I reviews Descartes's 1638 letters to Mersenne on the equiangular/logarithmic spiral (:math:`s = a\rho`, :math:`a = \sec\phi`, :math:`\rho = ke^{c\theta}`, :math:`c = \cot\phi`) with six detailed historical/bibliographical footnotes (citing *American Mathematical Monthly* April–May 1918, Gomes Teixeira, Loria, Klügel/Mollweide, Adam & Tannery's *Oeuvres de Descartes*, Montucla, Barrow, Torricelli, Haton de la Goupillière, Allegret).
+- **Figure Inventory**: None (pure prose and footnotes).

@@ -1,0 +1,6 @@
+Folio 0006 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Condition & Content**: Blank preliminary flyleaf recto; darkened edges and uneven grayscale scan mottling, small folded corner at top-right.
+- **Role**: ``blank`` (skipped in codex assembly).

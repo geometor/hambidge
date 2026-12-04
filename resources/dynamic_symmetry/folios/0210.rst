@@ -1,0 +1,18 @@
+:folio: 0210
+:page: 161
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+any multiple of a given square. The question now was to extend this to the cube, and, in particular, to solve the problem of the duplication of the cube.” Allman, “History of Greek Geometry from Thales to Euclid,” pp. 83–84.
+
+THE DUPLICATION OF THE CUBE
+---------------------------
+
+PROCLUS (after Eudemus) and Eratosthenes tell us that Hippocrates reduced this question (‘the duplication of the cube’) to one of plane geometry, namely, the finding of two mean proportionals between two given straight lines, the greater of which is double the less. Hippocrates, therefore, must have known that if four straight lines are in continued proportion, the first has the same ratio to the fourth that the cube described on the first, as side, has to the cube described in like manner on the second. He must then have pursued the following train of reasoning:—Suppose the problem solved, and that a cube is found which is double the given cube; find a third proportional to the sides of the two cubes, and then find a fourth proportional to these three lines; the fourth proportional must be double the side of the given cube; if, then, two mean proportionals can be found between the side of the given cube and a line whose length is double of that side, the problem will be solved. As the Pythagoreans had already solved the problem of finding a mean proportional between two given lines,—or, which comes to the same, to construct a square which shall be equal to a given rectangle—it was not unreasonable for Hippocrates to suppose that he had put the problem of the duplication of the cube in a fair way of solution. Thus arose the famous problem of finding two mean proportionals between two given lines—a problem which occupied the attention of geometers for many centuries.” Allman, p. 84.
+
+We must not forget that conic sections were discovered while a great Greek geometer was trying to solve this problem of two mean proportionals.
+
+Plutarch, Life of Marcellus: “ ‘The first who gave an impulse to the study of mechanics, a branch of knowledge so prepossessing and celebrated, were Eudoxus and Archytas, who embellish geometry by means of an element of easy elegance, and underprop, by actual experiments and the use of instruments, some problems which are not well supplied with proof by means of abstract reasonings and diagrams; that problem, for example, of two mean proportional lines, *which is also an indispensable element in many drawings.*’ ” Allman p. 159.
+
+“Eratosthenes, in his letter to Ptolemy III, relates that one of the old tragic poets introduced Minos on the stage erecting a tomb for his son Glaucus; and then, deeming the structure too mean for a royal tomb, he said; ‘double it but preserve the cubical form.’ Eratosthenes then relates the part taken by Hippocrates of Chios towards the solution of this problem and continues ‘Later (in the time of Plato), so the story goes, the Delians, who were suffering from a pestilence, being ordered by the oracle to double one of their altars, were thus placed in the same difficulty. They sent, therefore, to the geometers of the Academy, entreating them to solve the question.’ This problem of the duplication of the cube, henceforth known as the Delian Problem, may have been originally suggested by the practical needs of architecture, as indicated in the legend, and have arisen in Theocratic times; it may subsequently have engaged the attention of the Pythagoreans as an object of theoretic interest and scientific enquiry, as suggested above.” Allman, p. 85.

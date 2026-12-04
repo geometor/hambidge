@@ -1,0 +1,24 @@
+{
+  "folio": "0111",
+  "page": "78",
+  "section": "ch_07",
+  "role": "body",
+  "skip": false,
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0111.g1.png",
+      "svg_file": "",
+      "type": "diagram",
+      "kind": "diagram",
+      "bbox": [543, 208, 725, 1194],
+      "caption": "Fig. 4. Nolan Amphora 10.184, Boston Museum.",
+      "alt": "Nolan Amphora 10.184, Boston Museum (geometric analysis diagram)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

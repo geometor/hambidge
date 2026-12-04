@@ -1,0 +1,9 @@
+Folio 0140 (Tipped-in Plate facing Page 100) — Diplomatic Notes
+===============================================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: Unnumbered tipped-in glossy plate leaf (recto, facing p. 100 / Folio ``0139``); no running header.
+- **Section**: ``ch_08`` (Chapter Eight: Further Analyses of Vase Forms); ``role: plate``.
+- **Graphics**: ``0140.g1.png`` — museum halftone photographic plate of the red-figured kalpis (06.1021.190) in the Metropolitan Museum, New York, cropped tightly to ``bbox: [82, 351, 1316, 1410]`` preserving its thin printed border rule; ``kind: plate``, ``publish_png: true``, ``invert_png: false``, embedded with ``:class: museum-plate``.
+- **Printed Caption Layout**: Two centered lines in all caps (``A RED-FIGURED KALPIS IN THE METROPOLITAN MUSEUM,`` / ``NEW YORK``) followed by a centered roman subtitle (``A handsome design within a square``).
+- **Continuity**: Tipped-in photographic plate interrupting the sentence break between Folio ``0139`` (p. 100) and Folio ``0142`` (p. 101); its verso is Folio ``0141``.

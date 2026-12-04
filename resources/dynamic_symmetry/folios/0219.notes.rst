@@ -1,0 +1,12 @@
+:folio: 0219
+:page:
+:section: backmatter
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Philological & Archival Audit — Folio 0219 (Rear Binding / Cover)
+=================================================================
+
+- **Witness**: Internet Archive ``ia:dynamicsymmetryg00hamb`` (1600×2253 px, ``white_point: [255, 255, 255]``).
+- **Section**: Backmatter — woven cloth binding / rear pastedown scan (``role: "cover"``, ``skip: true``), with no printed text or figures.
+- **Figure Inventory**: None.

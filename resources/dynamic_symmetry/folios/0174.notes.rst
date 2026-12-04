@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``127``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Continues Chapter XI (``ch_11``).
+- **Print condition:** Crisp typography and diagram; light marginal foxing.
+- **Layout note:** In the printed page, Fig. 5 interrupts the first paragraph mid-word (``mathe-`` / Fig. 5 / ``matical.``). In ``0174.rst`` the word and paragraph are kept unbroken, with ``.. figure:: 0174.g1.png`` placed immediately following the paragraph.
+- **Cross-folio continuity:** Opens mid-sentence (``intersection of the diagonal...``, continuing from p. 126 / folio ``0173``) and ends mid-sentence (``shows that the height of the``, continuing on p. 128 / folio ``0175``).
+- **Figures:**
+  - ``0174.g1.png`` — Fig. 5, Dinos 13.205, Boston Museum (``[457, 685, 1069, 1181]``, 612 × 496 px). Measured and drawn by L. D. Caskey.

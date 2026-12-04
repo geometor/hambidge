@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``133``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Continues Chapter XI (``ch_11``).
+- **Print condition:** Crisp typography and diagram; verbatim semicolon in ``For example; 1.2764`` preserved.
+- **Layout note:** On the printed page, Fig. 12 interrupts the opening paragraph mid-sentence (``should prove`` / Fig. 12 / ``of the greatest value...``). In ``0182.rst`` the paragraph is kept unbroken, with ``.. figure:: 0182.g1.png`` placed immediately following the paragraph.
+- **Figures:**
+  - ``0182.g1.png`` — Fig. 12, Black-figured Lekythos 06.1021.60, Metropolitan Museum, New York (``[454, 536, 979, 1659]``, 525 × 1123 px). Measured and drawn by the Museum Staff.

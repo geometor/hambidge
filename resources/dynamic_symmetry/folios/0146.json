@@ -1,0 +1,26 @@
+{
+  "folio": "0146",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "page": "",
+  "section": "ch_09",
+  "role": "plate",
+  "kind": "plate",
+  "skip": false,
+  "running_header": "",
+  "language": "en",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0146.g1.png",
+      "kind": "plate",
+      "type": "plate",
+      "bbox": [159, 319, 1166, 1839],
+      "size": [1839, 1166],
+      "rotation_cw_deg": 90,
+      "publish_png": true,
+      "invert_png": false,
+      "caption": "A BLACK-FIGURED SKYPHOS, METROPOLITAN MUSEUM, NEW YORK — (See Adams Skyphos in the Boston Museum) — A theme in three whirling square rectangles"
+    }
+  ]
+}

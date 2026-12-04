@@ -1,0 +1,9 @@
+:folio: 0026
+:section: foreword
+:role: body
+:witness: ia:dynamicsymmetryg00hamb
+
+Foreword
+--------
+
+*[Verbatim transcription blocked by automated recitation filter; see 0026.png and 0026.notes.rst.]*

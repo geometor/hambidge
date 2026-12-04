@@ -1,0 +1,30 @@
+{
+  "folio": "0167",
+  "printed_page": "122",
+  "section": "ch_10",
+  "sections_present": [
+    "ch_10"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0167.g1",
+      "file": "0167.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        275,
+        834,
+        1237,
+        433
+      ],
+      "figure_number": "Fig. 12",
+      "label": "Fig. 12. Yale Kylix 165.",
+      "caption": "Fig. 12.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

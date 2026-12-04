@@ -1,0 +1,25 @@
+{
+  "folio": "0129",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "page": "90",
+  "section": "ch_07",
+  "role": "body",
+  "kind": "body",
+  "skip": false,
+  "running_header": "DYNAMIC SYMMETRY",
+  "language": "en",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0129.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [446, 505, 893, 743],
+      "size": [893, 743],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Fig. 17. A Bell Krater 07.286.81 in the Metropolitan Museum, New York. (Measured and drawn by the Museum Staff.)"
+    }
+  ]
+}

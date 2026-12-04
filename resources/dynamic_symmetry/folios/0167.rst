@@ -1,0 +1,11 @@
+AB is a whirling square rectangle as are also AC and DE and EF and FG and GH, the detail proportions being simply that of continued reciprocals. The areas of the handles are each two whirling square rectangles.
+
+Black-figured Eye Kylix 01.8057 in the Boston Museum, Fig. 11, has an overall area of 3.236, two whirling square rectangles. The bowl area is 2.618. The difference between 2.618 and 3.236 is .618, therefore the handle areas, AB and CD, are each composed of two whirling square rectangles. The ratio 2.618 is a whirling square rectangle, 1.618, plus a square. The width of the foot is the side of this square, *i. e.*, the width of the foot is equal to the height of the bowl.
+
+Yale Kylix 165, Fig. 12, has an overall ratio of 3.236. AB, CD are whirling square rectangles. E is the intersection of a whirling square diagonal with a diagonal of the whole. The points F, G, H and I are clear.
+
+.. figure:: 0167.g1.png
+   :alt: Fig. 12. Yale Kylix 165.
+   :class: archival-plate
+
+   Fig. 12.

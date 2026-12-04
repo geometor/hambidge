@@ -1,0 +1,13 @@
+Folio 0133 (Page 94) — Diplomatic Notes
+=======================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: ``94`` (top left) — ``DYNAMIC SYMMETRY`` (top center); omitted from ``0133.rst`` body.
+- **Section**: ``ch_08`` (Chapter Eight: Further Analyses of Vase Forms).
+- **Graphics**: ``0133.g1.png`` — Fig. 7, geometric subdivision diagram of the 1.309 rectangle with vertices ``A``–``N`` and right-edge measures ``.809`` and ``.5``, cropped tightly to ``bbox: [613, 974, 555, 674]``.
+- **Orthography & Printer Errors**:
+  - Preserved original printer misspelling ``aways`` (for ``always``) in ``as, of course, they aways are in dynamic symmetry.``
+  - Hyphenated line break ``rec- / tangles`` joined silently.
+  - Stray paper specks near ``square BF``, ``AI = 1.309``, ``AK = Sq.``, and ``HJ = 1.309`` ignored.
+- **Mathematics**: Three-column proportional area table at foot of page encoded via ``.. math::`` array preserving the exact radical signs (:math:`\sqrt{4}`) and abbreviations (``WS``, ``Sq.``).
+- **Continuity**: Begins a new paragraph (``AB is a whirling square rectangle...``) continuing the discussion of Figs. 4–6 from Folio ``0132`` (p. 93); closes cleanly after the proportional table.

@@ -1,0 +1,48 @@
+{
+  "folio": "0081",
+  "printed_page": "56",
+  "section": "ch_04",
+  "sections_present": [
+    "ch_04"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0081.g1",
+      "file": "0081.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        302,
+        203,
+        1130,
+        522
+      ],
+      "figure_number": "17",
+      "label": "Fig. 17. Black-figured Kylix from the Fogg Museum, Harvard",
+      "caption": "Fig. 17. Black-figured Kylix from the Fogg Museum, Harvard.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0081.g2",
+      "file": "0081.g2.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        511,
+        1061,
+        736,
+        990
+      ],
+      "figure_number": "18",
+      "label": "Fig. 18. A root-two Oinochoe from the Boston Museum",
+      "caption": "Fig. 18. A root-two Oinochoe from the Boston Museum.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Folio 0152 (Page 109) — Diplomatic Notes
+========================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: ``DYNAMIC SYMMETRY`` (top center) — ``109`` (top right); omitted from ``0152.rst`` body.
+- **Section**: ``ch_09`` (Chapter Nine: Skyphoi).
+- **Graphics** (2 analytical diagrams):
+  - ``0152.g1.png`` — Fig. 10, Boston Skyphos 13.186 (``bbox: [114, 191, 1226, 673]``).
+  - ``0152.g2.png`` — Fig. 11, Boston Skyphos 01.8076 (L. D. Caskey), ``bbox: [174, 1269, 1074, 721]``, retaining Caskey's small hand-lettered drawing notation ``M.F.A. 01.8076`` above the typeset caption.
+- **Typography**: Preserved original spacing ``The points G H show`` without comma.
+- **Continuity**: Self-contained analysis of Fig. 10 followed by Fig. 11, whose prose analysis continues on Folio ``0153`` (p. 110).

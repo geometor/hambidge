@@ -1,0 +1,12 @@
+:folio: 0220
+:page:
+:section: backmatter
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Philological & Archival Audit — Folio 0220 (Rear Cover / Scanner Platen)
+========================================================================
+
+- **Witness**: Internet Archive ``ia:dynamicsymmetryg00hamb`` (1600×2400 px, ``white_point: [255, 255, 255]``).
+- **Section**: Backmatter — non-content rear-cover / scanner-cradle backing scan (``role: "cover"``, ``skip: true``), showing textured dark binding/cradle surface and left edge of the book board with no text or figures.
+- **Figure Inventory**: None.

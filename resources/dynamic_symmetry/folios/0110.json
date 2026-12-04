@@ -1,0 +1,36 @@
+{
+  "folio": "0110",
+  "page": "77",
+  "section": "ch_07",
+  "role": "body",
+  "skip": false,
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0110.g1.png",
+      "svg_file": "",
+      "type": "diagram",
+      "kind": "diagram",
+      "bbox": [144, 547, 774, 896],
+      "caption": "Fig. 3a. R. F. Pyxis in the Boston Museum. (Measured, drawn and analyzed by L. D. Caskey.)",
+      "alt": "R. F. Pyxis 92.108 in the Boston Museum, measured, drawn and analyzed by L. D. Caskey",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "g2",
+      "file": "0110.g2.png",
+      "svg_file": "",
+      "type": "diagram",
+      "kind": "diagram",
+      "bbox": [956, 1104, 331, 327],
+      "caption": "Fig. 3b. R. F. Pyxis in the Boston Museum. (Measured, drawn and analyzed by L. D. Caskey.)",
+      "alt": "Composing units diagram of the 1.191 area of R. F. Pyxis 92.108 (subdivided into .382, .809, .2236, S, W, and root-5)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+:folio: 0153
+:page: 110
+:section: ch_09
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Skyphos 01.8076 in the Boston Museum, Fig. 11, has a bowl ratio of 1.236 and an overall area of 1.764. This latter ratio frequently appears in Greek design.
+
+.. picture:: 0153.g1.png
+   :alt: Analytical geometric line diagram of Boston Skyphos 01.8032 showing 1.236 bowl ratio inside a root-three overall containing rectangle
+   :caption: Fig. 12. Boston Skyphos 01.8032.
+   :class: archival-plate
+
+Skyphos 01.8032 in the Boston Museum, Fig. 12, has a bowl ratio of 1.236, and, apparently, an overall area which is a root-three rectangle. This is the only case in over four hundred examples of Greek design where a root-three figure was apparently used in connection with a whirling square rectangle.
+
+.. picture:: 0153.g2.png
+   :alt: Analytical geometric line diagram of Yale black-glaze Skyphos 398 showing 1.809 overall area, 1.236 bowl ratio, whirling square rectangle AD, square diagonal GB, and point H
+   :caption: Fig. 13. Yale Skyphos 398
+   :class: archival-plate
+
+Black-glaze Skyphos 398, at Yale, Fig. 13, has a bowl ratio of 1.236 and an overall area of 1.809. AD is a whirling square rectangle from the 1.809 area. GB is the diagonal to a square and the point H shows that without its foot the vase is a root-four area.

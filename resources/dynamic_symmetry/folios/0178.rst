@@ -1,0 +1,13 @@
+vase without the handle is proportioned to the thickness of the foot by the diagonal to a 1.382 shape, as CE, and the diagonal to a root-five rectangle, as AD.
+
+The area of the jug, Fig. 7, is a perfect whirling square rectangle. The details are correlated by reciprocals of the major shape.
+
+.. figure:: 0178.g1.png
+   :alt: Fig. 8. Amphora 01.8059, Boston Museum.
+   :class: archival-plate
+
+   Fig. 8. Amphora 01.8059, Boston Museum. (Measured, drawn and analyzed by L. D. Caskey.)
+
+An early black-figured amphora, 01.8059 in the Boston Museum, Fig. 8, in area, is a whirling square rectangle. The width of the lip is the side of a square in the whirling square rectangle AB. In the whirling square rectangle CD, the line EF is a diagonal to half that shape. G is the intersection of EF with the diagonal of the square HI. The remainder of the analysis is clear.
+
+Boston Amphora 10.178, Fig. 9, is a perfect whirling square rectangle and all its details are consistently correlated.

@@ -1,0 +1,48 @@
+{
+  "folio": "0124",
+  "page": "87",
+  "section": "ch_07",
+  "role": "body",
+  "skip": false,
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0124.g1.png",
+      "svg_file": "",
+      "type": "diagram",
+      "kind": "diagram",
+      "bbox": [325, 703, 833, 875],
+      "caption": "Fig. 14a. Kalpis in the Boston Museum, showing a theme in whirling square and root-five. (Measured, drawn and analyzed by L. D. Caskey.)",
+      "alt": "Kalpis 90.156 in the Boston Museum showing a theme in whirling square and root-five, measured, drawn and analyzed by L. D. Caskey",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "g2",
+      "file": "0124.g2.png",
+      "svg_file": "",
+      "type": "diagram",
+      "kind": "diagram",
+      "bbox": [436, 1761, 274, 287],
+      "caption": "Fig. 14b.",
+      "alt": "Schematic area subdivision of Kalpis 90.156 into square S and whirling square rectangles W",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "g3",
+      "file": "0124.g3.png",
+      "svg_file": "",
+      "type": "diagram",
+      "kind": "diagram",
+      "bbox": [802, 1760, 297, 286],
+      "caption": "Fig. 14c.",
+      "alt": "Schematic outline of Kalpis 90.156 body enclosed in square S",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

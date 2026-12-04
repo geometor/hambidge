@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``53``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Chapter IV (``ch_04``).
+- **Transcription status:** Verbatim ``.rst`` transcription blocked by the model content/recitation filter (``"transcription_blocked": true``); no ``.rst`` written per filter-honesty policy.
+- **Page summary:** Analyzes a Boston Museum black-figured kylix (accession ``98.920``, ``Fig. 14``, measured, drawn, and analyzed by L. D. Caskey; cross-referencing the Yale skyphos on p. 62), a Yale black-figured kylix (``Fig. 15``, ratio square plus root-two), and introduces an Attic black-figured hydria in the Boston Museum (accession ``95.62``, ``Fig. 16``), breaking mid-word across the page turn onto folio ``0077`` / p. 54.
+- **Figures:**
+  - ``0076.g1.png`` (``Fig. 14.``, bbox ``[227, 703, 1252, 1213]``): elevation drawing of the Boston Museum black-figured kylix (``98.920``), cropped tightly around all outer vertex labels (``A``, ``C``, ``F``, ``B``) with 16 px whitespace margin, excluding printed caption.

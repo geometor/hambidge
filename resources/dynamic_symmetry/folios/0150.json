@@ -1,0 +1,48 @@
+{
+  "folio": "0150",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "page": "107",
+  "section": "ch_09",
+  "role": "body",
+  "kind": "body",
+  "skip": false,
+  "transcription_blocked": true,
+  "running_header": "DYNAMIC SYMMETRY",
+  "language": "en",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0150.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [100, 995, 624, 349],
+      "size": [624, 349],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Fig. 5."
+    },
+    {
+      "id": "g2",
+      "file": "0150.g2.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [749, 997, 620, 347],
+      "size": [620, 347],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Fig. 6."
+    },
+    {
+      "id": "g3",
+      "file": "0150.g3.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [423, 1407, 618, 351],
+      "size": [618, 351],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Fig. 7."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``131``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Continues Chapter XI (``ch_11``).
+- **Print condition:** Crisp typography and diagram; small stray ink speck in right margin outside Fig. 10 excluded from crop.
+- **Cross-folio continuity:** Opens mid-sentence (``who used static symmetry...``, continuing from p. 130 / folio ``0179``) and ends mid-sentence (``does not touch the sides of the``, continuing on p. 132 / folio ``0181``).
+- **Figures:**
+  - ``0180.g1.png`` — Fig. 10, Lekythos 13.195, Boston Museum (``[493, 204, 1039, 1468]``, 546 × 1264 px). Measured, drawn and analyzed by L. D. Caskey.

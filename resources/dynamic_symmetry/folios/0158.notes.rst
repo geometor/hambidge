@@ -1,0 +1,9 @@
+Folio 0158 (Tipped-in Plate facing Page 114) — Diplomatic Notes
+===============================================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: Unnumbered tipped-in glossy plate leaf (facing p. 114 / Folio ``0157``, Chapter Ten: Kylikes); no running header.
+- **Section**: ``ch_10`` (Chapter Ten: Kylikes); ``role: plate``.
+- **Graphics**: ``0158.g1.png`` — museum halftone photographic plate of a black-figured eye kylix in the Museum of Fine Arts, Boston. Printed broadside (rotated 90 degrees counterclockwise on the leaf) inside a thin black border rule at scan ``bbox: [307, 338, 805, 1826]``; cropped cleanly and rotated 90 degrees clockwise to upright landscape orientation (``size: [1826, 805]``) for reader display. Configured with ``kind: plate``, ``publish_png: true``, ``invert_png: false``, ``:class: museum-plate``.
+- **Printed Caption Layout**: Two vertical lines along the right edge of the scan: ``A BLACK-FIGURED EYE KYLIX, MUSEUM OF FINE ARTS, BOSTON`` (all caps) and ``A theme in whirling-square rectangles with a root-five bowl`` (roman; hyphenated ``whirling-square`` preserved verbatim).
+- **Continuity**: Tipped-in plate following the opening page of Chapter Ten (Folio ``0157``, p. 114); its blank verso follows on Folio ``0159``.

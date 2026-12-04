@@ -1,0 +1,9 @@
+vase. As all the details of the vessel are simple parts of a root-five figure there can scarcely be a doubt but that this rectangle was intended. A is the center of the square BC. F is the intersection of the diagonal of the square BC with the diagonal of the whirling square rectangle BD. E is the intersection of the line FE with the diagonal of the whole. H is the center of a small square and IJ is an area composed of two squares. G is an intersection of the diagonal of the whole with the diagonal of a square.
+
+.. figure:: 0181.g1.png
+   :alt: Fig. 11. Boston Lekythos 95.15.
+   :class: archival-plate
+
+   Fig. 11. Boston Lekythos 95.15. (Measured, drawn and analyzed by L. D. Caskey.)
+
+The large white lekythos, 12.229.10, Metropolitan Museum, New York, Fig. 13, exhibits the rectangle 3.2764. The fraction .2764 is the reciprocal of 3.618. The general area of this rectangle will be understood if two squares are subtracted. 3.2764 minus 2 equals 1.2764, and this remainder equals .8944 plus .382. This latter fraction, which is composed of two squares and a whirling square rectangle, furnishes the proportional area which defines the details of the lip. The fraction .8944 equals two root-five reciprocals, .4472 multiplied by 2.

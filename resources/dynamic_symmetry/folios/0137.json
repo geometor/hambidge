@@ -1,0 +1,25 @@
+{
+  "folio": "0137",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "page": "98",
+  "section": "ch_08",
+  "role": "body",
+  "kind": "body",
+  "skip": false,
+  "running_header": "DYNAMIC SYMMETRY",
+  "language": "en",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0137.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [510, 1016, 745, 992],
+      "size": [745, 992],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Fig. 16. Black-figured Amphora 06.1021.69, Metropolitan Museum, New York. (Measured and drawn by the Museum Staff.)"
+    }
+  ]
+}

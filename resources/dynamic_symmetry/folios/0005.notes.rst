@@ -1,0 +1,6 @@
+Folio 0005 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Condition & Content**: Blank front endpaper verso; aged paper toning with minor speckling, no printed text or stamps.
+- **Role**: ``blank`` (skipped in codex assembly).

@@ -1,0 +1,45 @@
+:folio: 0205
+:page: 156
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+many other properties, by Lucas,\ [#f0205_1]_ in a paper showing the relation between the Fibonacci series and Pascal’s arithmetical triangle. Daniel Bernoulli showed\ [#f0205_2]_ that
+
+.. math::
+
+   u_n = \left[ \left(\frac{1 + \sqrt{5}}{2}\right)^n - \left(\frac{1 - \sqrt{5}}{2}\right)^n \right] : \sqrt{5};
+
+from this a result given by Catalan readily follows:\ [#f0205_3]_
+
+.. math::
+
+   2^{n-1} u_n = \frac{n}{1} + 5 \frac{n(n - 1)(n - 2)}{1.2.3} + 5^2 \frac{n(n - 1)(n - 2)(n - 3)(n - 4)}{1.2.3.4.5} + \cdots.
+
+A very similar series occurs in a letter written by Euler in 1726.
+
+Lucas showed the importance of the Fibonacci series in discussions of (*a*) the decomposition of large numbers into factors and (*b*) the law of distribution of prime numbers.\ [#f0205_4]_ Binet was led to the series in his memoir on linear difference equations (*l. c.*), and Leger\ [#f0205_5]_ and Finck\ [#f0205_6]_ (and later Lamé\ [#f0205_7]_) indicated its application in determining an upper limit to the number of operations made in seeking the greatest common divisor of two integers. Landau evaluated the series :math:`\Sigma(1/u_{2n}` and :math:`\Sigma(1/u_{2n+1})`, and found that the first was related to Lambert’s series and the second to the theta series.\ [#f0205_8]_
+
+The solution of the problem of determining the convex polyhedra, the number of whose vertices, faces, and edges are in geometrical progression, leads to the Fibonacci series.\ [#f0205_9]_
+
+For further references and mathematical discussions one may consult (1) *L’Intermédiaire des mathématiciens*, 1899, p. 242; 1900, pp. 172–7, 251; 1901, 92; 1902, p. 43; 1913, pp. 50, 51,
+
+.. [#f0205_1] E. Lucas, “Note sur la triangle arithmétique de Pascal et sur la série de Lamé,” *Nouvelle correspondance mathématique*, tome 2, 1876, p. 74.
+
+.. [#f0205_2] D. Bernoulli, “Observationes de seriebus quae formantur ex additione vel subtractione quacunque terminorum se mutus consequentium,” *Commentarii academiae scientiarum imperialis Petropolitanae*, vol. 3, 1732, p. 90. This memoir was read in September, 1728, but it appears that Bernoulli had the formula in his possession as early as 1724 (*Cf.* Fuss, *Correspondance mathématique et physique*, St. Petersburg, 1843, vol. 2, pp. 189, 193–4, 200–202, 209, 239, 251, 271, 277; see also p. 710). The formula was given also by Euler in 1726 (in an unpublished letter to Daniel Bernoulli). For most of these facts I am indebted to Mr. G. Eneström. The formula seems to have been discovered independently by J. P. M. Binet, “Mémoire sur l’intégration des equations linéaires aux différences finies d’un ordre quelconque, à coefficients variables,” *Comptes rendus de l’académie des sciences de Paris*, tome 17, 1843, p. 563.
+
+.. [#f0205_3] *Manuel des Candidats a l’École Polytechnique*, tome 1, Paris, 1857, p. 86.
+
+.. [#f0205_4] E. Lucas, (*a*) “Recherches sur plusieurs ouvrages de Léonard de Pise et sur divers es questions d’arithmétique supérieure. Chapter 1. Sur les séries recurrentes,” *Bullettino di bibliografia e di storia delle scienze matematiche e fisiche*, tome 10, pp. 129–170, Marzo, 1877; (*b*) Théorie des fonctions numériques simplement périodiques,” *American Journal of Mathematics*, vol. 1, 1878, pp. 184–229, 289–321 [on p. 299 are given the first 61 terms of the Fibonacci series and the factors of every term]; (*c*) “Sur la théorie des nombres premiers” [dated mai 1876], *Atti della r. accademia delle scienze di Torino*, vol. 11, 1875–76, pp. 928–937; (*d*) “Note sur l’application des séries recurrentes a la recherche de la loi de distribution des nombres premiers,” *Comptes rendus de l’académie des sciences*, vol. 82, 1876, pp. 165–167. See also A. Aubry, “Sur divers procédés de factorisation,” *L’Enseignement mathématique*, 1913, especially §§ 11, 16 and 17, pp. 219–223.
+
+.. [#f0205_5] “Note sur le partage d’une droite en moyenne et extrême, et sur un problème d’arithmétique,” *Correspondance mathématique et physique*, vol. 9, 1837, pp. 483–484.
+
+.. [#f0205_6] *Traité Élémentaire d’Arithmétique*, Paris, 1841; also *Nouvelles annales de mathématiques*, vol. 1, 1842, p. 354.
+
+.. [#f0205_7] G. Lamé, “Note sur la limite du nombre des divisions dans la recherche du plus grand commun diviseur entre deux nombres entiers.” *Comptes rendus de l’académie des sciences*, tome 19, 1844, pp. 867–870. See also J. P. M. Binet, idem, pp. 939–941.
+
+   Because of results obtained in the above-mentioned memoir the Fibonacci series is frequently called the Lamé series. Thompson’s statement (*On Growth and Form*, p. 643) that the series 2/3, 3/5, 5/8, 8/13, 13/21, . . . “is called Lami’s series by some, after Father Bernard Lami, a contemporary of Newton’s, and one of the co-discoverers of the parallelogram of forces,” is incorrect.
+
+.. [#f0205_8] E. Landau, “Sur la série des inverses des nombres de Fibonacci,” *Bulletin de la Société Mathématique de France*, tome 27, 1899, pp. 298–300.
+
+.. [#f0205_9] *Archiv der Mathematik und Physik* Band 28, 1919, pp. 77–79.

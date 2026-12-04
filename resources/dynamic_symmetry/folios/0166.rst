@@ -1,0 +1,15 @@
+The width of the foot is the side of a rectangle composed of two whirling square rectangles and a half. .618 multiplied by two and a half equals 1.545. The area between the handles and bowl, on each side, equals two squares or .5. The area between the foot and the bowl, on each side, is composed of a square plus two whirling square rectangles divided by two, 1.309 divided by two equals .6545 and 1.545 plus 1.309 equals 2.854. Another arrangement, as in *b*, makes clear the relationship of detail in the design.
+
+.. figure:: 0166.g1.png
+   :alt: Fig. 10. Kylix 01.8022, Museum of Fine Arts, Boston.
+   :class: archival-plate
+
+   Fig. 10. (Measured, drawn and analyzed by L. D. Caskey.)
+
+Kylix 01.8022, Museum of Fine Arts, Boston, Fig. 10, has an overall shape of two whirling square rectangles or 3.236, while the bowl proportion is a whirling square rectangle plus a square, or 2.618.
+
+.. figure:: 0166.g2.png
+   :alt: Fig. 11. Attic black-figured Kylix 01.8057, Museum of Fine Arts, Boston.
+   :class: archival-plate
+
+   Fig. 11. (Measured, drawn and analyzed by L. D. Caskey.)

@@ -1,0 +1,10 @@
+Folio 0160 (Page 115) — Diplomatic Notes
+========================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: ``DYNAMIC SYMMETRY`` (top center) — ``115`` (top right); omitted from ``0160.rst`` body.
+- **Section**: ``ch_10`` (Chapter Ten: Kylikes).
+- **Graphics**: None (``graphics: []``); ``CASKEY'S TABLE OF R. F. KYLIKES`` is a typeset tabular data table (17 rows: 12 compound shapes + 5 ``ROOT-TWO SHAPES``) encoded as a native RST grid table.
+- **Footnote**: Printed asterisk ``*`` on column header ``Base of Stem*`` mapped to folio-scoped footnote ``[#f0160_1]_`` (``Base of stem is the slightly raised ring on top of the foot.``).
+- **Verification**: All 17 numerical rows cross-checked against both the 300-DPI scan and the algebraic identity ``Overall Shape - Bowl = 2 * Projection of Handles`` (e.g., ``3.090 - 2.236 = .854 = 2 x .427``; ``3.4142 - 2.7071 = .7071 = 2 x .35355``). Intra-page hyphenated breaks (``Mu- / seum``, ``rec- / tangle``) joined silently.
+- **Continuity**: Follows the tipped-in eye-kylix plate (Folios ``0158``–``0159``); closes cleanly with the analysis of Fig. 1 (Boston kylix 03.784), whose diagram follows on Folio ``0161`` (p. 116).

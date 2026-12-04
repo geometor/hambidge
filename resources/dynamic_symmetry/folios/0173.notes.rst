@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``126``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Continues Chapter XI (``ch_11``).
+- **Print condition:** Light marginal foxing; text and diagram cleanly legible.
+- **Cross-folio continuity:** Opens mid-sentence (``plus two squares.``, continuing from p. 125 / folio ``0172``) and ends mid-sentence (``fixed by the point D, the``, continuing on p. 127 / folio ``0174``).
+- **Figures:**
+  - ``0173.g1.png`` — Fig. 4, Lekythos 06.1021.125, Metropolitan Museum, New York (``[608, 607, 1165, 2004]``, 557 × 1397 px). Measured and drawn by the Museum Staff.

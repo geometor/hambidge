@@ -1,0 +1,15 @@
+:folio: 0046
+:page: 27
+:section: ch_02
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0046.g1.png
+   :alt: Fig. 15 — Line drawing of an Egyptian bas-relief of three figures framed by top and bottom stone bars with dotted dynamic symmetry diagonals defining a central root-five rectangle within a square
+   :caption: Fig. 15.
+   :class: archival-plate
+
+.. picture:: 0046.g2.png
+   :alt: Fig. 16 — Line drawing of an Egyptian goddess supporting a formalized sky bar with vertical framing bars and root-two construction lines
+   :caption: Fig. 16.
+   :class: archival-plate

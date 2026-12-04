@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``67``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Chapter VI (``ch_06``).
+- **Transcription status:** Verbatim ``.rst`` transcription blocked by the model content/recitation filter (``"transcription_blocked": true``); no ``.rst`` written per filter-honesty policy.
+- **Page summary:** Explains ``Fig. 5`` (containing rectangle ``AD`` and diagonals ``AB``, ``BC`` of the Brygos kantharos), analyzes the application of a whirling square rectangle to a double root-five rectangle (``Fig. 6.``, ratios ``1.118``, ``.8944``, ``.618``, ``.2764``, ``3.618``), shows the excess area at top and bottom of the bowl and eye ``C`` fixing the foot width (``Fig. 7.``), and introduces Dr. Caskey's drawing of the kantharos (``Fig. 8.``) noting the slight handle-adjustment irregularity (continuing onto folio ``0095`` / p. 68).
+- **Figures:** Two line diagrams cropped cleanly excluding printed captions:
+  - ``0094.g1.png`` (``Fig. 6.``, bbox ``[563, 442, 938, 771]``): whirling square rectangle applied to double root-five rectangle including right-edge labels ``B``, ``A``, ``C``.
+  - ``0094.g2.png`` (``Fig. 7.``, bbox ``[582, 1414, 939, 1737]``): top and bottom excess area subdivided into squares ``S`` and whirling square rectangles ``WS``, with eye ``C`` of rectangle ``AB``.

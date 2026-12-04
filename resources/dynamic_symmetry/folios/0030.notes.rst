@@ -1,0 +1,11 @@
+Folio 0030 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Printed Page**: Unnumbered chapter-opening recto (page ``11`` per the printed Table of Contents on folio 0022). Chapter display heading: ``CHAPTER ONE: THE BASIS OF DESIGN IN NATURE``.
+- **Condition & Content**: Opens Chapter One with a five-line outline drop-cap initial ``F`` followed by ``OR``. Contains an opening paragraph introducing the constant-angle (logarithmic) spiral in organic shell and plant growth and its transformation into a rectangular spiral (with superscript endnote markers ``4`` and ``5`` collected in endnotes, and reader pencil underlining beneath the mathematical name of the spiral in the NYPL copy), followed by two side-by-side line diagrams (``Fig. 1.`` and ``Fig. 2.``) and a second paragraph explaining the mean-proportional property of equi-angular radii vectors (continuing mid-sentence onto folio 0031).
+- **Transcription Status**: ``transcription_blocked: true`` — verbatim prose transcription triggered the automated copyright/recitation filter and was flagged honestly without evasion; both geometric diagrams are cropped, verified, and embedded.
+- **Figures / Plates**:
+  - ``0030.g1.png`` — ``Fig. 1.`` Vertical stack of six tangent circles illustrating proportional growth along a cone (``kind: diagram``, ``publish_png: true``, ``invert_png: true``), cropped at ``bbox [288, 1226, 425, 1581]``.
+  - ``0030.g2.png`` — ``Fig. 2.`` Coiled system of tangent circles bounded by a logarithmic spiral envelope (``kind: diagram``, ``publish_png: true``, ``invert_png: true``), cropped at ``bbox [670, 1248, 1125, 1585]``.
+- **Section**: ``ch_01`` (starts here).

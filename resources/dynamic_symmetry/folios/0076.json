@@ -1,0 +1,32 @@
+{
+  "folio": "0076",
+  "printed_page": "53",
+  "section": "ch_04",
+  "sections_present": [
+    "ch_04"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "0076.g1",
+      "file": "0076.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        227,
+        703,
+        1025,
+        510
+      ],
+      "figure_number": "14",
+      "label": "Fig. 14. Black-figured kylix 98.920 in the Boston Museum",
+      "caption": "Fig. 14. (Measured, drawn and analyzed by L. D. Caskey.)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

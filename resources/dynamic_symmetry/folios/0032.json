@@ -1,0 +1,47 @@
+{
+  "folio": "0032",
+  "printed_page": "13",
+  "section": "ch_01",
+  "sections_present": [
+    "ch_01"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "0032.g1",
+      "file": "0032.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        599,
+        762,
+        260,
+        346
+      ],
+      "figure_number": 7,
+      "label": "Fig. 7",
+      "caption": "Fig. 7. Rectangle with diagonal and corner perpendicular to opposite side.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0032.g2",
+      "file": "0032.g2.png",
+      "kind": "diagram",
+      "bbox": [
+        596,
+        1355,
+        278,
+        355
+      ],
+      "figure_number": 8,
+      "label": "Fig. 8",
+      "caption": "Fig. 8. Reciprocal rectangle AB within rectangle CD.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

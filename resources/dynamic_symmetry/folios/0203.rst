@@ -1,0 +1,43 @@
+:folio: 0203
+:page: 154
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+*géométrie élémentaire*”\ [#f0203_1]_ and Emsmann’s program\ [#f0203_2]_ containing more than 350 relations and problems.
+
+In the nineteenth century the literature of golden section is by no means inconsiderable. It includes at least a score of separate pamphlets and books and many times that number of papers. In numerous, voluminous and rather unscientific writings A. Zeising\ [#f0203_3]_ finds golden section the key to all morphology and contends, among other things, that it dominates both architecture and music. A distinctly new line was set under way by Fechner who applied scientific experimental methods to the study of aesthetic objects.\ [#f0203_4]_ He was led to the conclusion that the rectangle of most pleasing proportions was one in which the adjacent sides are in the ratio of parts of a line segment divided in golden section.\ [#f0203_5]_ There are some paragraphs on “Golden Section,” by J. S. Ames in *Dictionary of Philosophy and Psychology*\ [#f0203_6]_ edited by J. M. Baldwin. In his article on “The aesthetics of unequal division”\ [#f0203_7]_ P. A. Angier discusses earlier contributions to the aesthetics of golden section, including those by L. Witmer\ [#f0203_8]_ (the chief investigator in the aesthetics of simple forms after Fechner), W. Wundt,\ [#f0203_9]_ and O. Külpe.\ [#f0203_10]_ The subject has been treated still more recently by M. Dessoir\ [#f0203_11]_ and J. Volkelt.\ [#f0203_12]_
+
+Sir Theodore Cook discusses\ [#f0203_13]_ golden section from some new points of view in connection with art and anatomy, and the writings of F. X. Pfeifer\ [#f0203_14]_ remind one both in subject matter and style of treatment of Zeising’s publications.
+
+Neikes defined the term golden section for different units (areas, volumes—not alone line-segments) such that the smaller part is to the larger as the larger is to the whole. With Piazzi Smyth’s work as a basis he applied golden section to an unscientific study of the architecture of the Cheops pyramid.\ [#f0203_15]_
+
+.. [#f0203_1] 6e éd., Paris, 1879, pp. 261–263. Some of these properties are given in the first edition of this work, which was really written by H. C. de La Frémoire, Paris, 1844.
+
+.. [#f0203_2] D. H. Emsmann, *Zur sectio aurea. Materialien zu elementaren namentlich durch die Sectio aurea löslichen Constructions-aufgaben* etc., Progr. Stettin, 1874 (*Cf. Zeitschrift f. math. und naturw. Unterricht*, vol. 5, pp. 289–291).
+
+.. [#f0203_3] For example (1) *Neue Lehre von den Proportionen des menschlichen Körpers aus einem bisher unerkannt gebliebenen, die ganze Natur und Kunst durchdringenden morphologischen Grundgesetze entwickelt*, Leipzig, 1854, 457 pp.; particularly pages 133–174; (2) *Aesthetische Forschungen*, Frankfort, 1855, pp. 179f. (3) *Das Normalverhältnis der chemischen und morphologischen Proportionen*, Leipzig, 1856, 114 pp. and the posthumous work: (4) *Der goldene Schnitt*, Leipzig, 1884, 28 pp. *Cf.* S. Günther, “Adolph Zeising als Mathematiker,” *Zeitschrift für Mathematik und Physik*, Historisch-literarische Abtheilung, Band 21, 1876, pp. 157–165.
+
+.. [#f0203_4] G. T. Fechner, *Zur experimentalen Aesthetik*, Leipzig, 1871; also *Vorschule der Aesthetik*, Leipzig, 1876, pp. 185f.
+
+.. [#f0203_5] C. L. A. Kunze speaks of “Rechteck der schönsten Form” in his *Lehrbuch der Planimetrie*, Weimar, 1839, p. 124. A reference may be given to a recent discussion of “printer’s oblong” and “golden oblong” in H. L. Koopman, “Printing page problems with geometric solutions,” *The Printing Art*, Cambridge, Mass., 1911, vol. 16, pp. 353–356.
+
+.. [#f0203_6] New York, vol. 1, 1901, p. 416.
+
+.. [#f0203_7] *Harvard Psychological Studies*, vol. 1, 1903, pp. 541–561.
+
+.. [#f0203_8] L. Witmer, “Zur experimental Aesthetik einfacher räumlicher Formverhältnisse” *Philosophische Studien*, Leipzig, vol. 9, 1893, pp. 96–144, 209–263.
+
+.. [#f0203_9] W. Wundt, *Grundzüge der physiologischen Psychologie*, Band 2, 4. Auflage, 1893, pp. 240f. (See also Band 3, 6. Auflage, 1911, pp. 136f.).
+
+.. [#f0203_10] O. Külpe, *Outlines of Psychology*, translated into English by E. P. Titchener, London, 1895, pp. 253–255.
+
+.. [#f0203_11] M. Dessoir, *Aesthetik und allgemeine Kunstwissenschaft in den Grundzügen dargestellt*, Stuttgart, 1906, pp. 124f, 176–177.
+
+.. [#f0203_12] J. Volkelt, *System der Aesthetik*, Band 2, Munchen, 1910, pp. 33f.
+
+.. [#f0203_13] T. A. Cook, *The Curves of Life*, London, Constable, 1914.
+
+.. [#f0203_14] (*a*) “Die Proportion des goldenen Schnittes an den Blättern und Stengeln der Pflanzen,” *Zeitschrift für mathematischen und naturwissenschaftlichen Unterricht*, 1885, vol. 15, pp. 325–338; (*b*) *Der goldene Schnitt und dessen Erscheinungsformen in Mathematik Natur und Kunst*, Augsburg, [1885], 3 + 232 pp. + 13 plates. A résumé of this work given by O. Willman in *Lehrproben und Lehrgänge aus der Praxis der Gymnasien und Realschulen*, 1892 was the basis of E. C. Ackermann, “The Golden Section,” *American Mathematical Monthly*, 1895, vol. 2, pp. 260–264. *Cf. Zeitschrift f. math. und naturwiss. Unterricht*, 1887, vol. 18, pp. 44–47, 605–612.
+
+.. [#f0203_15] H. Neikes, *Der goldene Schnitt und ihre Geheimnisse der Cheops Pyramide*, Cöln, 1907; (reviewed in *Jahrbuch über die Fortschritte der Mathematik*, 1907, p. 526). Pages 3–10: “der goldene Schnitt”; pages 11–20: “die Geheimnisse der Cheops Pyramide.” C. Piazzi Smyth, *Life and Work at the great Pyramids*, 1867.

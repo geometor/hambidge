@@ -1,0 +1,30 @@
+{
+  "folio": "0189",
+  "printed_page": "140",
+  "section": "ch_12",
+  "sections_present": [
+    "ch_12"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0189.g1",
+      "file": "0189.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        703,
+        401,
+        410,
+        409
+      ],
+      "figure_number": "Fig. 6",
+      "label": "Fig. 6. Concentric squares and binary circles.",
+      "caption": "Fig. 6.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

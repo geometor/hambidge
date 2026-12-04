@@ -1,0 +1,26 @@
+{
+  "folio": "0148",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "page": "105",
+  "section": "ch_09",
+  "role": "body",
+  "kind": "body",
+  "skip": false,
+  "transcription_blocked": true,
+  "running_header": "",
+  "language": "en",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0148.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [174, 1376, 1102, 618],
+      "size": [1102, 618],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Fig. 1. Black-figured Skyphos in the Metropolitan Museum, New York. (Measured and drawn by the Museum Staff.)"
+    }
+  ]
+}

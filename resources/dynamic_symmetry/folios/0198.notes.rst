@@ -1,0 +1,14 @@
+:folio: 0198
+:page: 149
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Philological & Archival Audit — Folio 0198 (p. 149)
+===================================================
+
+- **Witness**: Internet Archive ``ia:dynamicsymmetryg00hamb`` (1600×2524 px, ``white_point: [247, 247, 247]``).
+- **Section**: Notes — continuation of Note V (R. C. Archibald, *I. The Logarithmic Spiral*, recto page 149; running header ``DYNAMIC SYMMETRY``).
+- **Transcription Status**: ``transcription_blocked: true`` — verbatim RST transcription was blocked by automated recitation/content safety filters and is omitted cleanly per filter-honesty protocol.
+- **Content Overview**: Continues Varignon's transformation (:math:`x = \sin y` mapping to a circle, applied in alternating current engineering by Steinmetz and Jackson & Jackson); summarizes Irving Stringham (1892) and M. W. Haskell on geometric logarithms, Luigi Cremona (*Graphical Statics*, xylonite logarithmic spiral instruments by Keuffel & Esser and Dietzgen), A. Steinhauser (1885), W. J. Ibbetson (1887), James Clerk Maxwell's 1849 rolling-curves paper (five quoted theorems on involutes and rolling logarithmic spirals), and Haton de la Goupillière / Cesàro on pedals (continuing onto folio ``0199``). Carries footnotes 1–8.
+- **Figure Inventory**: None (pure prose and footnotes).

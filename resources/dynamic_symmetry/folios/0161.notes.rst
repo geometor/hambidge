@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``116``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Continues Chapter X (``ch_10``).
+- **Print condition:** Light foxing and speckling across the paper; all line diagrams, drawn labels, captions, and body text are cleanly legible. Note the original print omits a comma after ``2.3535`` in ``The bowl area, 2.3535 is composed of`` (preserved verbatim).
+- **Figures:**
+  - ``0161.g1.png`` — Fig. 1, Black-figured Kylix 03.784 in the Boston Museum (``[190, 217, 1597, 765]``, 1407 × 548 px). Includes vertices ``A, B, C, D, E, F, G, H, I`` and baseline ratio ticks ``.309, .618, 1, .618, .309``.
+  - ``0161.g2.png`` — Fig. 2, Boston Eye Kylix 13.83 (``[262, 981, 1519, 1479]``, 1257 × 498 px). Includes vertices ``A, B, C, D, E, F, G, H, I, J, K`` and drawn note ``M.F.A. 13.83   R F Kylix``.

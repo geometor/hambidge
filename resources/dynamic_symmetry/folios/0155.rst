@@ -1,0 +1,19 @@
+:folio: 0155
+:page: 112
+:section: ch_09
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0155.g1.png
+   :alt: Analytical geometric line diagram of Yale black-glaze Skyphos 397 showing 1.854 overall ratio, root-four area without foot, 1.236 bowl ratio, square diagonal AB, and points C, D, E, F, G
+   :caption: Fig. 16. Yale Skyphos 397.
+   :class: archival-plate
+
+Black-glaze Skyphos 397 in the Stoddard Collection at Yale, Fig. 16, has a 1.854 ratio. As AB is the diagonal to a square the area of this vase without the foot is equal to a root-four rectangle. The bowl, as shown by E, has a 1.236 ratio or two whirling square rectangles. G is the center of the square DC. (See Figs. 1 and 4, this chapter.)
+
+.. picture:: 0155.g2.png
+   :alt: Analytical geometric line diagram of Yale black-glaze Skyphos 399 showing 1.854 overall ratio, 1.236 bowl ratio, and root-four area without foot
+   :caption: Fig. 17. Yale Skyphos 399.
+   :class: archival-plate
+
+Yale black-glaze Skyphos 399, Fig. 17, has an overall ratio of 1.854 while the bowl is 1.236, and the vase without the foot is a root-four rectangle.

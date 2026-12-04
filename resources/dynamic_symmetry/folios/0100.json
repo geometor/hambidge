@@ -1,0 +1,24 @@
+{
+  "folio": "0100",
+  "page": "71",
+  "section": "ch_06",
+  "role": "body",
+  "skip": false,
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0100.g1.png",
+      "svg_file": "",
+      "type": "diagram",
+      "kind": "diagram",
+      "bbox": [285, 1083, 838, 950],
+      "caption": "Fig. 13. Kalpis, 08.417, Boston Museum.",
+      "alt": "Kalpis 08.417, Boston Museum (double root-five geometric analysis)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

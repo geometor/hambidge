@@ -1,0 +1,12 @@
+:folio: 0140
+:page: unnumbered
+:section: ch_08
+:role: plate
+:kind: plate
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0140.g1.png
+   :alt: Halftone museum photograph of a red-figured kalpis in the Metropolitan Museum, New York (06.1021.190), framed inside a thin rectangular border
+   :caption: A RED-FIGURED KALPIS IN THE METROPOLITAN MUSEUM, NEW YORK — A handsome design within a square
+   :class: museum-plate

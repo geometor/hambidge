@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``59`` (unnumbered chapter-opening page; follows p. 58 on folio ``0085``); no running header.
+- **Section:** Opens Chapter Five, *Plato's Most Beautiful Shape* (``ch_05``).
+- **Transcription status:** Verbatim ``.rst`` transcription blocked by the model content/recitation filter (``"transcription_blocked": true``); no ``.rst`` written per filter-honesty policy.
+- **Page summary:** Introduces Chapter Five with an oversized drop-cap ``T`` and discusses the Boston Museum of Fine Arts Nolan-type amphora (accession ``13.188``, ``Fig. 1``) correlated by a root-three rectangle, quotes Plato's *Timaeus* (via Allman's *History of Greek Geometry from Thales to Euclid*, p. 38) with a bottom asterisk footnote noting that the referred oblong is the root-three rectangle, contrasts dynamic and static symmetry (mentioning the Choragic Monument of Lysicrates and Saracenic/Gothic equilateral-triangle usage), and begins the geometric analysis of amphora ``13.188`` (breaking mid-sentence at the foot of the page onto folio ``0087`` / p. 60).
+- **Figures:** None (decorative drop-cap initial ``T`` only).

@@ -1,0 +1,6 @@
+:folio: 0008
+:section: frontmatter
+:role: frontmatter
+:witness: ia:dynamicsymmetryg00hamb
+
+DYNAMIC SYMMETRY

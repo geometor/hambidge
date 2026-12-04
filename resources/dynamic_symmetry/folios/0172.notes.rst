@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``125``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Continues Chapter XI (``ch_11``).
+- **Print condition:** Crisp scan; all diagram labels and typography clearly legible.
+- **Cross-folio continuity:** Opens mid-sentence (``foot at its juncture with the bowl.``, continuing from p. 124 / folio ``0169`` across the tipped-in plate ``0170``–``0171``) and ends mid-sentence (``the reciprocal of root-two,``, continuing on p. 126 / folio ``0173``).
+- **Figures:**
+  - ``0172.g1.png`` — Fig. 3, Lekythos 111 at Yale (``[407, 189, 1070, 1448]``, 663 × 1259 px). Measured by Prof. P. V. C. Baur of Yale University; includes drawn labels ``A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W``.

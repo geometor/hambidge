@@ -1,0 +1,18 @@
+:folio: 0205
+:page: 156
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Philological & Archival Audit — Folio 0205 (p. 156)
+===================================================
+
+- **Witness**: Internet Archive ``ia:dynamicsymmetryg00hamb`` (1600×2524 px, ``white_point: [247, 247, 247]``).
+- **Section**: Notes — continuation of Note V, Part III (*The Fibonacci Series*, verso page 156; running header ``DYNAMIC SYMMETRY``).
+- **Continuity**: Opens mid-sentence from folio ``0204`` (p. 155) and breaks at the end of a bibliography list (``pp. 50, 51,``) into folio ``0206`` (p. 157).
+- **Mathematics & Typography Preserved Verbatim**:
+  - Displayed Binet/Bernoulli formula and Catalan series expansion rendered in ``.. math::``.
+  - ``\Sigma(1/u_{2n}`` lacks a printed closing parenthesis in the body text (preserved verbatim).
+  - Preserved compositor forms: ``la triangle`` (fn 1), ``se mutus`` (fn 2, sic for *se mutuo*), ``equations`` without accent (fn 2), ``a l’École`` without grave accent (fn 3), ``divers es questions`` / missing opening quote before ``Théorie`` / ``recurrentes`` (fn 4).
+  - Footnotes 1–9 are scoped as ``[#f0205_1]`` through ``[#f0205_9]``.
+- **Figure Inventory**: None (pure prose, equations, and footnotes).

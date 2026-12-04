@@ -1,0 +1,48 @@
+{
+  "folio": "0067",
+  "printed_page": "48",
+  "section": "ch_04",
+  "sections_present": [
+    "ch_04"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0067.g1",
+      "file": "0067.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        344,
+        799,
+        596,
+        442
+      ],
+      "figure_number": "7",
+      "label": "Fig. 7. Square and .4142 excess (root-two rectangle and square)",
+      "caption": "Fig. 7.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0067.g2",
+      "file": "0067.g2.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        1048,
+        787,
+        360,
+        428
+      ],
+      "figure_number": "8",
+      "label": "Fig. 8. Containing rectangle composed of root-two rectangle and two squares",
+      "caption": "Fig. 8.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}
