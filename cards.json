@@ -192,7 +192,7 @@
       "title": "changelog",
       "url": "https://geometor.github.io/hambidge/changelog.html",
       "kicker": "GEOMETOR • hambidge",
-      "description": "Initialize geometor.hambidge (codex archetype): the theorist of design whose Dynamic Symmetry uncovered root rectangles, whirling squares, and commensurable area proportions in Greek art and phyllotaxis.",
+      "description": "Complete 1920 Yale Archival Scan Corpus & Deterministic Assembly (geometor.hambidge.assemble): Ingested all 222 archival 300-DPI scans of Jay Hambidge’s Dynamic Symmetry: The Greek Vase (New Haven: Yale University Press, 1920…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
       "image_alt": "changelog"
@@ -235,63 +235,93 @@
       "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
       "image_alt": "Demos"
     },
-    "dynamic_symmetry/index": {
-      "id": "dynamic_symmetry/index",
-      "docname": "dynamic_symmetry/index",
-      "type": "book",
-      "title": "The Elements of Dynamic Symmetry",
-      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/",
-      "subtitle": "The Greek Vase & The Diagonal (1919–1920)",
+    "dynamic_symmetry/backmatter/index": {
+      "id": "dynamic_symmetry/backmatter/index",
+      "docname": "dynamic_symmetry/backmatter/index",
+      "type": "section",
+      "title": "Colophon",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/backmatter/",
       "kicker": "GEOMETOR • hambidge",
-      "hero_kicker": "Yale University Press · 1919–1920 · 4 Parts · 3 Synchronized Tracks",
-      "description": "Hambidge’s landmark lessons from The Diagonal and Dynamic Symmetry: The Greek Vase, tracing the contrast between static.",
+      "description": "Printer’s colophon of the 1920 Yale University Press first edition, printed in the United States of America.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
-      "image": "https://geometor.github.io/hambidge/_static/figures/fig_golden_gnomon_spiral.svg",
-      "image_alt": "The Elements of Dynamic Symmetry",
+      "image_alt": "Colophon",
       "facets": {
-        "author": "Jay Hambidge",
-        "year": "1920",
-        "year_sort": 1920,
-        "year_display": "1920"
-      },
-      "labels": [
-        "dynamic-symmetry-index",
-        "dynamic_symmetry-index"
-      ]
+        "languages": [
+          "English"
+        ]
+      }
     },
-    "dynamic_symmetry/plant_phyllotaxis/index": {
-      "id": "dynamic_symmetry/plant_phyllotaxis/index",
-      "docname": "dynamic_symmetry/plant_phyllotaxis/index",
-      "type": "section",
-      "title": "The Dynamic Symmetry of the Plant (Sunflower Phyllotaxis)",
-      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/plant_phyllotaxis/",
+    "dynamic_symmetry/backmatter/notes": {
+      "id": "dynamic_symmetry/backmatter/notes",
+      "docname": "dynamic_symmetry/backmatter/notes",
+      "type": "notes",
+      "title": "Colophon — Notes & Concordance",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/backmatter/notes.html",
       "kicker": "GEOMETOR • hambidge",
-      "description": "Phyllotaxis and the Summation Series",
+      "description": "Colophon Leaf (Folio 0211): Final printed leaf of the 1920 Yale University Press edition bearing the centered imprint “PRINTED IN THE UNITED STATES OF AMERICA.”",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
-      "image_alt": "The Dynamic Symmetry of the Plant (Sunflower Phyllotaxis)",
+      "image_alt": "Colophon — Notes & Concordance",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/backmatter/summary": {
+      "id": "dynamic_symmetry/backmatter/summary",
+      "docname": "dynamic_symmetry/backmatter/summary",
+      "type": "summary",
+      "title": "Colophon — Summary",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/backmatter/summary.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Records the unnumbered final printer’s colophon leaf (folio 0211, logically p. [162]) of the 1920 Yale University Press first edition: “PRINTED IN THE UNITED STATES OF AMERICA.”",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Colophon — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_01/index": {
+      "id": "dynamic_symmetry/ch_01/index",
+      "docname": "dynamic_symmetry/ch_01/index",
+      "type": "section",
+      "title": "Chapter One: The Basis of Design in Nature",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_01/",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Derives the rectangular spiral, reciprocal ratios, and summation series of phyllotaxis from the logarithmic spiral in shell and plant growth.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_01/0031.g4.png",
+      "image_alt": "Fig. 1. Cone of proportional cell aggregate.",
+      "media_style": "dark-plate",
+      "featured": 1,
       "facets": {
         "languages": [
           "English"
         ]
       },
       "labels": [
-        "plant-phyllotaxis-en",
-        "hambidge-plant"
+        "hambidge-plant",
+        "plant-phyllotaxis-en"
       ]
     },
-    "dynamic_symmetry/plant_phyllotaxis/notes": {
-      "id": "dynamic_symmetry/plant_phyllotaxis/notes",
-      "docname": "dynamic_symmetry/plant_phyllotaxis/notes",
+    "dynamic_symmetry/ch_01/notes": {
+      "id": "dynamic_symmetry/ch_01/notes",
+      "docname": "dynamic_symmetry/ch_01/notes",
       "type": "notes",
-      "title": "The Dynamic Symmetry of the Plant — Notes & Concordance",
-      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/plant_phyllotaxis/notes.html",
+      "title": "Chapter One: The Basis of Design in Nature — Notes & Concordance",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_01/notes.html",
       "kicker": "GEOMETOR • hambidge",
-      "description": "Church, Tait & Thompson (`geometor/thompson` & `geometor/phyllotaxis`): Both Sir D’Arcy Thompson (Chapter XIV) and Hambidge take A. H. Church’s Oxford sunflower plates as their benchmark. Where Thompson focuses on mechanical close-packing…",
+      "description": "Church, Tait & Thompson (geometor/thompson & geometor/phyllotaxis): Both Sir D’Arcy Thompson (Chapter XIV) and Hambidge draw on A. H. Church’s Oxford sunflower studies (church:1904). Where Thompson investigates mechanical close-packing on…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
-      "image_alt": "The Dynamic Symmetry of the Plant — Notes & Concordance",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_01/0030.g1_300w_3c269b4c.webp",
+      "image_alt": "Fig. 1. Cone of proportional cell aggregate.",
       "facets": {
         "languages": [
           "English"
@@ -301,17 +331,18 @@
         "plant-phyllotaxis-notes"
       ]
     },
-    "dynamic_symmetry/plant_phyllotaxis/summary": {
-      "id": "dynamic_symmetry/plant_phyllotaxis/summary",
-      "docname": "dynamic_symmetry/plant_phyllotaxis/summary",
+    "dynamic_symmetry/ch_01/summary": {
+      "id": "dynamic_symmetry/ch_01/summary",
+      "docname": "dynamic_symmetry/ch_01/summary",
       "type": "summary",
-      "title": "The Dynamic Symmetry of the Plant (Sunflower Phyllotaxis) — Summary",
-      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/plant_phyllotaxis/summary.html",
+      "title": "Chapter One: The Basis of Design in Nature — Summary",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_01/summary.html",
       "kicker": "GEOMETOR • hambidge",
-      "description": "Section II grounds Dynamic Symmetry in the empirical botanical research of A. H. Church (church:1904):",
+      "description": "Chapter One establishes the natural origin of dynamic symmetry by translating biological growth curves into planar rectangular geometry:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
-      "image_alt": "The Dynamic Symmetry of the Plant (Sunflower Phyllotaxis) — Summary",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_01/0030.g1_300w_3c269b4c.webp",
+      "image_alt": "Fig. 1. Cone of proportional cell aggregate.",
       "facets": {
         "languages": [
           "English"
@@ -321,41 +352,43 @@
         "plant-phyllotaxis-summary"
       ]
     },
-    "dynamic_symmetry/root_rectangles/index": {
-      "id": "dynamic_symmetry/root_rectangles/index",
-      "docname": "dynamic_symmetry/root_rectangles/index",
+    "dynamic_symmetry/ch_02/index": {
+      "id": "dynamic_symmetry/ch_02/index",
+      "docname": "dynamic_symmetry/ch_02/index",
       "type": "section",
-      "title": "Root Rectangles and Euclidean Commensurability in Square",
-      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/root_rectangles/",
+      "title": "Chapter Two: The Root Rectangles",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_02/",
       "kicker": "GEOMETOR • hambidge",
-      "description": "The Series of Root Rectangles (\\sqrt{1}, \\sqrt{2}, \\sqrt{3}, \\sqrt{4}, \\sqrt{5})",
-      "description_source": "fallback",
+      "description": "Constructs the root-two, root-three, root-four, root-five, and whirling-square rectangles via Euclidean application of areas, reciprocal diagonals, and Egyptian bas-relief analyses.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
       "image": "https://geometor.github.io/hambidge/_static/figures/fig_hambidge_root_rectangles.svg",
-      "image_alt": "Root-rectangle compass unfolding from unit square through sqrt(2), sqrt(3), sqrt(4), sqrt(5) with integer quadrances Q = 1..5, alongside perpendicular reciprocal diagonal intersection at E.",
+      "image_alt": "Fig. 1a — Root-two rectangle with the square on its end applied, leaving a smaller square and root-two rectangle",
+      "media_style": "vector",
+      "featured": 2,
       "facets": {
         "languages": [
           "English"
         ]
       },
       "labels": [
-        "root-rectangles-en",
         "hambidge-root-rectangles",
-        "hambidge-reciprocals"
+        "hambidge-reciprocals",
+        "root-rectangles-en"
       ]
     },
-    "dynamic_symmetry/root_rectangles/notes": {
-      "id": "dynamic_symmetry/root_rectangles/notes",
-      "docname": "dynamic_symmetry/root_rectangles/notes",
+    "dynamic_symmetry/ch_02/notes": {
+      "id": "dynamic_symmetry/ch_02/notes",
+      "docname": "dynamic_symmetry/ch_02/notes",
       "type": "notes",
-      "title": "Root Rectangles and Commensurability in Square — Notes & Concordance",
-      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/root_rectangles/notes.html",
+      "title": "Chapter Two: The Root Rectangles — Notes & Concordance",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_02/notes.html",
       "kicker": "GEOMETOR • hambidge",
-      "description": "Greek Dynamis = Wildberger’s Quadrance (`geometor/wildberger`): Hambidge’s recovery of Greek dynamis (“square / power” in Plato’s Theaetetus 147d–148b and Euclid Book X Def. 2, euclid:elements) translates with 100% algebraic precision…",
+      "description": "Greek Dynamis = Wildberger’s Quadrance (geometor/wildberger): Hambidge’s recovery of Greek dynamis (“square / power” in Plato’s Theaetetus 147d–148b and Euclid Book X, Def. 2) maps with exact algebraic precision into Rational Trigonometry:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
-      "image": "https://geometor.github.io/hambidge/_static/figures/fig_hambidge_root_rectangles.svg",
-      "image_alt": "Root-rectangle compass unfolding from unit square through sqrt(2), sqrt(3), sqrt(4), sqrt(5) with integer quadrances Q = 1..5, alongside perpendicular reciprocal diagonal intersection at E.",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_02/0039.g1_300w_81ef7dc2.webp",
+      "image_alt": "Fig. 1a — Root-two rectangle with the square on its end applied, leaving a smaller square and root-two rectangle",
       "facets": {
         "languages": [
           "English"
@@ -365,18 +398,18 @@
         "root-rectangles-notes"
       ]
     },
-    "dynamic_symmetry/root_rectangles/summary": {
-      "id": "dynamic_symmetry/root_rectangles/summary",
-      "docname": "dynamic_symmetry/root_rectangles/summary",
+    "dynamic_symmetry/ch_02/summary": {
+      "id": "dynamic_symmetry/ch_02/summary",
+      "docname": "dynamic_symmetry/ch_02/summary",
       "type": "summary",
-      "title": "Root Rectangles and Commensurability in Square — Summary",
-      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/root_rectangles/summary.html",
+      "title": "Chapter Two: The Root Rectangles — Summary",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_02/summary.html",
       "kicker": "GEOMETOR • hambidge",
-      "description": "Lesson II develops the Euclidean and operational principles of the root-rectangle family (\\sqrt{1}, \\sqrt{2}, \\sqrt{3}, \\sqrt{4}, \\sqrt{5}):",
+      "description": "Chapter Two develops the complete compass-and-straightedge theory of the root rectangles and tests it on ancient Egyptian stone reliefs:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
       "image": "https://geometor.github.io/hambidge/_static/figures/fig_hambidge_root_rectangles.svg",
-      "image_alt": "Root-rectangle compass unfolding from unit square through sqrt(2), sqrt(3), sqrt(4), sqrt(5) with integer quadrances Q = 1..5, alongside perpendicular reciprocal diagonal intersection at E.",
+      "image_alt": "Root-rectangle compass unfolding from unit square through sqrt(2), sqrt(3), sqrt(4), sqrt(5) with integer quadrances Q = 1..5, alongside perpendicular reciprocal diagonal intersection.",
       "facets": {
         "languages": [
           "English"
@@ -386,102 +419,43 @@
         "root-rectangles-summary"
       ]
     },
-    "dynamic_symmetry/static_and_dynamic/index": {
-      "id": "dynamic_symmetry/static_and_dynamic/index",
-      "docname": "dynamic_symmetry/static_and_dynamic/index",
+    "dynamic_symmetry/ch_03/index": {
+      "id": "dynamic_symmetry/ch_03/index",
+      "docname": "dynamic_symmetry/ch_03/index",
       "type": "section",
-      "title": "Static and Dynamic Symmetry in Nature and Greek Art",
-      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/static_and_dynamic/",
+      "title": "Chapter Three: The Leaf",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_03/",
       "kicker": "GEOMETOR • hambidge",
-      "description": "The Two Types of Symmetry",
-      "description_source": "fallback",
+      "description": "Extracts the compound dynamic ratios of Greek pottery from the regular pentagon, maple-leaf trussing, and Euclid’s Book XIII construction of the five regular solids.",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
-      "image_alt": "Static and Dynamic Symmetry in Nature and Greek Art",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_03/0049.g1.png",
+      "image_alt": "Fig. 1a — Line drawing of a maple leaf with its radial vein trussing",
+      "media_style": "dark-plate",
+      "featured": 3,
       "facets": {
         "languages": [
           "English"
         ]
       },
       "labels": [
-        "static-and-dynamic-en",
-        "hambidge-foreword"
-      ]
-    },
-    "dynamic_symmetry/static_and_dynamic/notes": {
-      "id": "dynamic_symmetry/static_and_dynamic/notes",
-      "docname": "dynamic_symmetry/static_and_dynamic/notes",
-      "type": "notes",
-      "title": "Static and Dynamic Symmetry in Nature and Greek Art — Notes & Concordance",
-      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/static_and_dynamic/notes.html",
-      "kicker": "GEOMETOR • hambidge",
-      "description": "Rope-Stretchers & Pythagoras’s Theorem (`geometor/euclid`): Hambidge’s account of the Egyptian harpedonaptae using a 12-knot rope (3^2 + 4^2 = 5^2) connects empirical nilotic surveying directly to Euclid’s Elements I.47 and Book II.",
-      "description_source": "fallback",
-      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
-      "image_alt": "Static and Dynamic Symmetry in Nature and Greek Art — Notes & Concordance",
-      "facets": {
-        "languages": [
-          "English"
-        ]
-      },
-      "labels": [
-        "static-and-dynamic-notes"
-      ]
-    },
-    "dynamic_symmetry/static_and_dynamic/summary": {
-      "id": "dynamic_symmetry/static_and_dynamic/summary",
-      "docname": "dynamic_symmetry/static_and_dynamic/summary",
-      "type": "summary",
-      "title": "Static and Dynamic Symmetry in Nature and Greek Art — Summary",
-      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/static_and_dynamic/summary.html",
-      "kicker": "GEOMETOR • hambidge",
-      "description": "In the opening texts of Dynamic Symmetry: The Greek Vase (hambidge:1920-vase) and The Diagonal (hambidge:1920-diagonal), Jay Hambidge articulates the core dichotomy of proportional design:",
-      "description_source": "fallback",
-      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
-      "image_alt": "Static and Dynamic Symmetry in Nature and Greek Art — Summary",
-      "facets": {
-        "languages": [
-          "English"
-        ]
-      },
-      "labels": [
-        "static-and-dynamic-summary"
-      ]
-    },
-    "dynamic_symmetry/whirling_squares/index": {
-      "id": "dynamic_symmetry/whirling_squares/index",
-      "docname": "dynamic_symmetry/whirling_squares/index",
-      "type": "section",
-      "title": "The Root-Five Rectangle and the Rectangle of the Whirling Squares",
-      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/whirling_squares/",
-      "kicker": "GEOMETOR • hambidge",
-      "description": "The Root-Five Rectangle",
-      "description_source": "fallback",
-      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
-      "image": "https://geometor.github.io/hambidge/_static/figures/fig_golden_gnomon_spiral.svg",
-      "image_alt": "Whirling-square golden gnomon and Euclid IV.10 golden triangle",
-      "facets": {
-        "languages": [
-          "English"
-        ]
-      },
-      "labels": [
-        "whirling-squares-en",
         "hambidge-root-five",
-        "hambidge-whirling-squares"
+        "hambidge-whirling-squares",
+        "whirling-squares-en"
       ]
     },
-    "dynamic_symmetry/whirling_squares/notes": {
-      "id": "dynamic_symmetry/whirling_squares/notes",
-      "docname": "dynamic_symmetry/whirling_squares/notes",
+    "dynamic_symmetry/ch_03/notes": {
+      "id": "dynamic_symmetry/ch_03/notes",
+      "docname": "dynamic_symmetry/ch_03/notes",
       "type": "notes",
-      "title": "The Root-Five Rectangle & The Whirling Squares — Notes & Concordance",
-      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/whirling_squares/notes.html",
+      "title": "Chapter Three: The Leaf — Notes & Concordance",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_03/notes.html",
       "kicker": "GEOMETOR • hambidge",
-      "description": "Over the golden quadratic field \\mathbb{Q}(\\sqrt{5}) (geometor/divine), where \\phi = \\frac{1+\\sqrt{5}}{2} and \\phi^{-1} = \\phi - 1 = \\frac{\\sqrt{5}-1}{2}, Hambidge’s dissections embody three exact identities:",
+      "description": "Over the golden quadratic field \\mathbb{Q}(\\sqrt{5}) (geometor/divine), where \\phi = \\frac{1+\\sqrt{5}}{2} and \\phi^{-1} = \\phi - 1 = \\frac{\\sqrt{5}-1}{2}, Hambidge’s pentagonal and whirling-square ceramic dissections embody exact…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
-      "image": "https://geometor.github.io/hambidge/_static/figures/fig_golden_gnomon_spiral.svg",
-      "image_alt": "Whirling-square golden gnomon and Euclid IV.10 golden triangle",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_03/0049.g1_300w_3b190d87.webp",
+      "image_alt": "Fig. 1a — Line drawing of a maple leaf with its radial vein trussing",
       "facets": {
         "languages": [
           "English"
@@ -491,14 +465,14 @@
         "whirling-squares-notes"
       ]
     },
-    "dynamic_symmetry/whirling_squares/summary": {
-      "id": "dynamic_symmetry/whirling_squares/summary",
-      "docname": "dynamic_symmetry/whirling_squares/summary",
+    "dynamic_symmetry/ch_03/summary": {
+      "id": "dynamic_symmetry/ch_03/summary",
+      "docname": "dynamic_symmetry/ch_03/summary",
       "type": "summary",
-      "title": "The Root-Five Rectangle & The Whirling Squares — Summary",
-      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/whirling_squares/summary.html",
+      "title": "Chapter Three: The Leaf — Summary",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_03/summary.html",
       "kicker": "GEOMETOR • hambidge",
-      "description": "Lesson I develops the primary dynamic harmonic shape derived from plant phyllotaxis—the \\sqrt{5} rectangle—and its constituent Golden Rectangle:",
+      "description": "Chapter Three unlocks the compound dynamic ratios that dominate classical Greek pottery, deriving them from pentagonal geometry, botanical leaf structure, and Euclid’s Book XIII:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
       "image": "https://geometor.github.io/hambidge/_static/figures/fig_golden_gnomon_spiral.svg",
@@ -510,6 +484,713 @@
       },
       "labels": [
         "whirling-squares-summary"
+      ]
+    },
+    "dynamic_symmetry/ch_04/index": {
+      "id": "dynamic_symmetry/ch_04/index",
+      "docname": "dynamic_symmetry/ch_04/index",
+      "type": "section",
+      "title": "Chapter Four: Root Rectangles and Some Vase Forms",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_04/",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Analyzes Greek Nolan amphorae, Boston and New York white-ground pyxides, bronze oinochoai, kylikes, and black-figured hydriae structured on root-two themes.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_04/0068.g1.png",
+      "image_alt": "Fig. 1 — Proportional elevation line drawing of a Nolan Amphora in the Fogg Museum at Harvard with overlaid 1.7071 dynamic symmetry construction grid",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_04/notes": {
+      "id": "dynamic_symmetry/ch_04/notes",
+      "docname": "dynamic_symmetry/ch_04/notes",
+      "type": "notes",
+      "title": "Chapter Four: Root Rectangles and Some Vase Forms — Notes & Concordance",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_04/notes.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Root-Two Quadratic Field: Every vessel in Chapter Four operates inside the quadratic field \\mathbb{Q}(\\sqrt{2}), where 1.7071 = 1 + \\frac{\\sqrt{2}}{2}, 1.2071 = \\frac{1 + \\sqrt{2}}{2}, and 0.7071 = \\frac{1}{\\sqrt{2}} yield exact area…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_04/0064.g1_300w_b3d64384.webp",
+      "image_alt": "Fig. 1 — Proportional elevation line drawing of a Nolan Amphora in the Fogg Museum at Harvard with overlaid 1.7071 dynamic symmetry construction grid",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_04/summary": {
+      "id": "dynamic_symmetry/ch_04/summary",
+      "docname": "dynamic_symmetry/ch_04/summary",
+      "type": "summary",
+      "title": "Chapter Four: Root Rectangles and Some Vase Forms — Summary",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_04/summary.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Chapter Four opens the empirical catalog of Greek pottery, demonstrating how master potters worked within predetermined enclosing rectangles—primarily themes built on the \\sqrt{2} (root-two) family:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_04/0064.g1_300w_b3d64384.webp",
+      "image_alt": "Fig. 1 — Proportional elevation line drawing of a Nolan Amphora in the Fogg Museum at Harvard with overlaid 1.7071 dynamic symmetry construction grid",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_05/index": {
+      "id": "dynamic_symmetry/ch_05/index",
+      "docname": "dynamic_symmetry/ch_05/index",
+      "type": "section",
+      "title": "Chapter Five: Plato’s Most Beautiful Shape",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_05/",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Examines the root-three rectangle celebrated in Plato’s Timaeus through analyses of Boston Nolan amphorae and Yale Stoddard Collection cups and hydriae.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_05/0088.g1.png",
+      "image_alt": "Fig. 1. Nolan Amphora 13.188 in the Boston Museum. (A theme in root-three.)",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_05/notes": {
+      "id": "dynamic_symmetry/ch_05/notes",
+      "docname": "dynamic_symmetry/ch_05/notes",
+      "type": "notes",
+      "title": "Chapter Five: Plato’s Most Beautiful Shape — Notes & Concordance",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_05/notes.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Plato’s Timaeus (53c–54d): Plato’s half-equilateral scalene triangle has exact leg quadrances 1 : 3 and hypotenuse quadrance 4 (1 : \\sqrt{3} : 2). Its doubling generates the \\sqrt{3} rectangle, whose three reciprocal strips partition the…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_05/0087.g1_300w_3582a6d1.webp",
+      "image_alt": "Fig. 1. Nolan Amphora 13.188 in the Boston Museum. (A theme in root-three.)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_05/summary": {
+      "id": "dynamic_symmetry/ch_05/summary",
+      "docname": "dynamic_symmetry/ch_05/summary",
+      "type": "summary",
+      "title": "Chapter Five: Plato’s Most Beautiful Shape — Summary",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_05/summary.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Chapter Five evaluates the \\sqrt{3} (root-three) rectangle celebrated in Plato’s Timaeus and documents its comparatively rare appearance in Attic pottery:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_05/0087.g1_300w_3582a6d1.webp",
+      "image_alt": "Fig. 1. Nolan Amphora 13.188 in the Boston Museum. (A theme in root-three.)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_06/index": {
+      "id": "dynamic_symmetry/ch_06/index",
+      "docname": "dynamic_symmetry/ch_06/index",
+      "type": "section",
+      "title": "Chapter Six: A Brygos Kantharos and Other Pottery Examples of Similar Rectangle Shapes",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_06/",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Dissects the Boston red-figured Brygos kantharos (1.118 double root-five theme), firing-shrinkage tolerances, and related kalpides, lekythoi, and kraters.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_06/0096.g1.png",
+      "image_alt": "Diagram Fig. 1 showing a 2.236 root-five rectangle with its right half (width 1.118, labeled AB) outlined in heavy lines and divided horizontally into two stacked root-five rectangles labeled with root-5 symbols and vertices A, B, C, D",
+      "featured": 4,
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_06/notes": {
+      "id": "dynamic_symmetry/ch_06/notes",
+      "docname": "dynamic_symmetry/ch_06/notes",
+      "type": "notes",
+      "title": "Chapter Six: A Brygos Kantharos and Other Pottery Examples of Similar Rectangle Shapes — Notes & Concordance",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_06/notes.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Double Root-Five Ratio: The Brygos kantharos encloses ratio 1.1180\\dots = \\frac{\\sqrt{5}}{2}, decomposing symmetrically into two stacked \\sqrt{5} rectangles or two central unit squares flanked by four reciprocal whirling-square rectangles.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_06/0092.g1_300w_f50f9cdf.webp",
+      "image_alt": "Diagram Fig. 1 showing a 2.236 root-five rectangle with its right half (width 1.118, labeled AB) outlined in heavy lines and divided horizontally into two stacked root-five rectangles labeled with root-5 symbols and vertices A, B, C, D",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_06/summary": {
+      "id": "dynamic_symmetry/ch_06/summary",
+      "docname": "dynamic_symmetry/ch_06/summary",
+      "type": "summary",
+      "title": "Chapter Six: A Brygos Kantharos and Other Pottery Examples of Similar Rectangle Shapes — Summary",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_06/summary.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Chapter Six presents Hambidge’s showcase investigation of compound \\sqrt{5} proportions through the celebrated fifth-century red-figured Brygos kantharos in Boston:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_06/0092.g1_300w_f50f9cdf.webp",
+      "image_alt": "Diagram Fig. 1 showing a 2.236 root-five rectangle with its right half (width 1.118, labeled AB) outlined in heavy lines and divided horizontally into two stacked root-five rectangles labeled with root-5 symbols and vertices A, B, C, D",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_07/index": {
+      "id": "dynamic_symmetry/ch_07/index",
+      "docname": "dynamic_symmetry/ch_07/index",
+      "type": "section",
+      "title": "Chapter Seven: A Hydria, a Stamnos, a Pyxis and Other Vase Forms",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_07/",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Traces compound whirling-square and root-five themes across the New York bronze hydria and stamnos, Boston dinos and stand, amphorae, perfume vase, and bell krater.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_07/0104.g1.png",
+      "image_alt": "Large Bronze Hydria, Metropolitan Museum, New York",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_07/notes": {
+      "id": "dynamic_symmetry/ch_07/notes",
+      "docname": "dynamic_symmetry/ch_07/notes",
+      "type": "notes",
+      "title": "Chapter Seven: A Hydria, a Stamnos, a Pyxis and Other Vase Forms — Notes & Concordance",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_07/notes.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Compound Ratios in the Golden Field: Key ceramic ratios documented here reduce to exact elements of \\mathbb{Q}(\\sqrt{5}): 1.045 \\approx \\phi^{-1} + \\frac{1}{2}(3 - \\sqrt{5}) + \\cdots, 1.191 = 1 + \\frac{1}{2}\\phi^{-2}, 1.4472 = 1 +…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_07/0104.g1_300w_62a3c065.webp",
+      "image_alt": "Large Bronze Hydria, Metropolitan Museum, New York",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_07/summary": {
+      "id": "dynamic_symmetry/ch_07/summary",
+      "docname": "dynamic_symmetry/ch_07/summary",
+      "type": "summary",
+      "title": "Chapter Seven: A Hydria, a Stamnos, a Pyxis and Other Vase Forms — Summary",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_07/summary.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Chapter Seven surveys five museum plate masterpieces and twenty-one analytical diagrams spanning bronze and terracotta vessels in New York, Boston, and Yale:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_07/0104.g1_300w_62a3c065.webp",
+      "image_alt": "Large Bronze Hydria, Metropolitan Museum, New York",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_08/index": {
+      "id": "dynamic_symmetry/ch_08/index",
+      "docname": "dynamic_symmetry/ch_08/index",
+      "type": "section",
+      "title": "Chapter Eight: Further Analyses of Vase Forms",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_08/",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Studies pelikai, psykters, kalpides, and stamnoi in Boston and New York, demonstrating 1.528, 1.309, 1.382, and 1.2764 dynamic subdivisions and meander alignment.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_08/0140.g1.png",
+      "image_alt": "Analytical geometric line diagram of black-figured amphora 13.76 in the Boston Museum, with labeled dynamic symmetry rectangles and diagonals (G, N, Q, E, C, K, O, P, L, M, A, D, F, H, I, B, J)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_08/notes": {
+      "id": "dynamic_symmetry/ch_08/notes",
+      "docname": "dynamic_symmetry/ch_08/notes",
+      "type": "notes",
+      "title": "Chapter Eight: Further Analyses of Vase Forms — Notes & Concordance",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_08/notes.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Diagnostic Dynamic Ratios: Demonstrates exact algebraic recurrences across Attic vessel classes: 1.5279 = 1 + \\frac{1}{2}(3 - \\sqrt{5})\\cdot\\dots (square plus two root-five reciprocals, reciprocal of 1.8944), 1.3090 = 1 +…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_08/0130.g1_300w_82333ac0.webp",
+      "image_alt": "Analytical geometric line diagram of black-figured amphora 13.76 in the Boston Museum, with labeled dynamic symmetry rectangles and diagonals (G, N, Q, E, C, K, O, P, L, M, A, D, F, H, I, B, J)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_08/summary": {
+      "id": "dynamic_symmetry/ch_08/summary",
+      "docname": "dynamic_symmetry/ch_08/summary",
+      "type": "summary",
+      "title": "Chapter Eight: Further Analyses of Vase Forms — Summary",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_08/summary.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Chapter Eight deepens the structural typology of compound whirling-square and root-five rectangles across amphorae, pelikai, psykters, kalpides, and stamnoi:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_08/0130.g1_300w_82333ac0.webp",
+      "image_alt": "Analytical geometric line diagram of black-figured amphora 13.76 in the Boston Museum, with labeled dynamic symmetry rectangles and diagonals (G, N, Q, E, C, K, O, P, L, M, A, D, F, H, I, B, J)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_09/index": {
+      "id": "dynamic_symmetry/ch_09/index",
+      "docname": "dynamic_symmetry/ch_09/index",
+      "type": "section",
+      "title": "Chapter Nine: Skyphoi",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_09/",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Compares classical Greek drinking bowls (skyphoi) across New York, Boston, and Yale, linking horizontal skyphos ratios to inverted Nolan amphora themes.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_09/0146.g1.png",
+      "image_alt": "Halftone museum photograph of a black-figured skyphos in the Metropolitan Museum, New York, decorated with wrestling figures, rotated upright from landscape plate orientation",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_09/notes": {
+      "id": "dynamic_symmetry/ch_09/notes",
+      "docname": "dynamic_symmetry/ch_09/notes",
+      "type": "notes",
+      "title": "Chapter Nine: Skyphoi — Notes & Concordance",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_09/notes.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Orientation Duality: Hambidge’s observation that horizontal skyphos rectangles mirror upright Nolan amphora themes illustrates geometric similarity invariant under 90^\\circ rotation—an aspect-ratio transpose r \\leftrightarrow 1/r unifying…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_09/0146.g1_300w_3bf4b4b1.webp",
+      "image_alt": "Halftone museum photograph of a black-figured skyphos in the Metropolitan Museum, New York, decorated with wrestling figures, rotated upright from landscape plate orientation",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_09/summary": {
+      "id": "dynamic_symmetry/ch_09/summary",
+      "docname": "dynamic_symmetry/ch_09/summary",
+      "type": "summary",
+      "title": "Chapter Nine: Skyphoi — Summary",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_09/summary.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Chapter Nine investigates the classical Greek deep two-handled drinking bowl (skyphos), uncovering an elegant geometric duality between drinking bowls and tall amphorae:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_09/0146.g1_300w_3bf4b4b1.webp",
+      "image_alt": "Halftone museum photograph of a black-figured skyphos in the Metropolitan Museum, New York, decorated with wrestling figures, rotated upright from landscape plate orientation",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_10/index": {
+      "id": "dynamic_symmetry/ch_10/index",
+      "docname": "dynamic_symmetry/ch_10/index",
+      "type": "section",
+      "title": "Chapter Ten: Kylikes",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_10/",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Presents L. D. Caskey’s statistical table of seventeen red-figured kylikes alongside geometric analyses of handle projection, bowl ratios, and eye-kylix design.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_10/0158.g1.png",
+      "image_alt": "Halftone museum photograph of a black-figured eye kylix in the Museum of Fine Arts, Boston, rotated upright from landscape plate orientation",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_10/notes": {
+      "id": "dynamic_symmetry/ch_10/notes",
+      "docname": "dynamic_symmetry/ch_10/notes",
+      "type": "notes",
+      "title": "Chapter Ten: Kylikes — Notes & Concordance",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_10/notes.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Caskey’s Red-Figured Kylix Table (Folio 0160, p. 115): Preserves Dr. L. D. Caskey’s full seventeen-vessel statistical table in native RST grid-table form, documenting Museum accession numbers, overall ratios, bowl, foot, stem…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_10/0158.g1_300w_572b8721.webp",
+      "image_alt": "Halftone museum photograph of a black-figured eye kylix in the Museum of Fine Arts, Boston, rotated upright from landscape plate orientation",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_10/summary": {
+      "id": "dynamic_symmetry/ch_10/summary",
+      "docname": "dynamic_symmetry/ch_10/summary",
+      "type": "summary",
+      "title": "Chapter Ten: Kylikes — Summary",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_10/summary.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Chapter Ten examines the wide-bowled, stemmed drinking cup (kylix), where delicate stems and projecting handles posed one of the sharpest structural challenges for Attic potters:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_10/0158.g1_300w_572b8721.webp",
+      "image_alt": "Halftone museum photograph of a black-figured eye kylix in the Museum of Fine Arts, Boston, rotated upright from landscape plate orientation",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_11/index": {
+      "id": "dynamic_symmetry/ch_11/index",
+      "docname": "dynamic_symmetry/ch_11/index",
+      "type": "section",
+      "title": "Chapter Eleven: Vase Analyses, Continued",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_11/",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Analyzes kantharoi, olpai, oinochoai, a dinos, amphorae, and a series of Boston, New York, and Yale lekythoi measured by L. D. Caskey and P. V. C. Baur.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_11/0170.g1.png",
+      "image_alt": "Fig. 1. Kantharos in the Boston Museum. (Measured and drawn by L. D. Caskey.)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_11/notes": {
+      "id": "dynamic_symmetry/ch_11/notes",
+      "docname": "dynamic_symmetry/ch_11/notes",
+      "type": "notes",
+      "title": "Chapter Eleven: Vase Analyses, Continued — Notes & Concordance",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_11/notes.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Yale Stoddard Collection & P. V. C. Baur: Features two true-tone museum plates from the Stoddard Collection at Yale—Early Black-Figured Lekythos (folio 0170) and Black Glaze Oinochoe (folio 0176)—alongside drawings measured by Prof. Paul…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_11/0168.g1_300w_150222f4.webp",
+      "image_alt": "Fig. 1. Kantharos in the Boston Museum. (Measured and drawn by L. D. Caskey.)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_11/summary": {
+      "id": "dynamic_symmetry/ch_11/summary",
+      "docname": "dynamic_symmetry/ch_11/summary",
+      "type": "summary",
+      "title": "Chapter Eleven: Vase Analyses, Continued — Summary",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_11/summary.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Chapter Eleven completes the empirical pottery survey with sixteen analytical figures and two Yale Stoddard Collection museum plates covering diverse ritual and domestic shapes:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_11/0168.g1_300w_150222f4.webp",
+      "image_alt": "Fig. 1. Kantharos in the Boston Museum. (Measured and drawn by L. D. Caskey.)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_12/index": {
+      "id": "dynamic_symmetry/ch_12/index",
+      "docname": "dynamic_symmetry/ch_12/index",
+      "type": "section",
+      "title": "Chapter Twelve: Static Symmetry",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_12/",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Contrasts passive radial static symmetry based on equilateral triangles, squares, and circle packing with the dynamic area-based geometry of classical Greek art.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_12/0188.g1.png",
+      "image_alt": "Fig. 1.",
+      "media_style": "dark-plate",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_12/notes": {
+      "id": "dynamic_symmetry/ch_12/notes",
+      "docname": "dynamic_symmetry/ch_12/notes",
+      "type": "notes",
+      "title": "Chapter Twelve: Static Symmetry — Notes & Concordance",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_12/notes.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Hambidge’s 1902 London Paper: Marks the chronological genesis of Hambidge’s research—initially testing radial static polygons before discovering that fifth-century Attic craft relied predominantly on dynamic area commensurability.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_12/0187.g1_300w_da3beb30.webp",
+      "image_alt": "Fig. 1.",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/ch_12/summary": {
+      "id": "dynamic_symmetry/ch_12/summary",
+      "docname": "dynamic_symmetry/ch_12/summary",
+      "type": "summary",
+      "title": "Chapter Twelve: Static Symmetry — Summary",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_12/summary.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Chapter Twelve fulfills the promise of the Foreword by systematically analyzing static symmetry and distinguishing it from classical Greek dynamic design:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/ch_12/0187.g1_300w_da3beb30.webp",
+      "image_alt": "Fig. 1.",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/foreword/index": {
+      "id": "dynamic_symmetry/foreword/index",
+      "docname": "dynamic_symmetry/foreword/index",
+      "type": "section",
+      "title": "Foreword",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/foreword/",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Hambidge distinguishes active dynamic symmetry from passive static symmetry, tracing Egyptian rope-stretching to Greek art, followed by classical witnesses from Vitruvius and Edmond Pottier’s 1906 prediction.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Foreword",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "hambidge-foreword",
+        "static-and-dynamic-en"
+      ]
+    },
+    "dynamic_symmetry/foreword/notes": {
+      "id": "dynamic_symmetry/foreword/notes",
+      "docname": "dynamic_symmetry/foreword/notes",
+      "type": "notes",
+      "title": "Foreword — Notes & Concordance",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/foreword/notes.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Egyptian Harpedonaptae & Pythagoras’s Theorem (geometor/euclid): Hambidge’s account of the twelve-knot rope-stretchers (3^2 + 4^2 = 5^2) links empirical Nilotic surveying directly to Euclid I.47 and the geometric algebra of Book II…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Foreword — Notes & Concordance",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "static-and-dynamic-notes"
+      ]
+    },
+    "dynamic_symmetry/foreword/summary": {
+      "id": "dynamic_symmetry/foreword/summary",
+      "docname": "dynamic_symmetry/foreword/summary",
+      "type": "summary",
+      "title": "Foreword — Summary",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/foreword/summary.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Pages 7–10 frame the entire treatise through Hambidge’s programmatic Foreword and two classical and archaeological testimonies:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Foreword — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "static-and-dynamic-summary"
+      ]
+    },
+    "dynamic_symmetry/frontmatter/index": {
+      "id": "dynamic_symmetry/frontmatter/index",
+      "docname": "dynamic_symmetry/frontmatter/index",
+      "type": "section",
+      "title": "Front Matter",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/frontmatter/",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Preliminary leaves of the 1920 Yale University Press edition: Fogg Museum Nolan amphora frontispiece, title-page emblem, Trowbridge publication fund notice, Acknowledgment, printed Contents, and List of Plates.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/frontmatter/0013.g1.png",
+      "image_alt": "An unusually handsome Nolan amphora, Fogg Museum at Harvard",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/frontmatter/notes": {
+      "id": "dynamic_symmetry/frontmatter/notes",
+      "docname": "dynamic_symmetry/frontmatter/notes",
+      "type": "notes",
+      "title": "Front Matter — Notes & Concordance",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/frontmatter/notes.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Physical Copy Witness: Digitized from the New York Public Library copy (Astor, Lenox and Tilden Foundations, accession stamp 872746, 1920) archived at Internet Archive (ia:dynamicsymmetryg00hamb).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/frontmatter/0013.g1_300w_53130602.webp",
+      "image_alt": "An unusually handsome Nolan amphora, Fogg Museum at Harvard",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/frontmatter/summary": {
+      "id": "dynamic_symmetry/frontmatter/summary",
+      "docname": "dynamic_symmetry/frontmatter/summary",
+      "type": "summary",
+      "title": "Front Matter — Summary",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/frontmatter/summary.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "The preliminary leaves of the 1920 Yale University Press first edition (hambidge:1920-vase) establish the institutional patronage, archival iconography, and full structural outline of the monograph:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/dynamic_symmetry/frontmatter/0013.g1_300w_53130602.webp",
+      "image_alt": "An unusually handsome Nolan amphora, Fogg Museum at Harvard",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/index": {
+      "id": "dynamic_symmetry/index",
+      "docname": "dynamic_symmetry/index",
+      "type": "book",
+      "title": "Dynamic Symmetry: The Greek Vase",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/",
+      "subtitle": "Yale University Press (1920)",
+      "kicker": "GEOMETOR • hambidge",
+      "hero_kicker": "Yale University Press · 1920 · 12 Chapters & Appendix · 222 Folios · 3 Tracks",
+      "description": "Jay Hambidge’s landmark 1920 Yale University Press monograph analyzing classical Greek pottery through root rectangles, orthogonal reciprocals, and the rectangle of the whirling squares.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image": "https://geometor.github.io/hambidge/_static/figures/fig_golden_gnomon_spiral.svg",
+      "image_alt": "Dynamic Symmetry: The Greek Vase",
+      "media_style": "vector",
+      "facets": {
+        "author": "Jay Hambidge",
+        "year": "1920",
+        "year_sort": 1920,
+        "year_display": "1920",
+        "languages": [
+          "English"
+        ]
+      },
+      "bib": {
+        "publisher": "Yale University Press"
+      },
+      "labels": [
+        "dynamic-symmetry-index",
+        "dynamic_symmetry-index"
+      ]
+    },
+    "dynamic_symmetry/notes/index": {
+      "id": "dynamic_symmetry/notes/index",
+      "docname": "dynamic_symmetry/notes/index",
+      "type": "section",
+      "title": "Appendix: Notes",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/notes/",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Fourteen historical and mathematical notes covering Egyptian temple cording, R. C. Archibald’s treatises on the logarithmic spiral, golden section, and Fibonacci series, Plato’s Theaetetus, and the duplication of the cube.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Appendix: Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/notes/notes": {
+      "id": "dynamic_symmetry/notes/notes",
+      "docname": "dynamic_symmetry/notes/notes",
+      "type": "notes",
+      "title": "Appendix: Notes — Notes & Concordance",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/notes/notes.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "R. C. Archibald’s Bibliography (Note V, pp. 146–157): Raymond Clare Archibald’s invited contribution provides an extraordinary historiographical bridge connecting Descartes, Torricelli, Jacob Bernoulli, Euclid, Campanus, Pacioli, Pier…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Appendix: Notes — Notes & Concordance",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/notes/summary": {
+      "id": "dynamic_symmetry/notes/summary",
+      "docname": "dynamic_symmetry/notes/summary",
+      "type": "summary",
+      "title": "Appendix: Notes — Summary",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/notes/summary.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "The Appendix supplies Hambidge’s historical documentation, classical philology, and a major invited mathematical monograph by Brown University historian of mathematics Prof. Raymond Clare Archibald:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Appendix: Notes — Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "dynamic_symmetry/summary": {
+      "id": "dynamic_symmetry/summary",
+      "docname": "dynamic_symmetry/summary",
+      "type": "summary",
+      "title": "Dynamic Symmetry: The Greek Vase — Book Summary",
+      "url": "https://geometor.github.io/hambidge/dynamic_symmetry/summary.html",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Published in 1920 by Yale University Press under the Rutherford Trowbridge Memorial Publication Fund, Jay Hambidge’s Dynamic Symmetry: The Greek Vase (hambidge:1920-vase) is his foundational monograph demonstrating that classical Greek…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "Dynamic Symmetry: The Greek Vase — Book Summary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "dynamic-symmetry-summary"
       ]
     },
     "glossary": {
@@ -611,6 +1292,18 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
       "image_alt": "src.geometor.hambidge.app"
+    },
+    "modules/api/src/geometor/hambidge/assemble/index": {
+      "id": "modules/api/src/geometor/hambidge/assemble/index",
+      "docname": "modules/api/src/geometor/hambidge/assemble/index",
+      "type": "article",
+      "title": "src.geometor.hambidge.assemble",
+      "url": "https://geometor.github.io/hambidge/modules/api/src/geometor/hambidge/assemble/",
+      "kicker": "GEOMETOR • hambidge",
+      "description": "Deterministic source-first Book Codex assembler for Hambidge’s 1920 Greek Vase treatise.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
+      "image_alt": "src.geometor.hambidge.assemble"
     },
     "modules/api/src/geometor/hambidge/index": {
       "id": "modules/api/src/geometor/hambidge/index",
@@ -823,7 +1516,7 @@
       "title": "Sources",
       "url": "https://geometor.github.io/hambidge/sources/",
       "kicker": "GEOMETOR • hambidge",
-      "description": "The Elements of Dynamic Symmetry is transcribed directly from Public Domain archival scans indexed in resources/dynamic_symmetry/, preserving original pagination and figure provenance without relying on raw OCR.",
+      "description": "Dynamic Symmetry: The Greek Vase (New Haven: Yale University Press, 1920; Internet Archive ia:dynamicsymmetryg00hamb) is assembled directly from 300-DPI archival scans of the New York Public Library copy, preserving original pagination…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hambidge/_static/medallion.svg",
       "image_alt": "Sources",
@@ -867,26 +1560,27 @@
     "cite-kepler-1611": "bibliography/kepler-1611",
     "cite-thompson-1917": "bibliography/thompson-1917",
     "connect": "connect",
+    "hambidge-plant": "dynamic_symmetry/ch_01/index",
+    "plant-phyllotaxis-en": "dynamic_symmetry/ch_01/index",
+    "plant-phyllotaxis-notes": "dynamic_symmetry/ch_01/notes",
+    "plant-phyllotaxis-summary": "dynamic_symmetry/ch_01/summary",
+    "hambidge-root-rectangles": "dynamic_symmetry/ch_02/index",
+    "hambidge-reciprocals": "dynamic_symmetry/ch_02/index",
+    "root-rectangles-en": "dynamic_symmetry/ch_02/index",
+    "root-rectangles-notes": "dynamic_symmetry/ch_02/notes",
+    "root-rectangles-summary": "dynamic_symmetry/ch_02/summary",
+    "hambidge-root-five": "dynamic_symmetry/ch_03/index",
+    "hambidge-whirling-squares": "dynamic_symmetry/ch_03/index",
+    "whirling-squares-en": "dynamic_symmetry/ch_03/index",
+    "whirling-squares-notes": "dynamic_symmetry/ch_03/notes",
+    "whirling-squares-summary": "dynamic_symmetry/ch_03/summary",
+    "hambidge-foreword": "dynamic_symmetry/foreword/index",
+    "static-and-dynamic-en": "dynamic_symmetry/foreword/index",
+    "static-and-dynamic-notes": "dynamic_symmetry/foreword/notes",
+    "static-and-dynamic-summary": "dynamic_symmetry/foreword/summary",
     "dynamic-symmetry-index": "dynamic_symmetry/index",
     "dynamic_symmetry-index": "dynamic_symmetry/index",
-    "plant-phyllotaxis-en": "dynamic_symmetry/plant_phyllotaxis/index",
-    "hambidge-plant": "dynamic_symmetry/plant_phyllotaxis/index",
-    "plant-phyllotaxis-notes": "dynamic_symmetry/plant_phyllotaxis/notes",
-    "plant-phyllotaxis-summary": "dynamic_symmetry/plant_phyllotaxis/summary",
-    "root-rectangles-en": "dynamic_symmetry/root_rectangles/index",
-    "hambidge-root-rectangles": "dynamic_symmetry/root_rectangles/index",
-    "hambidge-reciprocals": "dynamic_symmetry/root_rectangles/index",
-    "root-rectangles-notes": "dynamic_symmetry/root_rectangles/notes",
-    "root-rectangles-summary": "dynamic_symmetry/root_rectangles/summary",
-    "static-and-dynamic-en": "dynamic_symmetry/static_and_dynamic/index",
-    "hambidge-foreword": "dynamic_symmetry/static_and_dynamic/index",
-    "static-and-dynamic-notes": "dynamic_symmetry/static_and_dynamic/notes",
-    "static-and-dynamic-summary": "dynamic_symmetry/static_and_dynamic/summary",
-    "whirling-squares-en": "dynamic_symmetry/whirling_squares/index",
-    "hambidge-root-five": "dynamic_symmetry/whirling_squares/index",
-    "hambidge-whirling-squares": "dynamic_symmetry/whirling_squares/index",
-    "whirling-squares-notes": "dynamic_symmetry/whirling_squares/notes",
-    "whirling-squares-summary": "dynamic_symmetry/whirling_squares/summary",
+    "dynamic-symmetry-summary": "dynamic_symmetry/summary",
     "glossary": "glossary",
     "term-commensurable-in-square": "glossary",
     "term-divergence-angle": "glossary",

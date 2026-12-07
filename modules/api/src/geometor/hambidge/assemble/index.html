@@ -1,0 +1,331 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../../../../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>src.geometor.hambidge.assemble — Jay Hambidge • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/hambidge/modules/api/src/geometor/hambidge/assemble/" />
+  <meta name="description" content="Deterministic source-first Book Codex assembler for Hambidge’s 1920 Greek Vase treatise." />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="src.geometor.hambidge.assemble — Jay Hambidge • GEOMETOR" />
+  <meta property="og:description" content="Deterministic source-first Book Codex assembler for Hambidge’s 1920 Greek Vase treatise." />
+  <meta property="og:url" content="https://geometor.github.io/hambidge/modules/api/src/geometor/hambidge/assemble/" />
+  <meta property="og:image" content="https://geometor.github.io/hambidge/_static/social/banner.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="Jay Hambidge — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="src.geometor.hambidge.assemble — Jay Hambidge • GEOMETOR" />
+  <meta name="twitter:description" content="Deterministic source-first Book Codex assembler for Hambidge’s 1920 Greek Vase treatise." />
+  <meta name="twitter:image" content="https://geometor.github.io/hambidge/_static/social/banner.png" />
+  <meta name="twitter:image:alt" content="Jay Hambidge — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/css/styles.css?v=b4642a73" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" href="../../../../../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../../../../../_static/favicon.ico" />
+</head>
+
+<body class="book-theme-classical-serif">
+  <header>
+    <div class="logo">
+      <a href="../../../../../../index.html" title="Home">
+        <img src="../../../../../../_static/logo.png" class="logo" alt="GEOMETOR hambidge"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">hambidge</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../../../../../../dynamic_symmetry/index.html"  >Dynamic Symmetry</a>
+        </li>
+        <li>
+          <a href="../../../../../../people/index.html"  >People</a>
+        </li>
+        <li>
+          <a href="../../../../../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../../../../../bibliography/index.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../../../../../glossary.html"  >Glossary</a>
+        </li>
+        <li>
+          <a href="../../../../../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../../../../../log/index.html"  >Log</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../../../../../index.html">Modules</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <a class="book-crumb-link" href="../index.html">src.geometor.hambidge</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <span class="book-crumb-current" aria-current="page">src.geometor.hambidge.assemble</span>
+          </nav>
+        </div>
+      </header>
+      <div class="content body book-content" role="main">
+        <section class="level-1" id="module-src.geometor.hambidge.assemble">
+        <span id="src-geometor-hambidge-assemble"></span><h1>src.geometor.hambidge.assemble<a class="headerlink" href="#module-src.geometor.hambidge.assemble" title="Link to this heading">¶</a></h1>
+        <p>Deterministic source-first Book Codex assembler for Hambidge’s 1920 <em>Greek Vase</em> treatise.</p>
+        <p>Assembles 100% of the Book Codex reading tracks and archival plates under
+        <code class="docutils literal notranslate"><span class="pre">docsrc/dynamic_symmetry/</span></code> directly from <code class="docutils literal notranslate"><span class="pre">resources/dynamic_symmetry/</span></code> on every
+        <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">assemble</span></code> invocation:</p>
+        <ul class="simple">
+        <li><p>Book Root <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">collection::</span></code> container compiled declaratively from
+        <code class="docutils literal notranslate"><span class="pre">structure_map.json[&quot;collections&quot;]</span></code> via <code class="docutils literal notranslate"><span class="pre">sync_collection_containers</span></code></p></li>
+        <li><p>Book Root analytical synopsis compiled from <code class="docutils literal notranslate"><span class="pre">summaries/index.rst</span></code></p></li>
+        <li><p>All 16 canonical sections (<code class="docutils literal notranslate"><span class="pre">frontmatter</span></code>, <code class="docutils literal notranslate"><span class="pre">foreword</span></code>, <code class="docutils literal notranslate"><span class="pre">ch_01</span></code>–<code class="docutils literal notranslate"><span class="pre">ch_12</span></code>, <code class="docutils literal notranslate"><span class="pre">notes</span></code>,
+        <code class="docutils literal notranslate"><span class="pre">backmatter</span></code>) compiled across 3 synchronized tracks:</p>
+        <ul>
+        <li><p><code class="docutils literal notranslate"><span class="pre">index.rst</span></code> (de-paginated 1920 Yale University Press English text compiled directly
+        from <code class="docutils literal notranslate"><span class="pre">folios/&lt;NNNN&gt;.rst</span></code>, healing cross-folio hyphenated breaks, split italics, and
+        floating full-page museum plates / top-of-page diagrams, normalizing all 247 graphics
+        into canonical <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">picture::</span></code> directives, inverting all 231 black-and-white line
+        diagrams via <code class="docutils literal notranslate"><span class="pre">invert_archival_plate</span></code> with <code class="docutils literal notranslate"><span class="pre">:class:</span> <span class="pre">archival-plate</span></code>, preserving all
+        16 halftone museum photographs in true tone with <code class="docutils literal notranslate"><span class="pre">:class:</span> <span class="pre">museum-plate</span></code>, and emitting
+        transparent <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">note::</span></code> archival witness notices linking to GitHub scans and audit
+        records for every recitation-filtered folio)</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">summary.rst</span></code> (analytical synopsis compiled from <code class="docutils literal notranslate"><span class="pre">summaries/&lt;slug&gt;.rst</span></code>)</p></li>
+        <li><p><code class="docutils literal notranslate"><span class="pre">notes.rst</span></code> (critical apparatus compiled from <code class="docutils literal notranslate"><span class="pre">notes/&lt;slug&gt;.rst</span></code> plus a compact
+        <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">container::</span> <span class="pre">provenance-colophon</span></code> via <code class="docutils literal notranslate"><span class="pre">render_provenance_colophon</span></code>)</p></li>
+        </ul>
+        </li>
+        </ul>
+        <p>Usage:</p>
+        <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">python</span> <span class="o">-</span><span class="n">m</span> <span class="n">geometor</span><span class="o">.</span><span class="n">hambidge</span><span class="o">.</span><span class="n">assemble</span> <span class="o">--</span><span class="n">check</span>
+        <span class="n">python</span> <span class="o">-</span><span class="n">m</span> <span class="n">geometor</span><span class="o">.</span><span class="n">hambidge</span><span class="o">.</span><span class="n">assemble</span>
+        </pre></div>
+        </div>
+        <section class="level-2" id="attributes">
+        <h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">¶</a></h2>
+        <table class="autosummary longtable docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.hambidge.assemble.EDITION_SLUG" title="src.geometor.hambidge.assemble.EDITION_SLUG"><code class="xref py py-obj docutils literal notranslate"><span class="pre">EDITION_SLUG</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.hambidge.assemble.BOOK_DOCSRC" title="src.geometor.hambidge.assemble.BOOK_DOCSRC"><code class="xref py py-obj docutils literal notranslate"><span class="pre">BOOK_DOCSRC</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.hambidge.assemble.IA_BASE_URL" title="src.geometor.hambidge.assemble.IA_BASE_URL"><code class="xref py py-obj docutils literal notranslate"><span class="pre">IA_BASE_URL</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.hambidge.assemble.KNOWN_BLOCKED_FOLIOS" title="src.geometor.hambidge.assemble.KNOWN_BLOCKED_FOLIOS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">KNOWN_BLOCKED_FOLIOS</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="functions">
+        <h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">¶</a></h2>
+        <table class="autosummary longtable docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.hambidge.assemble.default_repo_root" title="src.geometor.hambidge.assemble.default_repo_root"><code class="xref py py-obj docutils literal notranslate"><span class="pre">default_repo_root</span></code></a>() → pathlib.Path</p></td>
+        <td><p>Return the root directory of the <code class="docutils literal notranslate"><span class="pre">geometor/hambidge</span></code> repository.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.hambidge.assemble.compile_unit_en_body" title="src.geometor.hambidge.assemble.compile_unit_en_body"><code class="xref py py-obj docutils literal notranslate"><span class="pre">compile_unit_en_body</span></code></a>(unit, folios_dir, smap_folios) → str</p></td>
+        <td><p>Compile de-paginated 1920 Yale English RST body for one canonical unit.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.hambidge.assemble.audit_dynamic_symmetry_structure" title="src.geometor.hambidge.assemble.audit_dynamic_symmetry_structure"><code class="xref py py-obj docutils literal notranslate"><span class="pre">audit_dynamic_symmetry_structure</span></code></a>(ed_dir, *[, smap]) → dict[str, Any]</p></td>
+        <td><p>Audit all 222 archival scans, 141 transcriptions, 41 blocked folios, and 247 graphics.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.hambidge.assemble.assemble_edition" title="src.geometor.hambidge.assemble.assemble_edition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_edition</span></code></a>([repo_root, write, check]) → dict[str, Any]</p></td>
+        <td><p>Deterministically assemble <code class="docutils literal notranslate"><span class="pre">docsrc/dynamic_symmetry/</span></code> from archival folios.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.hambidge.assemble.assemble_all" title="src.geometor.hambidge.assemble.assemble_all"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_all</span></code></a>([repo_root, write, check]) → dict[str, Any]</p></td>
+        <td><p>Assemble all source-backed editions in <code class="docutils literal notranslate"><span class="pre">geometor/hambidge</span></code>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.hambidge.assemble.main" title="src.geometor.hambidge.assemble.main"><code class="xref py py-obj docutils literal notranslate"><span class="pre">main</span></code></a>([argv]) → int</p></td>
+        <td><p>CLI entrypoint for <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">geometor.hambidge.assemble</span></code>.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="module-contents">
+        <h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">¶</a></h2>
+        <dl class="py data">
+        <dt class="sig sig-object py" id="src.geometor.hambidge.assemble.EDITION_SLUG">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.hambidge.assemble.</span></span><span class="sig-name descname"><span class="pre">EDITION_SLUG</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'dynamic_symmetry'</span></span><a class="headerlink" href="#src.geometor.hambidge.assemble.EDITION_SLUG" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="src.geometor.hambidge.assemble.BOOK_DOCSRC">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.hambidge.assemble.</span></span><span class="sig-name descname"><span class="pre">BOOK_DOCSRC</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'dynamic_symmetry'</span></span><a class="headerlink" href="#src.geometor.hambidge.assemble.BOOK_DOCSRC" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="src.geometor.hambidge.assemble.IA_BASE_URL">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.hambidge.assemble.</span></span><span class="sig-name descname"><span class="pre">IA_BASE_URL</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'https://archive.org/details/dynamicsymmetryg00hamb'</span></span><a class="headerlink" href="#src.geometor.hambidge.assemble.IA_BASE_URL" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="src.geometor.hambidge.assemble.KNOWN_BLOCKED_FOLIOS">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.hambidge.assemble.</span></span><span class="sig-name descname"><span class="pre">KNOWN_BLOCKED_FOLIOS</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">('0016',</span> <span class="pre">'0026',</span> <span class="pre">'0027',</span> <span class="pre">'0030',</span> <span class="pre">'0032',</span> <span class="pre">'0035',</span> <span class="pre">'0037',</span> <span class="pre">'0058',</span> <span class="pre">'0059',</span> <span class="pre">'0063',</span> <span class="pre">'0076',</span> <span class="pre">'0077',...</span></span><a class="headerlink" href="#src.geometor.hambidge.assemble.KNOWN_BLOCKED_FOLIOS" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.hambidge.assemble.default_repo_root">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.hambidge.assemble.</span></span><span class="sig-name descname"><span class="pre">default_repo_root</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.geometor.hambidge.assemble.default_repo_root" title="Link to this definition">¶</a></dt>
+        <dd><p>Return the root directory of the <code class="docutils literal notranslate"><span class="pre">geometor/hambidge</span></code> repository.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.hambidge.assemble.compile_unit_en_body">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.hambidge.assemble.</span></span><span class="sig-name descname"><span class="pre">compile_unit_en_body</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">unit</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">folios_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">smap_folios</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#src.geometor.hambidge.assemble.compile_unit_en_body" title="Link to this definition">¶</a></dt>
+        <dd><p>Compile de-paginated 1920 Yale English RST body for one canonical unit.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.hambidge.assemble.audit_dynamic_symmetry_structure">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.hambidge.assemble.</span></span><span class="sig-name descname"><span class="pre">audit_dynamic_symmetry_structure</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">ed_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">smap</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.geometor.hambidge.assemble.audit_dynamic_symmetry_structure" title="Link to this definition">¶</a></dt>
+        <dd><p>Audit all 222 archival scans, 141 transcriptions, 41 blocked folios, and 247 graphics.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.hambidge.assemble.assemble_edition">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.hambidge.assemble.</span></span><span class="sig-name descname"><span class="pre">assemble_edition</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">write</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">check</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.geometor.hambidge.assemble.assemble_edition" title="Link to this definition">¶</a></dt>
+        <dd><p>Deterministically assemble <code class="docutils literal notranslate"><span class="pre">docsrc/dynamic_symmetry/</span></code> from archival folios.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.hambidge.assemble.assemble_all">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.hambidge.assemble.</span></span><span class="sig-name descname"><span class="pre">assemble_all</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">write</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">check</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.geometor.hambidge.assemble.assemble_all" title="Link to this definition">¶</a></dt>
+        <dd><p>Assemble all source-backed editions in <code class="docutils literal notranslate"><span class="pre">geometor/hambidge</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.hambidge.assemble.main">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.hambidge.assemble.</span></span><span class="sig-name descname"><span class="pre">main</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">argv</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="headerlink" href="#src.geometor.hambidge.assemble.main" title="Link to this definition">¶</a></dt>
+        <dd><p>CLI entrypoint for <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">geometor.hambidge.assemble</span></code>.</p>
+        </dd></dl>
+
+        </section>
+        </section>
+
+      </div>
+      <footer class="book-footer">
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+          </div>
+          <div class="book-nav-center">
+            <a class="book-toc-link" href="../../../../../index.html">Modules</a>
+          </div>
+          <div class="book-nav-next">
+          </div>
+        </div>
+      </footer>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../../../../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../../../../../log/26.319-000000/index.html">Initialize hambidge (codex)</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-tags">
+      <h3>Tags</h3>
+      <ul>
+        <li><a href="../../../../../../tags/codex.html">codex</a></li>
+        <li><a href="../../../../../../tags/init.html">init</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-categories">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="../../../../../../categories/initialization.html">initialization</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../../../../../types/book.html">book</a></li>
+        <li><a href="../../../../../../types/log.html">log</a></li>
+        <li><a href="../../../../../../types/notes.html">notes</a></li>
+        <li><a href="../../../../../../types/person.html">person</a></li>
+        <li><a href="../../../../../../types/reference.html">reference</a></li>
+        <li><a href="../../../../../../types/summary.html">summary</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../../../../../usage/index.html"  >Usage</a></li>
+        <li><a href="../../../../../../changelog.html"  >Changelog</a></li>
+        <li><a href="../../../../../../connect.html"  >Connect</a></li>
+        <li><a href="../../../../../../todos/index.html"  >Todos</a></li>
+        <li><a href="https://github.com/geometor/hambidge" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/hambidge/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 2026, GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../../../../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../../../../../_static/documentation_options.js?v=938c9ccc"></script>
+  <script src="../../../../../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../../../../../_static/js/collection_controls.js?v=aec22690"></script>
+  <script src="../../../../../../_static/js/collection_directory.js?v=7a037c0e"></script>
+  <script src="../../../../../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../../../../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../../../../../_static/js/margin_notes.js?v=b3cd3304"></script>
+  <script src="../../../../../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../../../../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>

@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/hambidge/changelog.html" />
-  <meta name="description" content="Initialize geometor.hambidge (codex archetype): the theorist of design whose Dynamic Symmetry uncovered root rectangles, whirling squares, and commensurable area proportions in Greek art and…" />
+  <meta name="description" content="Complete 1920 Yale Archival Scan Corpus &amp; Deterministic Assembly (geometor.hambidge.assemble): Ingested all 222 archival 300-DPI scans of Jay Hambidge’s Dynamic Symmetry: The Greek Vase (New…" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="changelog — Jay Hambidge • GEOMETOR" />
-  <meta property="og:description" content="Initialize geometor.hambidge (codex archetype): the theorist of design whose Dynamic Symmetry uncovered root rectangles, whirling squares, and commensurable area proportions in Greek art and…" />
+  <meta property="og:description" content="Complete 1920 Yale Archival Scan Corpus &amp; Deterministic Assembly (geometor.hambidge.assemble): Ingested all 222 archival 300-DPI scans of Jay Hambidge’s Dynamic Symmetry: The Greek Vase (New…" />
   <meta property="og:url" content="https://geometor.github.io/hambidge/changelog.html" />
   <meta property="og:image" content="https://geometor.github.io/hambidge/_static/social/banner.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,14 +24,14 @@
   <meta property="og:image:alt" content="Jay Hambidge — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="changelog — Jay Hambidge • GEOMETOR" />
-  <meta name="twitter:description" content="Initialize geometor.hambidge (codex archetype): the theorist of design whose Dynamic Symmetry uncovered root rectangles, whirling squares, and commensurable area proportions in Greek art and…" />
+  <meta name="twitter:description" content="Complete 1920 Yale Archival Scan Corpus &amp; Deterministic Assembly (geometor.hambidge.assemble): Ingested all 222 archival 300-DPI scans of Jay Hambidge’s Dynamic Symmetry: The Greek Vase (New…" />
   <meta name="twitter:image" content="https://geometor.github.io/hambidge/_static/social/banner.png" />
   <meta name="twitter:image:alt" content="Jay Hambidge — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="_static/css/styles.css?v=f413b139" />
+  <link rel="stylesheet" type="text/css" href="_static/css/styles.css?v=b4642a73" />
   <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="_static/css/print.css" type="text/css" media="print" />
@@ -102,7 +102,14 @@
         <section class="level-1" id="changelog">
         <h1>changelog<a class="headerlink" href="#changelog" title="Link to this heading">¶</a></h1>
         <section class="level-2" id="id1">
-        <h2>0.1.0 (2026-11-15)<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h2>
+        <h2>0.2.0 (2026-12-07)<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h2>
+        <ul class="simple">
+        <li><p><strong>Complete 1920 Yale Archival Scan Corpus &amp; Deterministic Assembly (``geometor.hambidge.assemble``)</strong>: Ingested all 222 archival 300-DPI scans of Jay Hambidge’s <em>Dynamic Symmetry: The Greek Vase</em> (New Haven: Yale University Press, 1920; <code class="docutils literal notranslate"><span class="pre">ia:dynamicsymmetryg00hamb</span></code>), vision-transcribed 141/182 content folios (honestly flagging 41 recitation-blocked folios with archival witness notices), normalized all 247 cropped figures (16 museum halftone vase photographs preserved in true tone <code class="docutils literal notranslate"><span class="pre">invert_png:</span> <span class="pre">false</span></code> + 231 black-and-white geometric diagrams dark-inverted via <code class="docutils literal notranslate"><span class="pre">invert_archival_plate</span></code>), and deterministically assembled all 16 canonical sections (<code class="docutils literal notranslate"><span class="pre">frontmatter</span></code>, <code class="docutils literal notranslate"><span class="pre">foreword</span></code>, <code class="docutils literal notranslate"><span class="pre">ch_01</span></code>–<code class="docutils literal notranslate"><span class="pre">ch_12</span></code>, <code class="docutils literal notranslate"><span class="pre">notes</span></code>, <code class="docutils literal notranslate"><span class="pre">backmatter</span></code> — 3 synchronized tracks with universal <code class="docutils literal notranslate"><span class="pre">summary.rst</span></code>, compact <code class="docutils literal notranslate"><span class="pre">provenance-colophon</span></code> notes, and <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">collection::</span></code> navigation) directly from <code class="docutils literal notranslate"><span class="pre">resources/dynamic_symmetry/</span></code>.</p></li>
+        <li><p>Enforced verbatim 1920 Yale primary-source title parity (including full Chapter Six title <em>A Brygos Kantharos and Other Pottery Examples of Similar Rectangle Shapes</em>), retired the 4 legacy thematic stub pages while preserving all Sphinx cross-reference anchors, cleaned <code class="docutils literal notranslate"><span class="pre">docsrc/sources/</span></code> (zero <code class="docutils literal notranslate"><span class="pre">_stats.rst.inc</span></code>), and added full cold-rebuild byte-for-byte parity &amp; title-parity tests (<code class="docutils literal notranslate"><span class="pre">tests/test_assemble.py</span></code>, <code class="docutils literal notranslate"><span class="pre">tests/test_title_parity.py</span></code>).</p></li>
+        </ul>
+        </section>
+        <section class="level-2" id="id2">
+        <h2>0.1.0 (2026-11-15)<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Initialize <code class="docutils literal notranslate"><span class="pre">geometor.hambidge</span></code> (codex archetype): the theorist of design whose Dynamic Symmetry uncovered root rectangles, whirling squares, and commensurable area proportions in Greek art and phyllotaxis.</p></li>
         </ul>
@@ -197,13 +204,14 @@
 
   <script src="_static/jquery.js?v=5d32c60e"></script>
   <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="_static/documentation_options.js?v=01f34227"></script>
+  <script src="_static/documentation_options.js?v=938c9ccc"></script>
   <script src="_static/doctools.js?v=fd6eb6e6"></script>
   <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="_static/js/collection_controls.js?v=aec22690"></script>
   <script src="_static/js/collection_directory.js?v=7a037c0e"></script>
   <script src="_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="_static/js/book_outline.js?v=aca1ae7c"></script>
   <script src="_static/js/search_highlight.js"></script>
 

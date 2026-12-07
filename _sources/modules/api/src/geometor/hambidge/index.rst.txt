@@ -17,6 +17,7 @@ Submodules
 
    /modules/api/src/geometor/hambidge/__main__/index
    /modules/api/src/geometor/hambidge/app/index
+   /modules/api/src/geometor/hambidge/assemble/index
    /modules/api/src/geometor/hambidge/model/index
 
 
@@ -80,6 +81,9 @@ Package Contents
 
 
    .. py:method:: __post_init__() -> None
+
+      Validate that the root rectangle index ``n`` is positive.
+
 
 
    .. py:property:: quadrance_end
@@ -234,6 +238,6 @@ Package Contents
 
 
 .. py:data:: __version__
-   :value: '0.1.0'
+   :value: '0.2.0'
 
 

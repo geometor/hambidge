@@ -1,0 +1,112 @@
+src.geometor.hambidge.assemble
+==============================
+
+.. py:module:: src.geometor.hambidge.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic source-first Book Codex assembler for Hambidge's 1920 *Greek Vase* treatise.
+
+   Assembles 100% of the Book Codex reading tracks and archival plates under
+   ``docsrc/dynamic_symmetry/`` directly from ``resources/dynamic_symmetry/`` on every
+   ``publish assemble`` invocation:
+
+   - Book Root ``.. collection::`` container compiled declaratively from
+     ``structure_map.json["collections"]`` via ``sync_collection_containers``
+   - Book Root analytical synopsis compiled from ``summaries/index.rst``
+   - All 16 canonical sections (``frontmatter``, ``foreword``, ``ch_01``–``ch_12``, ``notes``,
+     ``backmatter``) compiled across 3 synchronized tracks:
+
+     - ``index.rst`` (de-paginated 1920 Yale University Press English text compiled directly
+       from ``folios/<NNNN>.rst``, healing cross-folio hyphenated breaks, split italics, and
+       floating full-page museum plates / top-of-page diagrams, normalizing all 247 graphics
+       into canonical ``.. picture::`` directives, inverting all 231 black-and-white line
+       diagrams via ``invert_archival_plate`` with ``:class: archival-plate``, preserving all
+       16 halftone museum photographs in true tone with ``:class: museum-plate``, and emitting
+       transparent ``.. note::`` archival witness notices linking to GitHub scans and audit
+       records for every recitation-filtered folio)
+     - ``summary.rst`` (analytical synopsis compiled from ``summaries/<slug>.rst``)
+     - ``notes.rst`` (critical apparatus compiled from ``notes/<slug>.rst`` plus a compact
+       ``.. container:: provenance-colophon`` via ``render_provenance_colophon``)
+
+   Usage::
+
+       python -m geometor.hambidge.assemble --check
+       python -m geometor.hambidge.assemble
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.hambidge.assemble.EDITION_SLUG
+   src.geometor.hambidge.assemble.BOOK_DOCSRC
+   src.geometor.hambidge.assemble.IA_BASE_URL
+   src.geometor.hambidge.assemble.KNOWN_BLOCKED_FOLIOS
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.hambidge.assemble.default_repo_root
+   src.geometor.hambidge.assemble.compile_unit_en_body
+   src.geometor.hambidge.assemble.audit_dynamic_symmetry_structure
+   src.geometor.hambidge.assemble.assemble_edition
+   src.geometor.hambidge.assemble.assemble_all
+   src.geometor.hambidge.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'dynamic_symmetry'
+
+
+.. py:data:: BOOK_DOCSRC
+   :value: 'dynamic_symmetry'
+
+
+.. py:data:: IA_BASE_URL
+   :value: 'https://archive.org/details/dynamicsymmetryg00hamb'
+
+
+.. py:data:: KNOWN_BLOCKED_FOLIOS
+   :type:  tuple[str, ...]
+   :value: ('0016', '0026', '0027', '0030', '0032', '0035', '0037', '0058', '0059', '0063', '0076', '0077',...
+
+
+.. py:function:: default_repo_root() -> pathlib.Path
+
+   Return the root directory of the ``geometor/hambidge`` repository.
+
+
+.. py:function:: compile_unit_en_body(unit: dict[str, Any], folios_dir: pathlib.Path, smap_folios: dict[str, Any]) -> str
+
+   Compile de-paginated 1920 Yale English RST body for one canonical unit.
+
+
+.. py:function:: audit_dynamic_symmetry_structure(ed_dir: pathlib.Path, *, smap: dict[str, Any] | None = None) -> dict[str, Any]
+
+   Audit all 222 archival scans, 141 transcriptions, 41 blocked folios, and 247 graphics.
+
+
+.. py:function:: assemble_edition(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Deterministically assemble ``docsrc/dynamic_symmetry/`` from archival folios.
+
+
+.. py:function:: assemble_all(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Assemble all source-backed editions in ``geometor/hambidge``.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entrypoint for ``python -m geometor.hambidge.assemble``.
+
+

@@ -49,6 +49,9 @@ Module Contents
 
    .. py:method:: __post_init__() -> None
 
+      Validate that the root rectangle index ``n`` is positive.
+
+
 
    .. py:property:: quadrance_end
       :type: int
