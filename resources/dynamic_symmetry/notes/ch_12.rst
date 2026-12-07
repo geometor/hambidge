@@ -1,0 +1,19 @@
+:layout: book
+:type: notes
+:title: Chapter Twelve: Static Symmetry — Notes & Concordance
+:canonical_id: DS Ch. XII (Notes)
+:breadcrumb_title: Notes
+:order: 14
+:tracks: English: index | Summary: summary | Notes: notes
+
+Chapter Twelve: Static Symmetry — Notes & Concordance
+=====================================================
+
+.. rubric:: Critical Apparatus, Archival Witness & GEOMETOR Concordance
+
+Historical & Geometric Concordance
+----------------------------------
+
+* **Hambidge's 1902 London Paper**: Marks the chronological genesis of Hambidge's research—initially testing radial static polygons before discovering that fifth-century Attic craft relied predominantly on dynamic area commensurability.
+* **Close-Packing Lattices (``geometor/thompson`` & ``geometor/kepler``)**: The square and triangular circle-packing networks (Figs. 1–2) connect directly to :person:`Johannes Kepler's <kepler>` *Strena seu de Nive Sexangula* (:cite:`kepler:1611`) and :person:`Sir D'Arcy Thompson's <thompson>` cellular partition geometry (:cite:`thompson:1917`).
+* **Archival Witness**: All 9 static-symmetry line diagrams (Figs. 1–9) are preserved as inverted ``archival-plate`` figures; folios ``0188``–``0189`` are transcribed verbatim while ``0187``, ``0190``, and ``0191`` carry transparent archival witness notices.

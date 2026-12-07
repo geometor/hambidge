@@ -1,0 +1,19 @@
+:layout: book
+:type: notes
+:title: Chapter Four: Root Rectangles and Some Vase Forms — Notes & Concordance
+:canonical_id: DS Ch. IV (Notes)
+:breadcrumb_title: Notes
+:order: 6
+:tracks: English: index | Summary: summary | Notes: notes
+
+Chapter Four: Root Rectangles and Some Vase Forms — Notes & Concordance
+=======================================================================
+
+.. rubric:: Critical Apparatus, Archival Witness & GEOMETOR Concordance
+
+Museum Provenance & Archival Notes
+----------------------------------
+
+* **Root-Two Quadratic Field**: Every vessel in Chapter Four operates inside the quadratic field :math:`\mathbb{Q}(\sqrt{2})`, where :math:`1.7071 = 1 + \frac{\sqrt{2}}{2}`, :math:`1.2071 = \frac{1 + \sqrt{2}}{2}`, and :math:`0.7071 = \frac{1}{\sqrt{2}}` yield exact area subdivisions via squares and diagonals.
+* **Curatorial Drawings & Plates**: Includes 4 true-tone museum photograph plates (folios ``0068``, ``0072``, ``0078``, ``0082``) and 19 inverted elevation and schematic diagrams measured and drawn by Dr. L. D. Caskey (Museum of Fine Arts, Boston) and the Metropolitan Museum staff.
+* **Archival Witness**: 15 of 19 content/plate folios are transcribed verbatim; blocked folios ``0063``, ``0076``, ``0077``, and ``0085`` retain full scan links, audit notes, and cropped elevation diagrams (Figs. 14 and 15).

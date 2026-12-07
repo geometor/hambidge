@@ -1,10 +1,819 @@
 {
   "edition": "dynamic_symmetry",
+  "book_docsrc": "dynamic_symmetry",
   "title": "Dynamic Symmetry: The Greek Vase",
   "author": "Jay Hambidge",
   "year": 1920,
   "witness": "ia:dynamicsymmetryg00hamb",
+  "total_scans": 222,
   "status": "transcription_in_progress_41_blocked",
+  "collections": [
+    {
+      "path": "",
+      "title": "Dynamic Symmetry: The Greek Vase",
+      "anchors": [
+        "dynamic-symmetry-index",
+        "dynamic_symmetry-index"
+      ],
+      "meta": {
+        "layout": "book",
+        "type": "book",
+        "navigation": "header",
+        "order": "1",
+        "nav_title": "Dynamic Symmetry",
+        "breadcrumb_title": "Dynamic Symmetry: The Greek Vase",
+        "title": "Dynamic Symmetry: The Greek Vase",
+        "book_title": "Dynamic Symmetry: The Greek Vase",
+        "book_subtitle": "Yale University Press (1920)",
+        "author": "Jay Hambidge",
+        "publisher": "Yale University Press",
+        "location": "New Haven & New York",
+        "year": "1920",
+        "tracks": "English: index | Summary: summary",
+        "folios": "0013, 0014, 0015, 0018, 0022, 0024",
+        "folio": "0014",
+        "kicker": "Yale University Press · 1920 · 12 Chapters & Appendix · 222 Folios · 3 Tracks",
+        "description": "Jay Hambidge's landmark 1920 Yale University Press monograph analyzing classical Greek pottery through root rectangles, orthogonal reciprocals, and the rectangle of the whirling squares.",
+        "excerpt": "Jay Hambidge's 1920 Yale University Press treatise recovering the proportional geometry of Greek pottery—root rectangles, reciprocal diagonals, whirling squares, and 247 museum plates and analytical diagrams.",
+        "card_image": "_static/figures/fig_golden_gnomon_spiral.svg",
+        "media_style": "vector"
+      },
+      "rubric": "Jay Hambidge — New Haven: Yale University Press (1920)",
+      "title_page_lines": [
+        "**Author:** :person:`Jay Hambidge <hambidge>` (1867–1924)",
+        "**First Edition (1920):** *Dynamic Symmetry: The Greek Vase*, New Haven: Yale University Press, MCMXX (161 pp., 16 museum plates, 231 analytical line diagrams; Internet Archive `ia:dynamicsymmetryg00hamb <https://archive.org/details/dynamicsymmetryg00hamb>`__).",
+        "**Digital Scriptorium Codex:** Source-first 3-track edition (*English · Summary · Notes*) assembled deterministically from 222 archival 300-DPI scans."
+      ],
+      "epigraph": {
+        "quote": "“We regard a rectangular area as a space inclosed by lines, and the ends and sides of the majority of root rectangles, because these lines are incommensurable, would now be called irrational. The Greeks, however, put them in the rational class, because these lines are commensurable in square.”",
+        "attribution": ":person:`Jay Hambidge <hambidge>`, :cite:`*Dynamic Symmetry: The Greek Vase* (1920) <hambidge:1920-vase>`, Chapter Two, p. 19"
+      },
+      "separator_before_collection": true,
+      "collection_heading": "Contents",
+      "collection": {
+        "sort": "order",
+        "docs": [
+          "frontmatter/index",
+          "foreword/index",
+          "ch_01/index",
+          "ch_02/index",
+          "ch_03/index",
+          "ch_04/index",
+          "ch_05/index",
+          "ch_06/index",
+          "ch_07/index",
+          "ch_08/index",
+          "ch_09/index",
+          "ch_10/index",
+          "ch_11/index",
+          "ch_12/index",
+          "notes/index",
+          "backmatter/index"
+        ]
+      },
+      "extra_blocks": [
+        "----",
+        "Scholarly Apparatus\n-------------------\n\n* :ref:`People <persons>` — Jay Hambidge, Arthur Harry Church, Euclid, Kepler, Plato, and D'Arcy Thompson.\n* :ref:`Bibliography <bibliography>` — Primary Yale University Press editions and classical sources.\n* :ref:`Glossary <glossary>` — Technical vocabulary of dynamic symmetry, root rectangles, reciprocals, gnomons, and phyllotaxis.",
+        ".. toctree::\n   :maxdepth: 2\n   :hidden:\n   :caption: Dynamic Symmetry: The Greek Vase (1920)\n\n   summary\n   frontmatter/summary\n   frontmatter/notes\n   foreword/summary\n   foreword/notes\n   ch_01/summary\n   ch_01/notes\n   ch_02/summary\n   ch_02/notes\n   ch_03/summary\n   ch_03/notes\n   ch_04/summary\n   ch_04/notes\n   ch_05/summary\n   ch_05/notes\n   ch_06/summary\n   ch_06/notes\n   ch_07/summary\n   ch_07/notes\n   ch_08/summary\n   ch_08/notes\n   ch_09/summary\n   ch_09/notes\n   ch_10/summary\n   ch_10/notes\n   ch_11/summary\n   ch_11/notes\n   ch_12/summary\n   ch_12/notes\n   notes/summary\n   notes/notes\n   backmatter/summary\n   backmatter/notes"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "slug": "frontmatter",
+      "order": 1,
+      "canonical_id": "DS Front Matter",
+      "title": "Front Matter",
+      "nav_title": "Front Matter",
+      "breadcrumb_title": "Front Matter",
+      "rubric": "Yale University Press (1920) — Half-Title, Frontispiece, Title Page, Acknowledgment, Contents & List of Plates",
+      "pages": "prelims",
+      "card_image": "dynamic_symmetry/frontmatter/0013.g1.png",
+      "media_style": "",
+      "anchors": [],
+      "excerpt": "Preliminary leaves of the 1920 Yale University Press edition: Fogg Museum Nolan amphora frontispiece, title-page emblem, Trowbridge publication fund notice, Acknowledgment, printed Contents, and List of Plates.",
+      "folios": [
+        "0008",
+        "0010",
+        "0013",
+        "0014",
+        "0015",
+        "0016",
+        "0018",
+        "0020",
+        "0022",
+        "0024"
+      ]
+    },
+    {
+      "slug": "foreword",
+      "order": 2,
+      "canonical_id": "DS Foreword",
+      "title": "Foreword",
+      "nav_title": "Foreword",
+      "breadcrumb_title": "Foreword",
+      "rubric": "Yale University Press (1920) — Foreword, Vitruvius on Greek Symmetry & Prediction by Edmond Pottier (pp. 7–10)",
+      "pages": "7–10",
+      "card_image": "",
+      "media_style": "",
+      "anchors": [
+        "hambidge-foreword",
+        "static-and-dynamic-en"
+      ],
+      "excerpt": "Hambidge distinguishes active dynamic symmetry from passive static symmetry, tracing Egyptian rope-stretching to Greek art, followed by classical witnesses from Vitruvius and Edmond Pottier's 1906 prediction.",
+      "folios": [
+        "0026",
+        "0027",
+        "0028",
+        "0029"
+      ]
+    },
+    {
+      "slug": "ch_01",
+      "order": 3,
+      "canonical_id": "DS Ch. I",
+      "title": "Chapter One: The Basis of Design in Nature",
+      "nav_title": "Ch. I: Basis of Design",
+      "breadcrumb_title": "Chapter One: The Basis of Design in Nature",
+      "rubric": "Yale University Press (1920), pp. 11–18",
+      "pages": "11–18",
+      "featured": 1,
+      "card_image": "dynamic_symmetry/ch_01/0031.g4.png",
+      "media_style": "dark-plate",
+      "anchors": [
+        "hambidge-plant",
+        "plant-phyllotaxis-en"
+      ],
+      "excerpt": "Derives the rectangular spiral, reciprocal ratios, and summation series of phyllotaxis from the logarithmic spiral in shell and plant growth.",
+      "folios": [
+        "0030",
+        "0031",
+        "0032",
+        "0033",
+        "0034",
+        "0035",
+        "0036",
+        "0037"
+      ]
+    },
+    {
+      "slug": "ch_02",
+      "order": 4,
+      "canonical_id": "DS Ch. II",
+      "title": "Chapter Two: The Root Rectangles",
+      "nav_title": "Ch. II: Root Rectangles",
+      "breadcrumb_title": "Chapter Two: The Root Rectangles",
+      "rubric": "Yale University Press (1920), pp. 19–29",
+      "pages": "19–29",
+      "featured": 2,
+      "card_image": "_static/figures/fig_hambidge_root_rectangles.svg",
+      "media_style": "vector",
+      "anchors": [
+        "hambidge-root-rectangles",
+        "hambidge-reciprocals",
+        "root-rectangles-en"
+      ],
+      "excerpt": "Constructs the root-two, root-three, root-four, root-five, and whirling-square rectangles via Euclidean application of areas, reciprocal diagonals, and Egyptian bas-relief analyses.",
+      "folios": [
+        "0038",
+        "0039",
+        "0040",
+        "0041",
+        "0042",
+        "0043",
+        "0044",
+        "0045",
+        "0046",
+        "0047",
+        "0048"
+      ]
+    },
+    {
+      "slug": "ch_03",
+      "order": 5,
+      "canonical_id": "DS Ch. III",
+      "title": "Chapter Three: The Leaf",
+      "nav_title": "Ch. III: The Leaf",
+      "breadcrumb_title": "Chapter Three: The Leaf",
+      "rubric": "Yale University Press (1920), pp. 30–43",
+      "pages": "30–43",
+      "featured": 3,
+      "card_image": "dynamic_symmetry/ch_03/0049.g1.png",
+      "media_style": "dark-plate",
+      "anchors": [
+        "hambidge-root-five",
+        "hambidge-whirling-squares",
+        "whirling-squares-en"
+      ],
+      "excerpt": "Extracts the compound dynamic ratios of Greek pottery from the regular pentagon, maple-leaf trussing, and Euclid's Book XIII construction of the five regular solids.",
+      "folios": [
+        "0049",
+        "0050",
+        "0051",
+        "0052",
+        "0053",
+        "0054",
+        "0055",
+        "0056",
+        "0057",
+        "0058",
+        "0059",
+        "0060",
+        "0061",
+        "0062"
+      ]
+    },
+    {
+      "slug": "ch_04",
+      "order": 6,
+      "canonical_id": "DS Ch. IV",
+      "title": "Chapter Four: Root Rectangles and Some Vase Forms",
+      "nav_title": "Ch. IV: Root Rectangles & Vases",
+      "breadcrumb_title": "Chapter Four: Root Rectangles and Some Vase Forms",
+      "rubric": "Yale University Press (1920), pp. 44–58",
+      "pages": "44–58",
+      "card_image": "dynamic_symmetry/ch_04/0068.g1.png",
+      "media_style": "",
+      "anchors": [],
+      "excerpt": "Analyzes Greek Nolan amphorae, Boston and New York white-ground pyxides, bronze oinochoai, kylikes, and black-figured hydriae structured on root-two themes.",
+      "folios": [
+        "0063",
+        "0064",
+        "0065",
+        "0066",
+        "0067",
+        "0068",
+        "0070",
+        "0071",
+        "0072",
+        "0074",
+        "0075",
+        "0076",
+        "0077",
+        "0078",
+        "0080",
+        "0081",
+        "0082",
+        "0084",
+        "0085"
+      ]
+    },
+    {
+      "slug": "ch_05",
+      "order": 7,
+      "canonical_id": "DS Ch. V",
+      "title": "Chapter Five: Plato's Most Beautiful Shape",
+      "nav_title": "Ch. V: Plato's Shape",
+      "breadcrumb_title": "Chapter Five: Plato's Most Beautiful Shape",
+      "rubric": "Yale University Press (1920), pp. 59–64",
+      "pages": "59–64",
+      "card_image": "dynamic_symmetry/ch_05/0088.g1.png",
+      "media_style": "dark-plate",
+      "anchors": [],
+      "excerpt": "Examines the root-three rectangle celebrated in Plato's Timaeus through analyses of Boston Nolan amphorae and Yale Stoddard Collection cups and hydriae.",
+      "folios": [
+        "0086",
+        "0087",
+        "0088",
+        "0089",
+        "0090",
+        "0091"
+      ]
+    },
+    {
+      "slug": "ch_06",
+      "order": 8,
+      "canonical_id": "DS Ch. VI",
+      "title": "Chapter Six: A Brygos Kantharos and Other Pottery Examples of Similar Rectangle Shapes",
+      "nav_title": "Ch. VI: Brygos Kantharos",
+      "breadcrumb_title": "Chapter Six: A Brygos Kantharos and Other Pottery Examples of Similar Rectangle Shapes",
+      "rubric": "Yale University Press (1920), pp. 65–74",
+      "pages": "65–74",
+      "featured": 4,
+      "card_image": "dynamic_symmetry/ch_06/0096.g1.png",
+      "media_style": "",
+      "anchors": [],
+      "excerpt": "Dissects the Boston red-figured Brygos kantharos (1.118 double root-five theme), firing-shrinkage tolerances, and related kalpides, lekythoi, and kraters.",
+      "folios": [
+        "0092",
+        "0093",
+        "0094",
+        "0095",
+        "0096",
+        "0098",
+        "0099",
+        "0100",
+        "0101",
+        "0102",
+        "0103"
+      ]
+    },
+    {
+      "slug": "ch_07",
+      "order": 9,
+      "canonical_id": "DS Ch. VII",
+      "title": "Chapter Seven: A Hydria, a Stamnos, a Pyxis and Other Vase Forms",
+      "nav_title": "Ch. VII: Hydria, Stamnos & Pyxis",
+      "breadcrumb_title": "Chapter Seven: A Hydria, a Stamnos, a Pyxis and Other Vase Forms",
+      "rubric": "Yale University Press (1920), pp. 75–90",
+      "pages": "75–90",
+      "card_image": "dynamic_symmetry/ch_07/0104.g1.png",
+      "media_style": "",
+      "anchors": [],
+      "excerpt": "Traces compound whirling-square and root-five themes across the New York bronze hydria and stamnos, Boston dinos and stand, amphorae, perfume vase, and bell krater.",
+      "folios": [
+        "0104",
+        "0106",
+        "0107",
+        "0108",
+        "0110",
+        "0111",
+        "0112",
+        "0113",
+        "0114",
+        "0115",
+        "0116",
+        "0118",
+        "0119",
+        "0120",
+        "0122",
+        "0123",
+        "0124",
+        "0125",
+        "0126",
+        "0128",
+        "0129"
+      ]
+    },
+    {
+      "slug": "ch_08",
+      "order": 10,
+      "canonical_id": "DS Ch. VIII",
+      "title": "Chapter Eight: Further Analyses of Vase Forms",
+      "nav_title": "Ch. VIII: Further Analyses",
+      "breadcrumb_title": "Chapter Eight: Further Analyses of Vase Forms",
+      "rubric": "Yale University Press (1920), pp. 91–104",
+      "pages": "91–104",
+      "card_image": "dynamic_symmetry/ch_08/0140.g1.png",
+      "media_style": "",
+      "anchors": [],
+      "excerpt": "Studies pelikai, psykters, kalpides, and stamnoi in Boston and New York, demonstrating 1.528, 1.309, 1.382, and 1.2764 dynamic subdivisions and meander alignment.",
+      "folios": [
+        "0130",
+        "0131",
+        "0132",
+        "0133",
+        "0134",
+        "0135",
+        "0136",
+        "0137",
+        "0138",
+        "0139",
+        "0140",
+        "0142",
+        "0143",
+        "0144",
+        "0145"
+      ]
+    },
+    {
+      "slug": "ch_09",
+      "order": 11,
+      "canonical_id": "DS Ch. IX",
+      "title": "Chapter Nine: Skyphoi",
+      "nav_title": "Ch. IX: Skyphoi",
+      "breadcrumb_title": "Chapter Nine: Skyphoi",
+      "rubric": "Yale University Press (1920), pp. 105–113",
+      "pages": "105–113",
+      "card_image": "dynamic_symmetry/ch_09/0146.g1.png",
+      "media_style": "",
+      "anchors": [],
+      "excerpt": "Compares classical Greek drinking bowls (skyphoi) across New York, Boston, and Yale, linking horizontal skyphos ratios to inverted Nolan amphora themes.",
+      "folios": [
+        "0146",
+        "0148",
+        "0149",
+        "0150",
+        "0151",
+        "0152",
+        "0153",
+        "0154",
+        "0155",
+        "0156"
+      ]
+    },
+    {
+      "slug": "ch_10",
+      "order": 12,
+      "canonical_id": "DS Ch. X",
+      "title": "Chapter Ten: Kylikes",
+      "nav_title": "Ch. X: Kylikes",
+      "breadcrumb_title": "Chapter Ten: Kylikes",
+      "rubric": "Yale University Press (1920), pp. 114–122",
+      "pages": "114–122",
+      "card_image": "dynamic_symmetry/ch_10/0158.g1.png",
+      "media_style": "",
+      "anchors": [],
+      "excerpt": "Presents L. D. Caskey's statistical table of seventeen red-figured kylikes alongside geometric analyses of handle projection, bowl ratios, and eye-kylix design.",
+      "folios": [
+        "0157",
+        "0158",
+        "0160",
+        "0161",
+        "0162",
+        "0163",
+        "0164",
+        "0165",
+        "0166",
+        "0167"
+      ]
+    },
+    {
+      "slug": "ch_11",
+      "order": 13,
+      "canonical_id": "DS Ch. XI",
+      "title": "Chapter Eleven: Vase Analyses, Continued",
+      "nav_title": "Ch. XI: Vase Analyses, Continued",
+      "breadcrumb_title": "Chapter Eleven: Vase Analyses, Continued",
+      "rubric": "Yale University Press (1920), pp. 123–137",
+      "pages": "123–137",
+      "card_image": "dynamic_symmetry/ch_11/0170.g1.png",
+      "media_style": "",
+      "anchors": [],
+      "excerpt": "Analyzes kantharoi, olpai, oinochoai, a dinos, amphorae, and a series of Boston, New York, and Yale lekythoi measured by L. D. Caskey and P. V. C. Baur.",
+      "folios": [
+        "0168",
+        "0169",
+        "0170",
+        "0172",
+        "0173",
+        "0174",
+        "0175",
+        "0176",
+        "0178",
+        "0179",
+        "0180",
+        "0181",
+        "0182",
+        "0183",
+        "0184",
+        "0185",
+        "0186"
+      ]
+    },
+    {
+      "slug": "ch_12",
+      "order": 14,
+      "canonical_id": "DS Ch. XII",
+      "title": "Chapter Twelve: Static Symmetry",
+      "nav_title": "Ch. XII: Static Symmetry",
+      "breadcrumb_title": "Chapter Twelve: Static Symmetry",
+      "rubric": "Yale University Press (1920), pp. 138–142",
+      "pages": "138–142",
+      "card_image": "dynamic_symmetry/ch_12/0188.g1.png",
+      "media_style": "dark-plate",
+      "anchors": [],
+      "excerpt": "Contrasts passive radial static symmetry based on equilateral triangles, squares, and circle packing with the dynamic area-based geometry of classical Greek art.",
+      "folios": [
+        "0187",
+        "0188",
+        "0189",
+        "0190",
+        "0191"
+      ]
+    },
+    {
+      "slug": "notes",
+      "order": 15,
+      "canonical_id": "DS Appendix",
+      "title": "Appendix: Notes",
+      "nav_title": "Appendix: Notes",
+      "breadcrumb_title": "Appendix: Notes",
+      "rubric": "Yale University Press (1920) — Notes I–XIV & R. C. Archibald's Mathematical Appendices (pp. 143–161)",
+      "pages": "143–161",
+      "card_image": "",
+      "media_style": "",
+      "anchors": [],
+      "excerpt": "Fourteen historical and mathematical notes covering Egyptian temple cording, R. C. Archibald's treatises on the logarithmic spiral, golden section, and Fibonacci series, Plato's Theaetetus, and the duplication of the cube.",
+      "folios": [
+        "0192",
+        "0193",
+        "0194",
+        "0195",
+        "0196",
+        "0197",
+        "0198",
+        "0199",
+        "0200",
+        "0201",
+        "0202",
+        "0203",
+        "0204",
+        "0205",
+        "0206",
+        "0207",
+        "0208",
+        "0209",
+        "0210"
+      ]
+    },
+    {
+      "slug": "backmatter",
+      "order": 16,
+      "canonical_id": "DS Colophon",
+      "title": "Colophon",
+      "nav_title": "Colophon",
+      "breadcrumb_title": "Colophon",
+      "rubric": "Yale University Press (1920), p. [162]",
+      "pages": "[162]",
+      "card_image": "",
+      "media_style": "",
+      "anchors": [],
+      "excerpt": "Printer's colophon of the 1920 Yale University Press first edition, printed in the United States of America.",
+      "folios": [
+        "0211"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "slug": "frontmatter",
+      "title": "Front Matter",
+      "folios": [
+        "0008",
+        "0010",
+        "0013",
+        "0014",
+        "0015",
+        "0016",
+        "0018",
+        "0020",
+        "0022",
+        "0024"
+      ]
+    },
+    {
+      "slug": "foreword",
+      "title": "Foreword",
+      "folios": [
+        "0026",
+        "0027",
+        "0028",
+        "0029"
+      ]
+    },
+    {
+      "slug": "ch_01",
+      "title": "Chapter One: The Basis of Design in Nature",
+      "folios": [
+        "0030",
+        "0031",
+        "0032",
+        "0033",
+        "0034",
+        "0035",
+        "0036",
+        "0037"
+      ]
+    },
+    {
+      "slug": "ch_02",
+      "title": "Chapter Two: The Root Rectangles",
+      "folios": [
+        "0038",
+        "0039",
+        "0040",
+        "0041",
+        "0042",
+        "0043",
+        "0044",
+        "0045",
+        "0046",
+        "0047",
+        "0048"
+      ]
+    },
+    {
+      "slug": "ch_03",
+      "title": "Chapter Three: The Leaf",
+      "folios": [
+        "0049",
+        "0050",
+        "0051",
+        "0052",
+        "0053",
+        "0054",
+        "0055",
+        "0056",
+        "0057",
+        "0058",
+        "0059",
+        "0060",
+        "0061",
+        "0062"
+      ]
+    },
+    {
+      "slug": "ch_04",
+      "title": "Chapter Four: Root Rectangles and Some Vase Forms",
+      "folios": [
+        "0063",
+        "0064",
+        "0065",
+        "0066",
+        "0067",
+        "0068",
+        "0070",
+        "0071",
+        "0072",
+        "0074",
+        "0075",
+        "0076",
+        "0077",
+        "0078",
+        "0080",
+        "0081",
+        "0082",
+        "0084",
+        "0085"
+      ]
+    },
+    {
+      "slug": "ch_05",
+      "title": "Chapter Five: Plato's Most Beautiful Shape",
+      "folios": [
+        "0086",
+        "0087",
+        "0088",
+        "0089",
+        "0090",
+        "0091"
+      ]
+    },
+    {
+      "slug": "ch_06",
+      "title": "Chapter Six: A Brygos Kantharos and Other Pottery Examples of Similar Rectangle Shapes",
+      "folios": [
+        "0092",
+        "0093",
+        "0094",
+        "0095",
+        "0096",
+        "0098",
+        "0099",
+        "0100",
+        "0101",
+        "0102",
+        "0103"
+      ]
+    },
+    {
+      "slug": "ch_07",
+      "title": "Chapter Seven: A Hydria, a Stamnos, a Pyxis and Other Vase Forms",
+      "folios": [
+        "0104",
+        "0106",
+        "0107",
+        "0108",
+        "0110",
+        "0111",
+        "0112",
+        "0113",
+        "0114",
+        "0115",
+        "0116",
+        "0118",
+        "0119",
+        "0120",
+        "0122",
+        "0123",
+        "0124",
+        "0125",
+        "0126",
+        "0128",
+        "0129"
+      ]
+    },
+    {
+      "slug": "ch_08",
+      "title": "Chapter Eight: Further Analyses of Vase Forms",
+      "folios": [
+        "0130",
+        "0131",
+        "0132",
+        "0133",
+        "0134",
+        "0135",
+        "0136",
+        "0137",
+        "0138",
+        "0139",
+        "0140",
+        "0142",
+        "0143",
+        "0144",
+        "0145"
+      ]
+    },
+    {
+      "slug": "ch_09",
+      "title": "Chapter Nine: Skyphoi",
+      "folios": [
+        "0146",
+        "0148",
+        "0149",
+        "0150",
+        "0151",
+        "0152",
+        "0153",
+        "0154",
+        "0155",
+        "0156"
+      ]
+    },
+    {
+      "slug": "ch_10",
+      "title": "Chapter Ten: Kylikes",
+      "folios": [
+        "0157",
+        "0158",
+        "0160",
+        "0161",
+        "0162",
+        "0163",
+        "0164",
+        "0165",
+        "0166",
+        "0167"
+      ]
+    },
+    {
+      "slug": "ch_11",
+      "title": "Chapter Eleven: Vase Analyses, Continued",
+      "folios": [
+        "0168",
+        "0169",
+        "0170",
+        "0172",
+        "0173",
+        "0174",
+        "0175",
+        "0176",
+        "0178",
+        "0179",
+        "0180",
+        "0181",
+        "0182",
+        "0183",
+        "0184",
+        "0185",
+        "0186"
+      ]
+    },
+    {
+      "slug": "ch_12",
+      "title": "Chapter Twelve: Static Symmetry",
+      "folios": [
+        "0187",
+        "0188",
+        "0189",
+        "0190",
+        "0191"
+      ]
+    },
+    {
+      "slug": "notes",
+      "title": "Appendix: Notes",
+      "folios": [
+        "0192",
+        "0193",
+        "0194",
+        "0195",
+        "0196",
+        "0197",
+        "0198",
+        "0199",
+        "0200",
+        "0201",
+        "0202",
+        "0203",
+        "0204",
+        "0205",
+        "0206",
+        "0207",
+        "0208",
+        "0209",
+        "0210"
+      ]
+    },
+    {
+      "slug": "backmatter",
+      "title": "Colophon",
+      "folios": [
+        "0211"
+      ]
+    }
+  ],
   "folios": {
     "0001": {
       "status": "skipped",
@@ -1560,284 +2369,5 @@
       "section": "backmatter",
       "graphics_count": 0
     }
-  },
-  "sections": [
-    {
-      "slug": "frontmatter",
-      "title": "Front Matter",
-      "folios": [
-        "0008",
-        "0010",
-        "0013",
-        "0014",
-        "0015",
-        "0016",
-        "0018",
-        "0020",
-        "0022",
-        "0024"
-      ]
-    },
-    {
-      "slug": "foreword",
-      "title": "Foreword, Vitruvius & Pottier",
-      "folios": [
-        "0026",
-        "0027",
-        "0028",
-        "0029"
-      ]
-    },
-    {
-      "slug": "ch_01",
-      "title": "Chapter One: The Basis of Design in Nature",
-      "folios": [
-        "0030",
-        "0031",
-        "0032",
-        "0033",
-        "0034",
-        "0035",
-        "0036",
-        "0037"
-      ]
-    },
-    {
-      "slug": "ch_02",
-      "title": "Chapter Two: The Root Rectangles",
-      "folios": [
-        "0038",
-        "0039",
-        "0040",
-        "0041",
-        "0042",
-        "0043",
-        "0044",
-        "0045",
-        "0046",
-        "0047",
-        "0048"
-      ]
-    },
-    {
-      "slug": "ch_03",
-      "title": "Chapter Three: The Leaf",
-      "folios": [
-        "0049",
-        "0050",
-        "0051",
-        "0052",
-        "0053",
-        "0054",
-        "0055",
-        "0056",
-        "0057",
-        "0058",
-        "0059",
-        "0060",
-        "0061",
-        "0062"
-      ]
-    },
-    {
-      "slug": "ch_04",
-      "title": "Chapter Four: Root Rectangles and Some Vase Forms",
-      "folios": [
-        "0063",
-        "0064",
-        "0065",
-        "0066",
-        "0067",
-        "0068",
-        "0070",
-        "0071",
-        "0072",
-        "0074",
-        "0075",
-        "0076",
-        "0077",
-        "0078",
-        "0080",
-        "0081",
-        "0082",
-        "0084",
-        "0085"
-      ]
-    },
-    {
-      "slug": "ch_05",
-      "title": "Chapter Five: Plato's Most Beautiful Shape",
-      "folios": [
-        "0086",
-        "0087",
-        "0088",
-        "0089",
-        "0090",
-        "0091"
-      ]
-    },
-    {
-      "slug": "ch_06",
-      "title": "Chapter Six: A Brygos Kantharos and Other Pottery Examples",
-      "folios": [
-        "0092",
-        "0093",
-        "0094",
-        "0095",
-        "0096",
-        "0098",
-        "0099",
-        "0100",
-        "0101",
-        "0102",
-        "0103"
-      ]
-    },
-    {
-      "slug": "ch_07",
-      "title": "Chapter Seven: A Hydria, A Stamnos, A Pyxis and Other Vase Forms",
-      "folios": [
-        "0104",
-        "0106",
-        "0107",
-        "0108",
-        "0110",
-        "0111",
-        "0112",
-        "0113",
-        "0114",
-        "0115",
-        "0116",
-        "0118",
-        "0119",
-        "0120",
-        "0122",
-        "0123",
-        "0124",
-        "0125",
-        "0126",
-        "0128",
-        "0129"
-      ]
-    },
-    {
-      "slug": "ch_08",
-      "title": "Chapter Eight: Further Analyses of Vase Forms",
-      "folios": [
-        "0130",
-        "0131",
-        "0132",
-        "0133",
-        "0134",
-        "0135",
-        "0136",
-        "0137",
-        "0138",
-        "0139",
-        "0140",
-        "0142",
-        "0143",
-        "0144",
-        "0145"
-      ]
-    },
-    {
-      "slug": "ch_09",
-      "title": "Chapter Nine: Skyphoi",
-      "folios": [
-        "0146",
-        "0148",
-        "0149",
-        "0150",
-        "0151",
-        "0152",
-        "0153",
-        "0154",
-        "0155",
-        "0156"
-      ]
-    },
-    {
-      "slug": "ch_10",
-      "title": "Chapter Ten: Kylikes",
-      "folios": [
-        "0157",
-        "0158",
-        "0160",
-        "0161",
-        "0162",
-        "0163",
-        "0164",
-        "0165",
-        "0166",
-        "0167"
-      ]
-    },
-    {
-      "slug": "ch_11",
-      "title": "Chapter Eleven: Vase Analyses, Continued",
-      "folios": [
-        "0168",
-        "0169",
-        "0170",
-        "0172",
-        "0173",
-        "0174",
-        "0175",
-        "0176",
-        "0178",
-        "0179",
-        "0180",
-        "0181",
-        "0182",
-        "0183",
-        "0184",
-        "0185",
-        "0186"
-      ]
-    },
-    {
-      "slug": "ch_12",
-      "title": "Chapter Twelve: Static Symmetry",
-      "folios": [
-        "0187",
-        "0188",
-        "0189",
-        "0190",
-        "0191"
-      ]
-    },
-    {
-      "slug": "notes",
-      "title": "Appendix: Notes (I–XIV)",
-      "folios": [
-        "0192",
-        "0193",
-        "0194",
-        "0195",
-        "0196",
-        "0197",
-        "0198",
-        "0199",
-        "0200",
-        "0201",
-        "0202",
-        "0203",
-        "0204",
-        "0205",
-        "0206",
-        "0207",
-        "0208",
-        "0209",
-        "0210"
-      ]
-    },
-    {
-      "slug": "backmatter",
-      "title": "Colophon",
-      "folios": [
-        "0211"
-      ]
-    }
-  ]
+  }
 }

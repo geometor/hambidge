@@ -1,0 +1,18 @@
+:layout: book
+:type: notes
+:title: Chapter Eleven: Vase Analyses, Continued — Notes & Concordance
+:canonical_id: DS Ch. XI (Notes)
+:breadcrumb_title: Notes
+:order: 13
+:tracks: English: index | Summary: summary | Notes: notes
+
+Chapter Eleven: Vase Analyses, Continued — Notes & Concordance
+==============================================================
+
+.. rubric:: Critical Apparatus, Archival Witness & GEOMETOR Concordance
+
+Curatorial Collaborations & Archival Notes
+------------------------------------------
+
+* **Yale Stoddard Collection & P. V. C. Baur**: Features two true-tone museum plates from the Stoddard Collection at Yale—Early Black-Figured Lekythos (folio ``0170``) and Black Glaze Oinochoe (folio ``0176``)—alongside drawings measured by Prof. Paul V. C. Baur (Yale), Dr. L. D. Caskey (Boston), and the Metropolitan Museum staff.
+* **Archival Witness**: 16 of 17 folios transcribed verbatim (only opening folio ``0168`` is blocked, with its Fig. 1 Boston kantharos elevation diagram cleanly embedded); 2 true-tone plates and 16 inverted diagrams preserved in full.

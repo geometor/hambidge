@@ -1,0 +1,18 @@
+:layout: book
+:type: notes
+:title: Chapter Ten: Kylikes — Notes & Concordance
+:canonical_id: DS Ch. X (Notes)
+:breadcrumb_title: Notes
+:order: 12
+:tracks: English: index | Summary: summary | Notes: notes
+
+Chapter Ten: Kylikes — Notes & Concordance
+==========================================
+
+.. rubric:: Critical Apparatus, Archival Witness & GEOMETOR Concordance
+
+Statistical Corpus & Archival Notes
+-----------------------------------
+
+* **Caskey's Red-Figured Kylix Table (Folio 0160, p. 115)**: Preserves Dr. L. D. Caskey's full seventeen-vessel statistical table in native RST grid-table form, documenting Museum accession numbers, overall ratios, bowl, foot, stem, base-of-stem, and handle-projection measurements across twelve :math:`\phi/\sqrt{5}` cups and five :math:`\sqrt{2}` cups—the quantitative precursor to Caskey's *Geometry of Greek Vases* (Boston, 1922).
+* **Archival Witness**: 9 of 10 folios transcribed verbatim, with 1 true-tone museum plate (folio ``0158``, Boston black-figured eye kylix) and 13 inverted analytical diagrams (including Fig. 5 on blocked folio ``0163``).

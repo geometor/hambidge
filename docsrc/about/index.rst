@@ -13,7 +13,7 @@ About This Edition
 
 the theorist of design whose Dynamic Symmetry uncovered root rectangles, whirling squares, and commensurable area proportions in Greek art and phyllotaxis
 
-Primary Digital Scriptorium codex for *The Elements of Dynamic Symmetry* (Jay Hambidge), structured under :ref:`dynamic_symmetry-index` with prosopographical and bibliographic apparatus in :ref:`persons` and :ref:`bibliography`.
+Primary Digital Scriptorium codex for *Dynamic Symmetry: The Greek Vase* (Jay Hambidge, Yale University Press, 1920), structured under :ref:`dynamic_symmetry-index` with prosopographical and bibliographic apparatus in :ref:`persons` and :ref:`bibliography`.
 
 
 The GEOMETOR Mission

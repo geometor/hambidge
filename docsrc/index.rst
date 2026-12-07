@@ -12,14 +12,14 @@ Jay Hambidge
    :alt: Jay Hambidge Medallion
    :class: repo-medallion-hero
 
-**Jay Hambidge** (1867–1924) rediscovered the proportional grammar of *Dynamic Symmetry*, showing how root rectangles (:math:`\sqrt{2}, \sqrt{3}, \sqrt{4}, \sqrt{5}`), orthogonal reciprocals, and the rectangle of the whirling squares unite Greek vase and temple design with the phyllotaxis of living plants. Rather than measuring shapes by linear fractions, Hambidge illuminated the ancient insight of commensurability in square. This digital archive presents his foundational 1919–1920 *Diagonal* lessons and *Greek Vase* synthesis in a synchronized three-track edition with calibrated vector figures.
+**Jay Hambidge** (1867–1924) rediscovered the proportional grammar of *Dynamic Symmetry*, showing how root rectangles (:math:`\sqrt{2}, \sqrt{3}, \sqrt{4}, \sqrt{5}`), orthogonal reciprocals, and the rectangle of the whirling squares unite Greek vase and temple design with the phyllotaxis of living plants. Rather than measuring shapes by linear fractions, Hambidge illuminated the ancient insight of commensurability in square. This digital archive presents his landmark 1920 Yale University Press monograph *Dynamic Symmetry: The Greek Vase*—complete with 16 museum plates and 231 analytical line diagrams—in a synchronized three-track Book Codex.
 
 Books in This Collection
 ------------------------
 
 .. card:: dynamic_symmetry/index
    :layout: hero
-   :highlights: Static & Dynamic Symmetry <dynamic_symmetry/static_and_dynamic/index>, The Whirling Squares <dynamic_symmetry/whirling_squares/index>
+   :highlights: Ch. I: Basis of Design <dynamic_symmetry/ch_01/index>, Ch. II: Root Rectangles <dynamic_symmetry/ch_02/index>, Ch. VI: Brygos Kantharos <dynamic_symmetry/ch_06/index>
 
 Key Features
 ------------
