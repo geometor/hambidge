@@ -1,0 +1,7 @@
+.. figure:: 0074.g1.png
+   :alt: Geometric elevation drawing Fig. 12 of the white-ground pyxis in the Metropolitan Museum, New York, showing diagonal construction grid and interior points A and B marking lid thickness
+   :class: archival-plate
+
+   Fig. 12. Drawing of Pyxis in the Metropolitan Museum, New York. (Measurements checked by member Museum Staff.)
+
+The Fifth Century B. C. bronze oinochoe, Fig. 13, 99.485 in the Museum of Fine Arts, Boston, in its plan scheme, is another admirable illustration of the Greek method of arranging a theme in area. The jug was measured and drawn by Dr. Caskey, before an analysis of the shape was made. The containing rectangle is a root-two shape, and all details are determined by a consistent arrangement of the elements of this figure. The diagonals and perpendiculars are drawn to the overall shape and a square described in the center of the root-two figure AB. This square is CD, the side of which is equal to the width of the lip of the vase. The diagonals of the whole cut the sides of this square at E and F. This determines the area CF, equal to two squares, EG, FH, and the root-two figure HI. A line drawn from J to C cuts the side of the square GE at K. The line KLM divides the area of this square into two squares, CL, LI, and two root-two figures, GL and LE. The center of the square CL, fixes the top of the lip;

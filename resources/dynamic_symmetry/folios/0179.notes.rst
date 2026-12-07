@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``130``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Continues Chapter XI (``ch_11``).
+- **Print condition:** Light marginal foxing; diagram lines, fine labels, and body prose fully legible.
+- **Cross-folio continuity:** Bottom line ends mid-sentence (``The Greek designers``, continuing on p. 131 / folio ``0180``).
+- **Figures:**
+  - ``0179.g1.png`` — Fig. 9, Boston Amphora 10.178 (``[592, 194, 1241, 1204]``, 649 × 1010 px).

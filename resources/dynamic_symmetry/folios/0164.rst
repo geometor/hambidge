@@ -1,0 +1,15 @@
+.. figure:: 0164.g1.png
+   :alt: Fig. 6. Kylix 06.1021.167, Metropolitan Museum, New York.
+   :class: archival-plate
+
+   Fig. 6. Kylix 06.1021.167, Metropolitan Museum, New York. (Measured and drawn by the Museum Staff.)
+
+.. figure:: 0164.g2.png
+   :alt: Fig. 7. Boston Kylix 95.35.
+   :class: archival-plate
+
+   Fig. 7. Boston Kylix 95.35. (Measured, drawn and analyzed by L. D. Caskey.)
+
+A large kylix, 95.35 in the Boston Museum, Fig. 7, has an overall area of 3.090 or five whirling square rectangles, :math:`.618 \times 5 = 3.090`. The bowl area is four whirling square rectangles or 2.472. This latter fraction subtracted from 3.090 equals .618, therefore the handle areas are each composed of two whirling square rectangles. In the whirling square rectangle BC the line representing the width of the foot passes through the point D. Therefore the foot width is equal to the end of an area represented by two root-five rectangles. AB is one of these.
+
+The overall ratio of the black-figured kylix, 06.1097 in the Metropolitan Museum, New York, Fig. 8, is 2.472 or .618 multiplied by 4. The bowl ratio is 1.854 or .618 multiplied by 3. AB is the major square in the reciprocal BC of the whirling square rectangle BD.

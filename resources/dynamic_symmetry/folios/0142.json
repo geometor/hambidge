@@ -1,0 +1,25 @@
+{
+  "folio": "0142",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "page": "101",
+  "section": "ch_08",
+  "role": "body",
+  "kind": "body",
+  "skip": false,
+  "running_header": "DYNAMIC SYMMETRY",
+  "language": "en",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0142.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [196, 464, 1056, 738],
+      "size": [1056, 738],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Fig. 20."
+    }
+  ]
+}

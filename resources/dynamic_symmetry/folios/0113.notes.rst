@@ -1,0 +1,8 @@
+Folio 0113 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed p. 80 (running header ``DYNAMIC SYMMETRY``).
+- **Continuity**: Opens mid-sentence continuing from p. 79 (``.309 or two rectangles of the whirling squares.``); ends mid-sentence continuing to p. 81 (``...that explanation is``).
+- **Line-break de-hyphenation**: ``mul-tiplying`` -> ``multiplying``.
+- **Math & caption typography**: Printed ``.691 x 4.`` encoded as ``:math:`.691 \times 4`.``; labels ``Fig. 6a.`` and ``Fig. 6b.`` set ``a`` and ``b`` in italics above the shared two-line caption.
+- **Graphics**: Two side-by-side black-on-white line diagrams cropped separately: ``0113.g1.png`` (Fig. 6a, Nolan Amphora 01.16) and ``0113.g2.png`` (Fig. 6b, Nolan Amphora 01.18; right border reaches right scan edge ``x=1600``).

@@ -1,0 +1,41 @@
+:folio: 0202
+:page: 153
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Pacioli’s work was doubtless influential in inspiring a certain amount of mysticism in the consideration of golden section by later writers. In a work published in 1569, P. Ramus associates the Trinity with the three parts of golden section. A little later Clavius wrote of its “god-like proportions.” As noted above Kepler declared himself similarly. He said also: “Geometry has two great treasures, one is the Theorem of Pythagoras, the other the division of a line into extreme and mean ratio; the first we may compare to a measure of gold, the second we may name a precious jewel.”\ [#f0202_1]_
+
+In the Thirteenth Century Campanus proved (in his edition of Euclid’s Elements, bk. IX, prop. 16) that golden section was irrational. His argument (by mathematical induction) was reproduced in algebraic notation by Genocchi and by Cantor.\ [#f0202_2]_
+
+There is an interesting passage on golden section by Albert Girard in his edition of Stevin’s works.\ [#f0202_3]_ Girard gives a method of expressing the ratio of the segments of a line (cut in golden section) in rational numbers that converge to the true ratio. For this purpose he takes the sequence
+
+.. math::
+
+   \text{(1)} \qquad 0, 1, 1, 2, 3, 5, 8, 13, 21, \ldots,
+
+every term of which (after the second) is equal to the sum of the two terms that precede it, and says, after Kepler, any number in this progression has to the following the same ratios (nearly) that any other has to that which follows it. Thus 5 has to 8 nearly the same ratio that 8 has to 13; consequently any three consecutive numbers such as 8, 13, 21 nearly express the segments of a line cut in golden section. Since the fractions
+
+.. math::
+
+   \text{(2)} \qquad \frac{1}{1}, \frac{1}{2}, \frac{2}{3}, \frac{3}{5}, \frac{5}{8}, \frac{8}{13}, \frac{13}{21}, \cdots
+
+are the various convergents of the continued fraction
+
+.. math::
+
+   \frac{\sqrt{5} - 1}{2} = \cfrac{1}{1 + \cfrac{1}{1 + \cfrac{1}{1 \ldots}}},
+
+Maupin reasons with force (after taking into account all which follows in the note) that Girard was probably familiar with the elements of continued fractions. Simson interprets Girard’s reasoning differently.
+
+For mathematical treatment of problems in golden section, in ordinary or generalized form, see also the papers by C. Thiry\ [#f0202_4]_ and R. E. Anderson,\ [#f0202_5]_ E. Catalan’s “*Théorèmes et Problèmes de*
+
+.. [#f0202_1] Exact references to sources, and some quotations from originals, are given in (1) J. Tropfke, *Geschichte der Elementar-Mathematik*, Band 2, Leipzig, Veit, 1903; (2) F. Sonnenburg, *Der goldne Schnitt. Beitrag zur Geschichte der Mathematik und ihre Anwendung.* (Progr.), Bonn, 1881. (Not always reliable.) *Cf.* ftn. 4, p. 155.
+
+.. [#f0202_2] *Annali di scienze matematiche e fisiche* (Tortolini), vol. 6, 1855, pp. 307–308; also M. Cantor, *Vorlesungen über Geschichte der Mathematik*, vol. 2, 2. ed., 1900, pp. 105–106; see also *American Mathematical Monthly*, vol. 25, 1918, p. 197, and *Bulletin of the American Mathematical Society*, vol. 15, 1909, p. 408.
+
+.. [#f0202_3] *Les œuvres mathématiques de Simon Stevin* . . . le tout revu, corrigé et augmenté par A. Girard. Leyde, 1634, pp. 169–170. The passage in question is reprinted with commentary in G. Maupin, *Opinions et Curiostés touchant la Mathématique* (deuxième série), Paris, 1902, pp. 203–209. It has been discussed also by R. Simson, *Philosophical Transactions*, 1753, vol. 48, pp. 368–377; see “Reflexions sur la préface d’un mémoire de Lagrange intitulé: ‘Solution d’un problème d’arithmétique’ ” by J. Plana, *Memoire della r. accademia d. scienze di Torino*, series 2, vol. 20, Torino, 1863, especially pp. 89–92.
+
+.. [#f0202_4] C. Thiry, “Quelques propriétés d’une droite partagée en moyenne et extrême raison,” *Mathesis*, 1894, vol. 14, pp. 22–24.
+
+.. [#f0202_5] “Extension of the medial section problem and derivation of a hyperbolic graph,” *Proceedings of the Edinburgh Mathematical Society*, 1897, Vol. 15, pp. 65–69.

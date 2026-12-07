@@ -1,0 +1,26 @@
+:folio: 0056
+:page: 37
+:section: ch_03
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+The area AB in Fig. 22\ *a* is a whirling square rectangle, 1.809 on the side and 1.118 on the end. CB is the major square of this rectangle. The shape DE is the ratio 1.2764, *i. e.*, .691 divided into .882. Of this area .691 by .691 makes a square, and .191, the difference between .691 and .882, divided into .691 furnishes 3.618, *i. e.*, a whirling square rectangle plus two squares. The area BD, .882 by 1.118, supplies the ratio 1.267. This ratio is more easily recognized if we consider its reciprocal .7888. Four root-five rectangle reciprocals equal the ratio 1.7888, .4472 multiplied by four. .7888, therefore, is four root-five rectangles minus one.
+
+It is a beautiful shape and may be obtained readily from the whirling square rectangle. This particular ratio was discovered independently by Wm. Sergeant Kendall, in the form of overlapping whirling square rectangles creating a root-five rectangle by their union as in Fig. 22\ *b*.
+
+.. picture:: 0056.g1.png
+   :alt: Fig. 22a — Pentagonal subdivision showing whirling square rectangle AB (1.809/1.118 = 1.618), area DE (1.2764), and area BD (1.267)
+   :caption: Fig. 22a.
+   :class: archival-plate
+
+.. picture:: 0056.g2.png
+   :alt: Fig. 22b — Overlapping whirling square rectangles forming a root-five rectangle by their union (Kendall construction)
+   :caption: Fig. 22b.
+   :class: archival-plate
+
+The area AB in Fig. 23 is composed of two squares and two root-five rectangles, or the ratio 2.8944, *i. e.*, 1.4472 multiplied by two; .691 divided into 2.000. The fraction is not quite .691, but this number is sufficiently close for all practical purposes. BC and CD are two equal areas each composed of a square and two whirling square rectangles, *i. e.*, each has a ratio of 1.309.
+
+.. picture:: 0056.g3.png
+   :alt: Fig. 23 — Pentagonal construction dividing the square into strip AB (ratio 2.8944, width .691) and two equal 1.309 rectangles BC and CD
+   :caption: Fig. 23.
+   :class: archival-plate

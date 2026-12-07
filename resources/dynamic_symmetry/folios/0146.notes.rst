@@ -1,0 +1,9 @@
+Folio 0146 (Tipped-in Plate facing Page 105) — Diplomatic Notes
+===============================================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: Unnumbered tipped-in glossy plate leaf (facing Chapter Nine: Skyphoi, p. 105); no running header.
+- **Section**: ``ch_09`` (Chapter Nine: Skyphoi); ``role: plate``.
+- **Graphics**: ``0146.g1.png`` — museum halftone photographic plate of a black-figured skyphos in the Metropolitan Museum, New York. Printed broadside (rotated 90 degrees counterclockwise on the leaf) inside a thin black border rule at scan ``bbox: [159, 319, 1166, 1839]``; cropped cleanly and rotated 90 degrees clockwise to upright landscape orientation (``size: [1839, 1166]``) for reader display. Configured with ``kind: plate``, ``publish_png: true``, ``invert_png: false``, ``:class: museum-plate``.
+- **Printed Caption Layout**: Three vertical lines along the right edge of the scan: ``A BLACK-FIGURED SKYPHOS, METROPOLITAN MUSEUM, NEW YORK`` (all caps), ``(See Adams Skyphos in the Boston Museum)`` (italic), ``A theme in three whirling square rectangles`` (roman).
+- **Continuity**: Tipped-in plate introducing Chapter Nine (Skyphoi); its blank verso follows on Folio ``0147``.

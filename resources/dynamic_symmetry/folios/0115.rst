@@ -1,0 +1,14 @@
+:folio: 0115
+:page: 82
+:section: ch_07
+:kind: body
+:role: body
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+the plan of the Parthenon. The general theme in this case is a division of 1.4472 by four. One-fourth of 1.4472 is .3618. This ratio of .3618 is the reciprocal of 2.764. One-fourth of 2.764 is .691, which is the reciprocal of 1.4472, *i. e.*, a square and a root-five rectangle. If the area of 1.4472 is divided by four, both side and end, sixteen squares and sixteen root-five rectangles result. If the width of the foot is considered as the end of the rectangle AB, this rectangle is composed of four root-five rectangles, AE, EF, FG and GH, or the ratio 1.7888, *i. e.*, .4472 multiplied by four, and each root-five rectangle is constructed in the center of a 2.764 rectangle. If the width of the lip is considered as the end of the rectangle CD, this shape is composed of four root-four rectangles. A root-four rectangle is composed of two squares, and each root-four rectangle is constructed in the center of a root-five rectangle and a 2.764 rectangle. If the bowl of the dinos is
+
+.. picture:: 0115.g1.png
+   :alt: Amphora 12.236.1 Metropolitan Museum, New York (drawn and measured by the Museum Staff)
+   :caption: Fig. 8. Amphora 12.236.1 Metropolitan Museum, New York. (Drawn and measured by the Museum Staff.)
+   :class: archival-plate

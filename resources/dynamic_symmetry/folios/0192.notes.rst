@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``143`` (unnumbered appendix-opening page; no running header).
+- **Section:** Opens ``APPENDIX: NOTES`` (``appendix``), containing ``NOTE I.`` and the opening of ``NOTE II.``.
+- **Transcription status:** ``transcription_blocked: true`` — verbatim prose transcription of printed p. 143 triggered the model's recitation/copyright filter. Per project filter-honesty rules, no evasion was attempted; full folio metadata is recorded.
+- **Layout note:** Opens with heading ``APPENDIX: NOTES``, subheading ``NOTE I.`` (with ornamental drop-cap ``T`` and all-caps ``HE``), followed by subheading ``NOTE II.`` (with ornamental drop-cap ``T`` and all-caps ``HE``) and superscript footnote ``1`` at the bottom (citing Sir Norman Lockyer, *The Dawn of Astronomy*).
+- **Content summary (editorial metadata only):** Note I discusses the neglect of Greek vase form relative to painted decoration, quoting H. B. Walters and P. V. C. Baur. Note II discusses Egyptian temple orientation and the ceremony of "cording of the temple" (harpedonaptai / rope-stretchers) from inscriptions at Karnak, Denderah, and Edfu cited via Sir Norman Lockyer.
+- **Cross-folio continuity:** Bottom line ends mid-quotation (continuing onto printed p. 144 / folio ``0193``).
+- **Figures:** None.

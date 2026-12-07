@@ -1,0 +1,6 @@
+Folio 0007 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Condition & Content**: Blank preliminary leaf verso facing the half-title leaf; aged paper mottling and edge darkening.
+- **Role**: ``blank`` (skipped in codex assembly).

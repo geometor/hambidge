@@ -1,0 +1,12 @@
+:folio: 0126
+:page:
+:section: ch_07
+:kind: plate
+:role: plate
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0126.g1.png
+   :alt: A Large Bell Krater with Lug Handles, Museum of Fine Arts, Boston (Actaeon Krater)
+   :caption: A LARGE BELL KRATER WITH LUG HANDLES, MUSEUM OF FINE ARTS, BOSTON — This vase is known as the Actaeon Krater
+   :class: museum-plate

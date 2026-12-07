@@ -1,0 +1,49 @@
+{
+  "folio": "0094",
+  "printed_page": "67",
+  "section": "ch_06",
+  "sections_present": [
+    "ch_06"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "0094.g1",
+      "file": "0094.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        563,
+        442,
+        375,
+        329
+      ],
+      "figure_number": "6",
+      "label": "Fig. 6. Whirling square rectangle applied to double root-five rectangle",
+      "caption": "Fig. 6.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0094.g2",
+      "file": "0094.g2.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        582,
+        1414,
+        357,
+        323
+      ],
+      "figure_number": "7",
+      "label": "Fig. 7. Excess areas and eye C of whirling square rectangle AB fixing foot width",
+      "caption": "Fig. 7.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

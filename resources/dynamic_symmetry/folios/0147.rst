@@ -1,0 +1,10 @@
+:folio: 0147
+:page: unnumbered
+:section: ch_09
+:role: blank
+:kind: blank
+:skip: true
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. Blank verso of tipped-in museum photographic plate (Folio 0146).

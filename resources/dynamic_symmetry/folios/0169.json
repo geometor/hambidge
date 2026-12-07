@@ -1,0 +1,30 @@
+{
+  "folio": "0169",
+  "printed_page": "124",
+  "section": "ch_11",
+  "sections_present": [
+    "ch_11"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0169.g1",
+      "file": "0169.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        498,
+        207,
+        850,
+        1383
+      ],
+      "figure_number": "Fig. 2",
+      "label": "Fig. 2. Olpe from the Metropolitan Museum, New York.",
+      "caption": "Fig. 2. Olpe from the Metropolitan Museum, New York. (Measured and drawn by the Museum Staff.)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

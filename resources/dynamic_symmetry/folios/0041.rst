@@ -1,0 +1,33 @@
+:folio: 0041
+:page: 22
+:section: ch_02
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+placed in the center of the shape 1.382, the “defect” area on either side is composed of a square and a whirling square rectangle.
+
+.. picture:: 0041.g1.png
+   :alt: Fig. 6 — Square subdivided into a .618 whirling square rectangle and a .382 defect area composed of a square and a whirling square rectangle
+   :caption: Fig. 6.
+   :class: archival-plate
+
+.. picture:: 0041.g2.png
+   :alt: Fig. 7 — Central whirling square rectangle placed within the 1.382 shape with defect areas of square and whirling square on each end
+   :caption: Fig. 7.
+   :class: archival-plate
+
+The reciprocal of 1.382 is .7236; .4472 multiplied by 2 equals .8944, and this result added to .7236 equals 1.618. (See Fig. 8.) The area of Fig. 8 is composed of two root-five rectangles, :math:`.4472 \times 2`, plus a .7236 shape.
+
+.. picture:: 0041.g3.png
+   :alt: Fig. 8 — Whirling square rectangle (1.618) divided vertically into .4472, .7236, and .4472 panels with dashed diagonals
+   :caption: Fig. 8.
+   :class: archival-plate
+
+All of these shapes are found in abundance in both Egyptian and Greek art.
+
+The square is considered the unit form or monad. “Iamblicus (fl. *circa* 300 A. D.) tells us that . . . . ‘an unit is the boundary between number and parts because from it, as from a seed and eternal root, ratios increase reciprocally on either side,’ *i. e.*, on one side we have multiple ratios continually increasing, and on the other (if the unit be subdivided), submultiple ratios with denominators continually increasing.” (“The Thirteen Books of Euclid’s Elements,” by T. F. Heath, Def. Book VII.)
+
+The Reciprocal Ratios Within a Square
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The root rectangles are constructed within a square by the simple geometrical method shown in Fig. 9. AB is a quadrant arc with center D and radius DB. DC is a diagonal to a square and it cuts the quadrant arc at F. A line, parallel to a side of the square, is drawn through F. This line determines a root-two

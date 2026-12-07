@@ -1,0 +1,17 @@
+:folio: 0196
+:page: 147
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Philological & Archival Audit — Folio 0196 (p. 147)
+===================================================
+
+- **Witness**: Internet Archive ``ia:dynamicsymmetryg00hamb`` (1600×2524 px, ``white_point: [247, 247, 247]``).
+- **Section**: Notes — continuation of Note V (R. C. Archibald, *I. The Logarithmic Spiral*, recto page 147; running header ``DYNAMIC SYMMETRY``).
+- **Continuity**: Opens mid-sentence from folio ``0195`` (p. 146) and breaks at line end ``log-`` into folio ``0197`` (p. 148).
+- **Typography & Printed Forms Preserved Verbatim**:
+  - Footnote 2 prints a wide unspaced blank gap between ``Exercitationes Duae`` and ``In posteriori`` (representing omitted title text) and prints ``Vvallisius & Vvrenius`` and ``insignen proprietatam`` (sic).
+  - Footnote 6 prints ``la spiral logarithmique`` (sic, lacking final ``e``).
+  - Footnotes 1–8 are scoped as ``[#f0196_1]`` through ``[#f0196_8]``.
+- **Figure Inventory**: None (pure prose and extensive scholarly footnotes).

@@ -1,0 +1,14 @@
+Folio 0149 (Page 106) — Diplomatic Notes
+========================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: ``106`` (top left) — ``DYNAMIC SYMMETRY`` (top center); omitted from ``0149.rst`` body.
+- **Section**: ``ch_09`` (Chapter Nine: Skyphoi).
+- **Graphics** (3 analytical diagrams):
+  - ``0149.g1.png`` — Fig. 2, three side-by-side whirling square rectangles (``W.S.``), ``bbox: [305, 441, 577, 324]``.
+  - ``0149.g2.png`` — Fig. 3, two overlapping ``1.618`` whirling square rectangles with ``1.382`` overlap, ``bbox: [961, 425, 571, 355]``.
+  - ``0149.g3.png`` — Fig. 4, Adams Skyphos in the Boston Museum (L. D. Caskey), ``bbox: [362, 1366, 1116, 649]``, preserving bottom scale annotations (``.236``, ``.382``, ``.618``, ``.382``, ``.236``, ``1.854``).
+- **Typography**:
+  - ``.618 x 3`` encoded as ``:math:`.618 \times 3```.
+  - Intra-page hyphenated breaks (``ele- / vation``, ``rec- / tangle``) joined silently; page-break compound hyphen ``root-`` preserved before Fig. 4 (continues ``five areas.`` on Folio ``0150``, p. 107).
+- **Continuity**: Opens comparing Figs. 1 and 4; ends with ``two root-`` above Fig. 4, continuing on Folio ``0150`` (p. 107).

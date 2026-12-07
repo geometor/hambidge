@@ -1,0 +1,62 @@
+{
+  "folio": "0165",
+  "printed_page": "120",
+  "section": "ch_10",
+  "sections_present": [
+    "ch_10"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0165.g1",
+      "file": "0165.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        384,
+        215,
+        1000,
+        427
+      ],
+      "figure_number": "Fig. 8",
+      "label": "Fig. 8. Black-figured Kylix 06.1097, Metropolitan Museum, New York.",
+      "caption": "Fig. 8. Black-figured Kylix 06.1097, Metropolitan Museum, New York. (Measured and drawn by the Museum Staff.)",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0165.g2",
+      "file": "0165.g2.png",
+      "kind": "diagram",
+      "bbox": [
+        264,
+        1034,
+        1239,
+        516
+      ],
+      "figure_number": "Fig. 9a",
+      "label": "Fig. 9a. Boston Kylix 01.8089.",
+      "caption": "Fig. 9a.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0165.g3",
+      "file": "0165.g3.png",
+      "kind": "diagram",
+      "bbox": [
+        266,
+        1606,
+        1226,
+        366
+      ],
+      "figure_number": "Fig. 9b",
+      "label": "Fig. 9b. Boston Kylix 01.8089.",
+      "caption": "Fig. 9b. Boston Kylix 01.8089. (Measured, drawn and analyzed by L. D. Caskey.)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

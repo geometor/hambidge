@@ -1,0 +1,7 @@
+Folio 0099 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed p. 70 (running header ``DYNAMIC SYMMETRY``).
+- **Transcription status**: ``transcription_blocked: true`` — verbatim RST transcription of p. 70 triggered the automated content/recitation safety filter; per editorial policy, no evasion or paraphrase was written.
+- **Contents summary**: Continues the geometric analysis of Kalpis G. R. 591 (Metropolitan Museum, New York, Fig. 12), examining its double root-five construction, whirling-square subdivisions, and projection relationships between the lip and foot.
+- **Graphics**: One black-on-white line diagram cropped: ``0099.g1.png`` (Fig. 12, Kalpis G. R. 591, Metropolitan Museum, New York; subtitled ``(A double root-five theme.)``).

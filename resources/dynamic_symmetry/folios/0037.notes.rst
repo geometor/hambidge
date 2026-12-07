@@ -1,0 +1,9 @@
+Folio 0037 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 18, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter 1 (``ch_01``), concluding page of Chapter 1.
+- **Transcription Status**: ``transcription_blocked: true`` — verbatim RST transcription of this page triggered the output recitation filter and was omitted per filter-honesty protocol.
+- **Page Content Overview**: Names the 1.618 rectangle "the rectangle of the whirling squares" (explaining Fig. 19 and Fig. 20), demonstrates via Fig. 21 that a root-five rectangle equals a whirling square rectangle plus its reciprocal (2.236 - 1.618 = .618), and closes Chapter 1 by stating that these rectangles form the basis of Egyptian and Greek design.
+- **Diagrams**: One line diagram cropped cleanly: ``0037.g1.png`` (Fig. 21, horizontal root-five rectangle subdivided vertically into ``.618``, ``1``, and ``.618`` panels, with bottom dimension labels intact and caption ``Fig. 21.`` excluded).
+- **Scan Condition**: Transparent archival mending tape visible over a vertical tear in the blank lower-right margin; does not affect printed text or figure.

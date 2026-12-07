@@ -1,0 +1,6 @@
+Folio 0004 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Condition & Content**: Front free endpaper recto overprinted with the Internet Archive / Microsoft Corporation 2008 digitization notice and URL; manuscript NYPL call number ``3-MPEK`` (and underlying ``Hambidge``) inscribed at lower right.
+- **Role**: ``blank`` (archive boilerplate on blank endpaper; skipped in codex assembly).

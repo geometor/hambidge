@@ -1,0 +1,8 @@
+Folio 0040 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 21, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter Two (``ch_02``).
+- **Typography**: Preserves original ``*i. e.*,``, ``1.`` with trailing decimal point in ``subtracted from 1. equals .382.``, and caption ``Fig. 5c`` without trailing period (contrasting with ``Fig. 5a.`` and ``Fig. 5b.``). Faint ink specks near ``This`` and ``D`` are printing/paper artifacts.
+- **Diagrams**: Five line diagrams cropped cleanly: ``0040.g1.png`` (Fig. 3), ``0040.g2.png`` (Fig. 4), ``0040.g3.png`` (Fig. 5a), ``0040.g4.png`` (Fig. 5b), and ``0040.g5.png`` (Fig. 5c); crops for Figs. 5a–5c preserve the full faint dashed outer whirling square construction lines on both sides.
+- **Continuity**: Continues mid-sentence from folio 0039 (p. 20); ends mid-sentence (``rectangle is``), continuing at the top of folio 0041 (p. 22).

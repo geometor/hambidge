@@ -1,0 +1,8 @@
+Folio 0053 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 34, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter Three (``ch_03``).
+- **Typography**: Original comma placement (``BD, BE, are``) and ``*i. e.*,`` preserved verbatim.
+- **Diagrams**: Three line diagrams cropped cleanly: ``0053.g1.png`` (Fig. 13), ``0053.g2.png`` (Fig. 14, preserving corner labels ``A``, ``C``, ``E``, ``D``), and ``0053.g3.png`` (Fig. 15, preserving exterior dimension labels ``1.309``, ``.691``, ``1.809``, ``.691``, ``C``, ``1.118``).
+- **Continuity**: Continues mid-sentence from folio 0052 (p. 33).

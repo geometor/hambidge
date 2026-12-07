@@ -1,0 +1,9 @@
+Folio 0028 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Printed Page**: Unnumbered recto (listed as page ``9`` in the printed Table of Contents on folio 0022). No running header.
+- **Condition & Content**: Full-page quotation headed ``VITRUVIUS ON GREEK SYMMETRY³`` with a five-line outline drop-cap initial ``T`` followed by ``HE`` (normalized to ``The``). Note the closing double quotation mark after ``inability.”`` with no opening quotation mark before the drop-cap ``T``; preserved diplomatically.
+- **Editorial Decisions**: End-of-line hyphens in ``sub-/ject``, ``lan-/guage``, ``trans-/ferring``, and ``at-/tended`` joined. Superscript ``3`` on the heading encoded as folio-scoped footnote ``[#f0028_3]_`` noting that no foot-of-page note appears on this leaf (collected in the volume's endnotes).
+- **Figures / Plates**: None (decorative outline drop-cap initial ``T`` only).
+- **Section**: ``foreword`` (Vitruvius epigraph page [9]).

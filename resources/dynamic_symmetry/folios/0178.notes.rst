@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``129``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Continues Chapter XI (``ch_11``).
+- **Print condition:** Crisp typography and diagram; light marginal foxing.
+- **Cross-folio continuity:** Opens mid-sentence (``vase without the handle...``, continuing from p. 127 / folio ``0174`` across diagram page p. 128 and tipped-in plate ``0176``–``0177``).
+- **Figures:**
+  - ``0178.g1.png`` — Fig. 8, Amphora 01.8059, Boston Museum (``[396, 463, 1056, 1530]``, 660 × 1067 px). Measured, drawn and analyzed by L. D. Caskey; includes drawn labels ``A, B, C, D, E, F, G, H, I`` and drawn note ``B.F. Amphora  M.F.A. 01.8059``.

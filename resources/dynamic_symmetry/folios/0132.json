@@ -1,0 +1,58 @@
+{
+  "folio": "0132",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "page": "93",
+  "section": "ch_08",
+  "role": "body",
+  "kind": "body",
+  "skip": false,
+  "running_header": "DYNAMIC SYMMETRY",
+  "language": "en",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0132.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [410, 186, 617, 799],
+      "size": [617, 799],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Fig. 3. Red-figured Pelike G. R. 580, Metropolitan Museum, New York."
+    },
+    {
+      "id": "g2",
+      "file": "0132.g2.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [132, 1484, 360, 548],
+      "size": [360, 548],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Fig. 4."
+    },
+    {
+      "id": "g3",
+      "file": "0132.g3.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [504, 1484, 434, 549],
+      "size": [434, 549],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Fig. 5."
+    },
+    {
+      "id": "g4",
+      "file": "0132.g4.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [936, 1484, 376, 558],
+      "size": [376, 558],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Fig. 6."
+    }
+  ]
+}

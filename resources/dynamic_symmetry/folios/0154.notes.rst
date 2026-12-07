@@ -1,0 +1,11 @@
+Folio 0154 (Page 111) — Diplomatic Notes
+========================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: ``DYNAMIC SYMMETRY`` (top center) — ``111`` (top right); omitted from ``0154.rst`` body.
+- **Section**: ``ch_09`` (Chapter Nine: Skyphoi).
+- **Graphics** (2 analytical diagrams):
+  - ``0154.g1.png`` — Fig. 14, Skyphos 06.1079, Metropolitan Museum, New York (``bbox: [184, 183, 1082, 621]``).
+  - ``0154.g2.png`` — Fig. 15, Boston Skyphos 10.176 (``bbox: [161, 1168, 1096, 626]``).
+- **Orthography**: Preserved two-word spelling ``over all`` in ``while over all it is 1.809.``; stray paper specks near ``10.176`` and ``a`` ignored.
+- **Continuity**: Self-contained analyses of Figs. 14 and 15.

@@ -1,0 +1,4 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** Unnumbered blank verso of tipped-in museum photographic plate ``0078`` (Boston Museum black-figured kylix); skipped in book assembly (``skip: true``, ``role: "blank"``).
+- **Library mark:** Stamped in the center with a rectangular ink stamp: ``THE NEW YORK / PUBLIC LIBRARY / ASTOR, LENOX / TILDEN FOUNDATIONS``.
+- **Figures:** None.

@@ -1,0 +1,7 @@
+:folio: 0015
+:section: frontmatter
+:role: frontmatter
+:witness: ia:dynamicsymmetryg00hamb
+
+| COPYRIGHT, 1920, BY
+| YALE UNIVERSITY PRESS

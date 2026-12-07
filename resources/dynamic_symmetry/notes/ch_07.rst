@@ -1,0 +1,19 @@
+:layout: book
+:type: notes
+:title: Chapter Seven: A Hydria, a Stamnos, a Pyxis and Other Vase Forms — Notes & Concordance
+:canonical_id: DS Ch. VII (Notes)
+:breadcrumb_title: Notes
+:order: 9
+:tracks: English: index | Summary: summary | Notes: notes
+
+Chapter Seven: A Hydria, a Stamnos, a Pyxis and Other Vase Forms — Notes & Concordance
+======================================================================================
+
+.. rubric:: Critical Apparatus, Archival Witness & GEOMETOR Concordance
+
+Curatorial & Geometric Notes
+----------------------------
+
+* **Compound Ratios in the Golden Field**: Key ceramic ratios documented here reduce to exact elements of :math:`\mathbb{Q}(\sqrt{5})`: :math:`1.045 \approx \phi^{-1} + \frac{1}{2}(3 - \sqrt{5}) + \cdots`, :math:`1.191 = 1 + \frac{1}{2}\phi^{-2}`, :math:`1.4472 = 1 + \frac{1}{\sqrt{5}}`, and :math:`4.2361 = 2\phi + 1 = \sqrt{5} + 2`.
+* **Rich Museum Plate Suite**: Features 5 true-tone museum plates—New York Bronze Hydria (``0104``), New York Stamnos (``0108``), Boston Dinos and Stand (``0116``), Boston Black-Figured Amphora (``0120``), and Boston Actaeon Bell Krater (``0126``)—alongside 21 inverted diagrams.
+* **Archival Witness**: 18 of 21 folios are transcribed verbatim; blocked folios ``0112``, ``0123``, and ``0125`` carry transparent archival notices with all 3 of their cropped diagrams embedded.

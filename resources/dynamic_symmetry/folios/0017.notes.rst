@@ -1,0 +1,6 @@
+Folio 0017 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Condition & Content**: Blank verso of folio 0016; toned paper with minor surface speckling and edge darkening.
+- **Role**: ``blank`` (skipped in codex assembly).

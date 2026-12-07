@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``132``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Continues Chapter XI (``ch_11``).
+- **Print condition:** Light marginal foxing; text and diagram cleanly legible.
+- **Layout note:** On the printed page, Fig. 11 interrupts the opening paragraph mid-sentence (``small square and`` / Fig. 11 / ``IJ is an area...``). In ``0181.rst`` the sentence and paragraph are kept unbroken, with ``.. figure:: 0181.g1.png`` placed immediately following the paragraph.
+- **Cross-folio continuity:** Opens mid-sentence (``vase.``, continuing from p. 131 / folio ``0180``).
+- **Figures:**
+  - ``0181.g1.png`` — Fig. 11, Boston Lekythos 95.15 (``[597, 524, 1132, 1528]``, 535 × 1004 px). Measured, drawn and analyzed by L. D. Caskey.

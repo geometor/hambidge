@@ -1,0 +1,7 @@
+Folio 0109 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), scan ``0109.png``.
+- **Role**: Blank verso of the tipped-in museum photographic plate ``0108`` (A Large Stamnos, Metropolitan Museum, New York) preceding printed p. 77 (Chapter VII, ``ch_07``).
+- **Physical markings**: Rectangular library ink stamp near center reading ``THE NEW YORK / PUBLIC LIBRARY / ASTOR, LENOX / TILDEN FOUNDATIONS``; no printed text or figures.
+- **Assembly status**: Marked ``skip: true`` and ``role: blank``.

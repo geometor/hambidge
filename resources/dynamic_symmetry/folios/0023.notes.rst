@@ -1,0 +1,6 @@
+Folio 0023 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Condition & Content**: Blank verso of folio 0022 (Table of Contents); toned paper with darkened edges and a dark shadow at lower right.
+- **Role**: ``blank`` (skipped in codex assembly).

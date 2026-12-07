@@ -1,0 +1,32 @@
+:folio: 0057
+:page: 38
+:section: ch_03
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+In Fig. 24 the area AB, unity on the end and 1.191 on the side, is a square plus .191 and this fraction represents two squares and two whirling square rectangles. The area BC represents four whirling square rectangles; .618 multiplied by four, 2.472 minus one or 1.472. DE is a root-five rectangle.\ [#f0057_1]_
+
+.. picture:: 0057.g1.png
+   :alt: Fig. 24 — Pentagon in square showing area AB (1.191), area BC (1.472), and root-five rectangle DE (.809 by 1.809)
+   :caption: Fig. 24.
+   :class: archival-plate
+
+The area AB in Fig. 25 is divided into squares, root-five rectangles and rectangles of the whirling squares.
+
+In Fig. 26 the area AB is composed of two rectangles each consisting of a square plus .382, this fraction being the reciprocal of 2.618. The area AB may be expressed also, as a square and a root-five rectangle, 1.4472. The area BC is composed of two whirling square rectangles.
+
+.. picture:: 0057.g2.png
+   :alt: Fig. 25 — Area AB subdivided into squares S, root-five rectangles, and whirling square rectangles WS with top and right dimensions
+   :caption: Fig. 25.
+   :class: archival-plate
+
+.. picture:: 0057.g3.png
+   :alt: Fig. 26 — Pentagon in square showing area AB composed of two 1.382 rectangles and lower area BC (3.236) composed of two whirling square rectangles
+   :caption: Fig. 26.
+   :class: archival-plate
+
+The whirling square rectangle AB in Fig. 27 may also be expressed as two squares and two root-five rectangles.
+
+The area AB in Fig. 28, consists of six whirling square rectangles. The side of this rectangle is 2.000 and the end .927.
+
+.. [#f0057_1] Euclid, XIII, I, in substance proves that a rectangle which is .809 on the end and 1.809 on the side is a root-five rectangle.

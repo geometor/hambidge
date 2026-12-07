@@ -1,0 +1,12 @@
+:folio: 0221
+:page:
+:section: backmatter
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Philological & Archival Audit — Folio 0221 (Rear Cover / Scanner Calibration Target)
+====================================================================================
+
+- **Witness**: Internet Archive ``ia:dynamicsymmetryg00hamb`` (1600×2400 px, ``white_point: [255, 255, 255]``).
+- **Section**: Backmatter — non-content rear cover / Internet Archive Scribe 4×6 ColorChecker calibration target scan on the perforated scanner platen (``role: "cover"``, ``skip: true``).
+- **Figure Inventory**: None.

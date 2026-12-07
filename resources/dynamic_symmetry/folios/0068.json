@@ -1,0 +1,31 @@
+{
+  "folio": "0068",
+  "printed_page": null,
+  "section": "ch_04",
+  "sections_present": [
+    "ch_04"
+  ],
+  "running_header": null,
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "plate",
+  "graphics": [
+    {
+      "id": "0068.g1",
+      "file": "0068.g1.png",
+      "kind": "plate",
+      "type": "plate",
+      "bbox": [
+        75,
+        157,
+        1338,
+        1706
+      ],
+      "figure_number": null,
+      "label": "A White-Ground Pyxis, Museum of Fine Arts, Boston",
+      "caption": "A WHITE-GROUND PYXIS, MUSEUM OF FINE ARTS, BOSTON (Compare with White-Ground Pyxis from New York) — A theme in root-two",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

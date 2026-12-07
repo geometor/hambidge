@@ -1,0 +1,8 @@
+Folio 0101 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed p. 72 (running header ``DYNAMIC SYMMETRY``).
+- **Continuity**: Opens mid-sentence continuing from p. 71 (``vase as a side supplies...``); ends mid-sentence continuing to p. 73 (``...difference between root-four and root-five,``).
+- **Line-break de-hyphenation**: ``rec-tangles`` -> ``rectangles``, ``rec-tangle`` -> ``rectangle``.
+- **Orthography**: Preserved spaced italic ``*i. e.*,`` and comma before ``overlap`` (``rectangle, overlap.``).
+- **Graphics**: One black-on-white line diagram cropped: ``0101.g1.png`` (Fig. 14, Boston Museum Kalpis 91.224).

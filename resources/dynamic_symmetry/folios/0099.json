@@ -1,0 +1,25 @@
+{
+  "folio": "0099",
+  "page": "70",
+  "section": "ch_06",
+  "role": "body",
+  "skip": false,
+  "transcription_blocked": true,
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0099.g1.png",
+      "svg_file": "",
+      "type": "diagram",
+      "kind": "diagram",
+      "bbox": [480, 183, 860, 974],
+      "caption": "Fig. 12. Kalpis G. R. 591, Metropolitan Museum, New York. (A double root-five theme.)",
+      "alt": "Kalpis G. R. 591, Metropolitan Museum, New York (double root-five geometric analysis)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

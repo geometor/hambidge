@@ -1,0 +1,6 @@
+Folio 0108 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), unnumbered tipped-in museum photographic plate between printed pp. 76 and 77 (Chapter VII, ``ch_07``).
+- **Printed caption layout**: Two centered lines below the black-bordered halftone photograph: line 1 in all capitals ``A LARGE STAMNOS, METROPOLITAN MUSEUM, NEW YORK``; line 2 in roman ``A vase showing unusual design power``.
+- **Graphics**: One halftone museum photographic plate cropped: ``0108.g1.png`` (``kind: plate``, ``invert_png: false``, ``:class: museum-plate``).

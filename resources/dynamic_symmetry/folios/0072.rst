@@ -1,0 +1,9 @@
+.. figure:: 0072.g1.png
+   :alt: Halftone museum photograph of a white-ground pyxis in the Metropolitan Museum, New York, decorated with painted mythological figures including Hermes with caduceus and seated youth
+   :class: museum-plate
+
+   A WHITE-GROUND PYXIS, METROPOLITAN MUSEUM, NEW YORK
+
+   (*Compare with the Boston White-Ground Pyxis*)
+
+   A theme in root-two

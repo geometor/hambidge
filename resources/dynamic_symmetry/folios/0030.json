@@ -1,0 +1,47 @@
+{
+  "folio": "0030",
+  "printed_page": "11",
+  "section": "ch_01",
+  "sections_present": [
+    "ch_01"
+  ],
+  "running_header": "CHAPTER ONE: THE BASIS OF DESIGN IN NATURE",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "0030.g1",
+      "file": "0030.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        288,
+        1226,
+        137,
+        355
+      ],
+      "figure_number": 1,
+      "label": "Fig. 1",
+      "caption": "Fig. 1. Cone of proportional cell aggregate.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0030.g2",
+      "file": "0030.g2.png",
+      "kind": "diagram",
+      "bbox": [
+        670,
+        1248,
+        455,
+        337
+      ],
+      "figure_number": 2,
+      "label": "Fig. 2",
+      "caption": "Fig. 2. Coiled proportional cell system.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+:folio: 0193
+:page: 144
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Philological & Archival Audit — Folio 0193 (p. 144)
+===================================================
+
+- **Witness**: Internet Archive ``ia:dynamicsymmetryg00hamb`` (1600×2524 px, ``white_point: [246, 246, 246]``).
+- **Section**: Notes (continuation of Note II, verso page 144; running header ``DYNAMIC SYMMETRY``).
+- **Transcription Status**: ``transcription_blocked: true`` — verbatim RST transcription was blocked by automated recitation/content safety filters and is omitted cleanly per filter-honesty protocol.
+- **Content Overview**: Continues the discussion of ancient Egyptian rope-stretching (*harpedonaptai*, citing Ball and Clement of Alexandria / Democritus via Allman) and surveys George Rusby Kaye's account of the Indian *Sulvasutras* (root rectangles up to root six and Pythagorean triples, translated by Thibaut). Contains one bottom footnote citing Ball's *Short History of Mathematics* (with a faint pencil marginal annotation identifying the author's initials).
+- **Figure Inventory**: None (pure prose page).

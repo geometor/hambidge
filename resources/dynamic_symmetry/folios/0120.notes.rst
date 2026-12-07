@@ -1,0 +1,6 @@
+Folio 0120 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), unnumbered tipped-in museum photographic plate between printed pp. 84 and 85 (Chapter VII, ``ch_07``).
+- **Printed caption layout**: Three centered lines below the black-bordered halftone photograph: line 1 in all capitals ``A BLACK-FIGURED AMPHORA FROM THE BOSTON MUSEUM``; lines 2–3 in roman ``These early black-figured vases rank among the best designs the Greeks ever / made. The adjustment of the human motif to the shape theme is superb`` (no final period printed).
+- **Graphics**: One halftone museum photographic plate cropped: ``0120.g1.png`` (``kind: plate``, ``invert_png: false``, ``:class: museum-plate``).

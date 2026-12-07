@@ -1,0 +1,9 @@
+Folio 0143 (Page 102) — Diplomatic Notes
+========================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: ``102`` (top left) — ``DYNAMIC SYMMETRY`` (top center).
+- **Section**: ``ch_08`` (Chapter Eight: Further Analyses of Vase Forms).
+- **Transcription Status**: ``transcription_blocked: true`` — prose transcription omitted due to automated content/recitation filter trigger during folio processing.
+- **Graphics**: ``0143.g1.png`` — Fig. 21, analytical geometric line diagram of Stamnos 06.1021.176 in the Metropolitan Museum, New York (measured and drawn by the Museum Staff), cropped tightly to ``bbox: [405, 1097, 951, 939]`` with zero clipped labels.
+- **Contents Overview**: General methodological remarks on analyzing Greek vase designs for dynamic symmetry (root-two, root-three, and compound rectangles, scale use, and sub-diagonals), followed by the diagram of Stamnos 06.1021.176.

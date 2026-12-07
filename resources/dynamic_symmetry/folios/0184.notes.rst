@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``135``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Continues Chapter XI (``ch_11``).
+- **Print condition:** Crisp typography and diagram; light marginal speckling.
+- **Cross-folio continuity:** Opens mid-word (``tom of the enclosing rectangle``, continuing ``bot-`` from p. 134 / folio ``0183``) and ends mid-sentence (``1.528 divided by two``, continuing on p. 136 / folio ``0185``).
+- **Figures:**
+  - ``0184.g1.png`` — Fig. 14, Lekythos G. R. 540, Metropolitan Museum, New York (``[435, 540, 983, 1980]``, 548 × 1440 px). Measured and drawn by the Museum Staff; includes drawn labels ``A, B, C, D, E, F, G, H, I``.

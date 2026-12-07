@@ -1,0 +1,24 @@
+{
+  "folio": "0107",
+  "page": "76",
+  "section": "ch_07",
+  "role": "body",
+  "skip": false,
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0107.g1.png",
+      "svg_file": "",
+      "type": "diagram",
+      "kind": "diagram",
+      "bbox": [456, 682, 866, 732],
+      "caption": "Fig. 2. Large Stamnos 10.210.15 in the Metropolitan Museum. (Measured and drawn by the Museum Staff.)",
+      "alt": "Large Stamnos 10.210.15 in the Metropolitan Museum (measured and drawn by the Museum Staff)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

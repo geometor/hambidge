@@ -1,0 +1,6 @@
+Folio 0104 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), unnumbered tipped-in museum photographic plate facing printed p. 75 (opening Chapter VII, ``ch_07``).
+- **Printed caption layout**: Two centered lines below the black-bordered halftone photograph: line 1 in all capitals ``LARGE BRONZE HYDRIA, METROPOLITAN MUSEUM, NEW YORK``; line 2 in roman title/sentence case ``One of the most carefully worked designs in existence``.
+- **Graphics**: One halftone museum photographic plate cropped: ``0104.g1.png`` (``kind: plate``, ``invert_png: false``, ``:class: museum-plate``).

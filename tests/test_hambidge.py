@@ -4,13 +4,12 @@ from __future__ import annotations
 
 import hashlib
 import json
-from pathlib import Path
 import xml.etree.ElementTree as ET
+from pathlib import Path
 
 import pytest
 
 from geometor.hambidge import (
-    RootRectangle,
     WhirlingSquareRectangle,
     __version__,
     get_root_rectangles,
@@ -25,7 +24,7 @@ FIGURES_DIR = REPO_ROOT / "docsrc" / "_static" / "figures"
 
 def test_version_and_cli() -> None:
     """Verify initial semantic version and clean zero-argument CLI execution."""
-    assert __version__ == "0.1.0"
+    assert __version__ == "0.2.0"
     assert run([]) == 0
 
 
@@ -89,7 +88,7 @@ def test_sources_manifest_sha256_and_attestation() -> None:
 
 
 def test_apparatus_json_validity() -> None:
-    """Verify persons.json, citations.json, and glossary.json are valid JSON with expected entries."""
+    """Verify persons.json, citations.json, and glossary.json contain expected entries."""
     persons = json.loads((RESOURCES_DIR / "persons.json").read_text(encoding="utf-8"))
     assert "hambidge" in persons
     assert "church" in persons

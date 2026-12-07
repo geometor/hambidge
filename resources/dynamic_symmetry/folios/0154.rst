@@ -1,0 +1,19 @@
+:folio: 0154
+:page: 111
+:section: ch_09
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0154.g1.png
+   :alt: Analytical geometric line diagram of Skyphos 06.1079 in the Metropolitan Museum, New York, showing 1.236 bowl ratio, 1.809 overall area, and whirling square shapes AB and EC
+   :caption: Fig. 14. Skyphos 06.1079, Metropolitan Museum, New York.
+   :class: archival-plate
+
+A skyphos from the New York Museum, Fig. 14, has a bowl ratio of 1.236 and an overall area of 1.809. AB is a whirling square shape from the bowl while EC is a similar figure from the 1.809 ratio.
+
+.. picture:: 0154.g2.png
+   :alt: Analytical geometric line diagram of Boston Skyphos 10.176 showing 1.236 bowl ratio, 1.809 overall rectangle, and square AB framing the picture composition
+   :caption: Fig. 15. Boston Skyphos 10.176.
+   :class: archival-plate
+
+Skyphos 10.176 in the Boston Museum, Fig. 15, has a bowl ratio of 1.236, while over all it is 1.809. The picture composition is placed within the square AB.

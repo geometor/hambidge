@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``55``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Chapter IV (``ch_04``).
+- **Cross-folio continuity:** Opens with a new paragraph discussing the Boston hydria ``95.62`` (``Fig. 16.``) following the tipped-in Boston kylix plate ``0078`` / blank verso ``0079``, and ends mid-sentence (``The excess area FB is`` continuing onto folio ``0081`` / p. 56).
+- **Orthography & typography:** Preserved verbatim ``*i. e.*,``, primed designation ``J′U``, and omission of commas around ``however`` in ``The method of subdivision however is quite different.``.
+- **Figures:**
+  - ``0080.g1.png`` (``Fig. 16.``, bbox ``[232, 185, 1333, 1245]``): elevation drawing of Boston black-figured hydria ``95.62`` including top ratio bar (``1.7071``) and bottom stacked ratio bars (``2.2071``, ``.10355``, ``.8284``, ``.10355``, ``1.0355``), excluding running header and printed caption.

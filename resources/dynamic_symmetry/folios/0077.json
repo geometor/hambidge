@@ -1,0 +1,32 @@
+{
+  "folio": "0077",
+  "printed_page": "54",
+  "section": "ch_04",
+  "sections_present": [
+    "ch_04"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "0077.g1",
+      "file": "0077.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        297,
+        216,
+        1129,
+        506
+      ],
+      "figure_number": "15",
+      "label": "Fig. 15. Black-figured Kylix in the Stoddard Collection at Yale",
+      "caption": "Fig. 15. Black-figured Kylix in the Stoddard Collection at Yale.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

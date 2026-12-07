@@ -1,0 +1,24 @@
+:folio: 0124
+:page: 87
+:section: ch_07
+:kind: body
+:role: body
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+metry, such as are furnished by temple plans, decoration, bronzes and pottery, areas and subdivisions of areas which echo and re-echo the shapes derivable from the regular solids and the summation series of phyllotaxis. That this is so the pottery designs alone abundantly show. The area of the elevation of a Greek vase of the first class, that is, the area obtained by the full height and width of such a vessel, and the secondary areas obtained by subdivision of details, such as width of foot, neck, lip and bowl and the height of such members, produce a series of shapes which could not be obtained accidentally. This is clearly disclosed by the analysis of a large krater, 10.185 in the Boston Museum
+
+.. picture:: 0124.g1.png
+   :alt: Kalpis 90.156 in the Boston Museum showing a theme in whirling square and root-five, measured, drawn and analyzed by L. D. Caskey
+   :caption: Fig. 14a. Kalpis in the Boston Museum, showing a theme in whirling square and root-five. (Measured, drawn and analyzed by L. D. Caskey.)
+   :class: archival-plate
+
+.. picture:: 0124.g2.png
+   :alt: Schematic area subdivision of Kalpis 90.156 into square S and whirling square rectangles W
+   :caption: Fig. 14b.
+   :class: archival-plate
+
+.. picture:: 0124.g3.png
+   :alt: Schematic outline of Kalpis 90.156 body enclosed in square S
+   :caption: Fig. 14c.
+   :class: archival-plate

@@ -1,0 +1,10 @@
+Folio 0036 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 17, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter 1 (``ch_01``).
+- **Endnote Calls & Quotation**: Superscript ``5`` appears after ``Church,`` in paragraph 1 and again at the end of the smaller-type block quotation from A. H. Church, *On the Relation of Phyllotaxis to Mechanical Law* below Figs. 19–20; superscript ``9`` appears after ``approximately.`` in paragraph 3. Preserved verbatim via ``:sup:``.
+- **Scan Condition**: A small stray fiber/speck crosses the ``s`` of ``series`` and the ``di`` of ``conditions`` in the bottom Church quotation; the text is unmistakably ``series (144 and 233).`` and ``conditions of growth``.
+- **Typography & Figure Numbering**: Ratio ``34 x 55`` (printed with lowercase roman ``x``) encoded as ``:math:`34 \times 55```. Printed figure numbers jump directly from ``Fig. 15b.`` on p. 16 to ``Fig. 19.`` and ``Fig. 20.`` on p. 17 (Figs. 16–18 appear later or are skipped in this edition).
+- **Diagrams**: Two line diagrams cropped cleanly with 14 px margins: ``0036.g1.png`` (Fig. 19, preserving external labels ``1.``, ``B``, ``D``, ``O``, ``1.``, ``C``, ``.618``, ``A``) and ``0036.g2.png`` (Fig. 20, squares numbered ``1``–``6``).
+- **Continuity**: Opens mid-sentence with ``notation.`` continuing folio 0035 (p. 16).

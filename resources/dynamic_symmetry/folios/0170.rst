@@ -1,0 +1,5 @@
+.. figure:: 0170.g1.png
+   :alt: An Early Black-Figured Lekythos, Stoddard Collection at Yale. A theme in root-two within two squares.
+   :class: museum-plate
+
+   AN EARLY BLACK-FIGURED LEKYTHOS, STODDARD COLLECTION AT YALE. A theme in root-two within two squares.

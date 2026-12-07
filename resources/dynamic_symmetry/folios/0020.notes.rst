@@ -1,0 +1,7 @@
+Folio 0020 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Condition & Content**: Unnumbered dedication leaf recto carrying the single line ``TO M. L. C.`` (Mary L. Crovatt, Jay Hambidge's wife and collaborator) in uppercase serif type. Paper is toned with slight folding at the lower-right corner.
+- **Figures / Plates**: None.
+- **Section**: ``frontmatter`` (dedication).

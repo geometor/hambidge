@@ -1,0 +1,9 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``46``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Chapter IV (``ch_04``, continuing from p. 45).
+- **Cross-folio continuity:** Opens mid-word (``struction`` continuing ``con-struction`` from folio ``0064`` / p. 45) and ends mid-sentence (``This applied rectangle is in`` continuing ``“defect”`` on folio ``0066`` / p. 47).
+- **Orthography & typography:** Preserved verbatim ``root-two`` (hyphenated) alongside ``root two`` (unhyphenated) in the second paragraph, comma in ``major shape, is shown``, and italic subfigure letters in ``Fig. 3b.`` and ``Fig. 4, a, b and c.``.
+- **Figures:** Three line-diagram bands cropped tightly with clean whitespace margins:
+  - ``0065.g1.png`` (``Fig. 2.``, bbox ``[662, 320, 1106, 765]``): shaded rectangle of the Amphora design; printed caption transcribed in RST.
+  - ``0065.g2.png`` (``Fig. 3a.`` and ``Fig. 3b.``, bbox ``[592, 1013, 1208, 1512]``): paired side-by-side construction diagrams including printed subfigure labels.
+  - ``0065.g3.png`` (``Fig. 4a.``, ``Fig. 4b.``, ``Fig. 4c.``, bbox ``[378, 1625, 1440, 2124]``): three-panel construction sequence with labels ``A``, ``B`` in Fig. 4a and printed subfigure labels.

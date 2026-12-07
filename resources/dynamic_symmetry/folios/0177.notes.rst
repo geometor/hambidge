@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** Unnumbered blank verso of tipped-in museum photographic plate (folio ``0176``, between printed pp. 128 and 129).
+- **Role:** ``blank`` (``skip: true`` in book assembly).
+- **Print condition:** Unprinted verso with faint ink offset/paper aging marks and small tape/edge mark at lower right.
+- **Figures:** None.

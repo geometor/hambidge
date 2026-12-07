@@ -1,0 +1,6 @@
+Folio 0021 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Condition & Content**: Blank verso of folio 0020; paper shows surface mottling and a minor lower-left corner crease.
+- **Role**: ``blank`` (skipped in codex assembly).

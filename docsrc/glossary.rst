@@ -13,7 +13,7 @@ Glossary
 
 .. _term-commensurable-in-square:
 
-**δυνάμει σύμμετροι (dynamei symmetroi)** (Greek (Euclid Book X, Def. 2) · *Commensurable in Square / Commensurable in Power*)
+**δυνάμει σύμμετροι (dynamei symmetroi)** (Greek (:ref:`Euclid Book X, Def. 2 <euclid:x.def.2>`) · *Commensurable in Square / Commensurable in Power*)
    Magnitudes whose linear lengths are irrational with respect to one another (such as :math:`1` and :math:`\sqrt{2}, \sqrt{3}, \sqrt{5}`) yet whose squares (quadrances) have exact integer ratios (:math:`1 : 2 : 3 : 4 : 5`). Identified by Jay Hambidge (1919–1920) as the exact classical origin of 'Dynamic Symmetry'.
 
 .. _term-divergence-angle:

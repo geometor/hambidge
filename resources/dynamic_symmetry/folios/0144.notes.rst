@@ -1,0 +1,9 @@
+Folio 0144 (Page 103) — Diplomatic Notes
+========================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: ``DYNAMIC SYMMETRY`` (top center) — ``103`` (top right).
+- **Section**: ``ch_08`` (Chapter Eight: Further Analyses of Vase Forms).
+- **Transcription Status**: ``transcription_blocked: true`` — prose transcription omitted due to automated content/recitation filter trigger during folio processing.
+- **Graphics**: ``0144.g1.png`` — Fig. 22, analytical geometric line diagram of Kalpis 06.1021.192 in the Metropolitan Museum, New York (measured and drawn by the Museum Staff), cropped tightly to ``bbox: [275, 1078, 920, 934]`` with zero clipped labels.
+- **Contents Overview**: Continuation of methodological discussion on organic correlation in dynamic symmetry, geometric analysis of Stamnos 06.1021.176 (Fig. 21), and analytical diagram of Kalpis 06.1021.192 (Fig. 22).

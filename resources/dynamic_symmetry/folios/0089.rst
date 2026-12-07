@@ -1,0 +1,15 @@
+.. figure:: 0089.g1.png
+   :alt: Geometric elevation drawing Fig. 3 of a small cup in the Stoddard Collection at Yale showing root-three construction lines and equilateral-triangle foot arrangement
+   :class: archival-plate
+
+   Fig. 3. Small Cup in the Stoddard Collection at Yale. (A theme in root-three.)
+
+rectangle. The width of the bowl is determined by the intersection of the side of the square AB with a diagonal of the square CD, see point H. The width of the foot is fixed by the intersection of diagonals to the squares AB and CD, as at I. A line from I to C intersects a side of the square CD at G to place the compositional line under the picture. The height of the foot is the intersection of a diagonal to half the entire shape as FC intersecting the diagonal of a square.
+
+.. figure:: 0089.g2.png
+   :alt: Geometric elevation drawing Fig. 4 of Skyphos 160 in the Stoddard Collection at Yale overlaid with root-three and overlapping-square construction lines and labeled points C, L, H, B, I, K, G, A, J, F, D, E
+   :class: archival-plate
+
+   Fig. 4. Skyphos 160 in the Stoddard Collection at Yale.
+
+An early black-figured hydria, 108 of the Stoddard Collection at Yale, Fig. 5, is a theme in root-three and squares. The overall plan is composed of two root-three rectangles, one on top of the other, AB and BC. Squares, as CD, AD, BO and FE, are applied to the two root-three shapes from either end. They overlap in the center to the extent of FD. The overlapping of these squares has the

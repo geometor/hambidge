@@ -1,0 +1,31 @@
+:folio: 0044
+:page: 25
+:section: ch_02
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+constructed in the center of the square, see Fig. 12\ *a*. The area AB is this area, and if these lines be made to terminate at their intersection with the diagonals of the square, the whirling square rectangle CD, is defined as in Figs. 12\ *b* and 12\ *c*. That this construction was used by the Egyptians in design is shown by the bas-relief in the form of a square herewith reproduced:
+
+.. picture:: 0044.g1.png
+   :alt: Fig. 12a — Square containing central root-five rectangle AB constructed through the eyes of an inscribed whirling square rectangle
+   :caption: Fig. 12a.
+   :class: archival-plate
+
+.. picture:: 0044.g2.png
+   :alt: Fig. 12b — Geometric subdivision overlay of the square Egyptian bas-relief with architectural frieze and jambs
+   :caption: Fig. 12b.
+   :class: archival-plate
+
+.. picture:: 0044.g3.png
+   :alt: Fig. 12c — Construction of whirling square rectangle CD terminated at intersections with the diagonals of the square
+   :caption: Fig. 12c.
+   :class: archival-plate
+
+When, as in Fig. 13, a whirling square rectangle is comprehended within a square, CD, the small square, AB, has a common center with the large square, CK, and if the sides of this small square, AB, are produced to the sides of the large square, CK, four whirling square rectangles, overlapping each other to the extent of the small square, AB, are comprehended in the major square. They are HK, EF, CD, and CJ, and the major square becomes a nest of squares and whirling square rectangles.
+
+.. picture:: 0044.g4.png
+   :alt: Fig. 13 — Major square CK containing concentric small square AB and four overlapping whirling square rectangles HK, EF, CD, and CJ
+   :caption: Fig. 13.
+   :class: archival-plate
+
+Analysis of the Egyptian bas-relief composition (Fig. 14) shows that its designer not only proportioned the picture but also the groups of hieroglyphs by the application of whirling square rectangles to a square. The outlines of

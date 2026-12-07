@@ -1,0 +1,7 @@
+Folio 0056 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 37, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter Three (``ch_03``).
+- **Typography**: Preserves ``*i. e.*,`` and abbreviated name ``Wm. Sergeant Kendall`` verbatim.
+- **Diagrams**: Three line diagrams cropped cleanly: ``0056.g1.png`` (Fig. 22a, preserving exterior top/left/right dimensions ``1.118``, ``E``, ``.882``, ``.691``, ``C``, ``1.118``, ``D``), ``0056.g2.png`` (Fig. 22b), and ``0056.g3.png`` (Fig. 23, preserving top ``.691`` and corner labels).

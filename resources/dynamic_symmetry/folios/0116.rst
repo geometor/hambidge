@@ -1,0 +1,12 @@
+:folio: 0116
+:page:
+:section: ch_07
+:kind: plate
+:role: plate
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0116.g1.png
+   :alt: A Dinos and Stand, Museum of Fine Arts, Boston
+   :caption: A DINOS AND STAND, MUSEUM OF FINE ARTS, BOSTON — A design theme in square and root-five
+   :class: museum-plate

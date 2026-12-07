@@ -1,0 +1,16 @@
+:folio: 0203
+:page: 154
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Philological & Archival Audit — Folio 0203 (p. 154)
+===================================================
+
+- **Witness**: Internet Archive ``ia:dynamicsymmetryg00hamb`` (1600×2524 px, ``white_point: [247, 247, 247]``).
+- **Section**: Notes — concludes Note V, Part II (*Golden Section*, verso page 154; running header ``DYNAMIC SYMMETRY``).
+- **Continuity**: Completes Catalan's title from folio ``0202`` (p. 153).
+- **Typography & Printed Forms Preserved Verbatim**:
+  - Prints ``P. A. Angier`` (for R. P. Angier), ``E. P. Titchener`` (fn 10, for E. B. Titchener), ``Zur experimental Aesthetik`` (fn 8, sic), ``Munchen`` (fn 12, lacking umlaut), ``O. Willman`` (fn 14), and ``und ihre Geheimnisse`` (fn 15, sic).
+  - Footnotes 1–15 are scoped as ``[#f0203_1]`` through ``[#f0203_15]``.
+- **Figure Inventory**: None (pure prose and footnotes).

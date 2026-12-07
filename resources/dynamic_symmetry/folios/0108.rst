@@ -1,0 +1,12 @@
+:folio: 0108
+:page:
+:section: ch_07
+:kind: plate
+:role: plate
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0108.g1.png
+   :alt: A Large Stamnos, Metropolitan Museum, New York
+   :caption: A LARGE STAMNOS, METROPOLITAN MUSEUM, NEW YORK — A vase showing unusual design power
+   :class: museum-plate

@@ -1,0 +1,8 @@
+Folio 0128 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed p. 89 (running header ``DYNAMIC SYMMETRY``).
+- **Continuity & float layout**: Opens mid-sentence continuing from p. 88 (``.882 shape HQ...``); ends mid-sentence continuing to p. 90 (``...plus a root-two rectangle, .5``). On the printed page, Fig. 16 visually bisects the sentence ``This rectangle is also connected`` / ``with the 1.309 rectangle...``; in RST, the sentence is kept unbroken and ``.. picture:: 0128.g1.png`` is placed cleanly below the paragraph.
+- **Line-break de-hyphenation**: ``com-posing`` -> ``composing`` (in caption), ``invari-ably`` -> ``invariably``.
+- **Typographic artifact**: A stray printed numeral ``2`` appears centered beneath panel 4 and above the caption ``Fig. 16.``; it is excluded from the tight crop of the four-panel diagram.
+- **Graphics**: One four-panel black-on-white line diagram cropped: ``0128.g1.png`` (Fig. 16, Dr. Caskey's analysis of the Bell Krater, showing the composing units of form; panels labeled ``1``, ``2``, ``3``, ``4``).

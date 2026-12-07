@@ -1,0 +1,16 @@
+:folio: 0118
+:page: 83
+:section: ch_07
+:kind: body
+:role: body
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0118.g1.png
+   :alt: Large Dinos and Stand in the Boston Museum, measured and drawn by L. D. Caskey
+   :caption: Fig. 9. Large Dinos and Stand in the Boston Museum. (Measured and drawn by L. D. Caskey.)
+   :class: archival-plate
+
+considered as a rectangle, apart from the pedestal, this shape is composed of two whirling square rectangles. If the pedestal is considered as an area it is the rectangle 1.045, a fairly common shape in classic art. The combinations of proportions in this vase might be amplified to cover the entire fabric of Greek design. This is also a good example of the free use of ornament within the severe limits of a general shape. The decorated bands on the bowl and pedestal are loosely rendered.
+
+A ratio which frequently appears directly or indirectly in Greek vase designs is 1.472, as in this example of an amphora from the Boston Museum, Fig. 11.

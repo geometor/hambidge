@@ -1,0 +1,8 @@
+:folio: 0211
+:page: [162]
+:section: backmatter
+:role: colophon
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+PRINTED IN THE UNITED STATES OF AMERICA

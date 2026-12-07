@@ -1,0 +1,7 @@
+and neck follow proportional subdivisions of the secondary square and the two root-five figures by diagonals to the square, diagonals to the whole and diagonals to a square plus a root-five shape. The diagonals of the whole cut the diagonals of the secondary square and a root-five figure at I and J. These points fix the width of the lip. The points K and L are intersections of the diagonals of the secondary square with diagonals of a square plus a root-five figure. M and N, two points directly connected with the proportions of the foot, are centers of the two root-five shapes.
+
+.. figure:: 0186.g1.png
+   :alt: Fig. 16. Red-figured Lekythos G. R. 589, Metropolitan Museum, New York.
+   :class: archival-plate
+
+   Fig. 16. Red-figured Lekythos G. R. 589, Metropolitan Museum, New York. (Measured and drawn by the Museum Staff.)

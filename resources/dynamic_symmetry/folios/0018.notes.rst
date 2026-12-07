@@ -1,0 +1,8 @@
+Folio 0018 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Condition & Content**: Unnumbered recto leaf bearing ``ACKNOWLEDGMENT`` with a large five-line outline drop-cap initial ``T`` followed by uppercase ``O`` (normalized to ``To`` in transcription); crisp letterpress on clean paper. Signed ``JAY HAMBIDGE`` at lower right.
+- **Editorial Decisions**: End-of-line hyphens in ``imme-/diately`` and ``per-/mission`` joined across lines.
+- **Figures / Plates**: None (typographic outline drop-cap initial ``T`` only).
+- **Section**: ``frontmatter`` (Acknowledgment).

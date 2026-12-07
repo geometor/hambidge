@@ -1,0 +1,5 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** Unnumbered blank verso of tipped-in museum photographic plate (folio ``0170``, between printed pp. 124 and 125).
+- **Role:** ``blank`` (``skip: true`` in book assembly).
+- **Stamp:** Rectangular library ink stamp near center: ``THE NEW YORK PUBLIC LIBRARY / ASTOR, LENOX / TILDEN FOUNDATIONS``.
+- **Figures:** None.

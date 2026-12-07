@@ -1,0 +1,26 @@
+{
+  "folio": "0143",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "page": "102",
+  "section": "ch_08",
+  "role": "body",
+  "kind": "body",
+  "skip": false,
+  "transcription_blocked": true,
+  "running_header": "DYNAMIC SYMMETRY",
+  "language": "en",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0143.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [405, 1097, 951, 939],
+      "size": [951, 939],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Fig. 21. Stamnos 06.1021.176, Metropolitan Museum, New York. (Measured and drawn by the Museum Staff.)"
+    }
+  ]
+}

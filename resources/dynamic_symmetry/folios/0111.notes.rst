@@ -1,0 +1,8 @@
+Folio 0111 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed p. 78 (running header ``DYNAMIC SYMMETRY``).
+- **Continuity**: Opens mid-sentence continuing from p. 77 (``shape of 1.809...``); ends mid-sentence continuing to p. 79 (``This area is composed of a square``).
+- **Line-break de-hyphenation**: ``rec-tangle`` -> ``rectangle``, ``Other-wise`` -> ``Otherwise``.
+- **Orthography**: Preserved both unhyphenated ``one half`` (line 1) and hyphenated ``one-half`` (line 3), plus italicized ``*a*`` and ``*b*`` in ``Fig. 6, *a* and *b*.``.
+- **Graphics**: One black-on-white line diagram cropped: ``0111.g1.png`` (Fig. 4, Nolan Amphora 10.184, Boston Museum).

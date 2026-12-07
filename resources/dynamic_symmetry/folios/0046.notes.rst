@@ -1,0 +1,7 @@
+Folio 0046 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 27, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter Two (``ch_02``).
+- **Layout**: Full-page illustration leaf containing only two black-on-white line drawings (``Fig. 15.`` and ``Fig. 16.``) with no body prose; the sentence broken at the bottom of folio 0045 (p. 26) resumes at the top of folio 0047 (p. 28).
+- **Diagrams**: ``0046.g1.png`` (Fig. 15, cropped cleanly between the running header ending at y=133 and caption beginning at y=1218) and ``0046.g2.png`` (Fig. 16).

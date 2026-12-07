@@ -1,0 +1,9 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``138`` (unnumbered chapter-opening page; no running header).
+- **Section:** Opens Chapter XII — ``CHAPTER TWELVE: STATIC SYMMETRY`` (``ch_12``).
+- **Transcription status:** ``transcription_blocked: true`` — verbatim prose transcription of printed p. 138 triggered the model's recitation/copyright filter. Per project filter-honesty rules, no evasion was attempted; both diagram crops and full folio metadata are recorded.
+- **Layout note:** Opens with heading ``CHAPTER TWELVE: STATIC SYMMETRY``, ornamental drop-cap ``T`` with all-caps ``HE``, and two inline circle-packing diagrams (Figs. 1 and 2).
+- **Content summary (editorial metadata only):** Introduces Chapter XII (Static Symmetry), contrasting radial/static symmetry based on equilateral triangles, squares, and pentagons with dynamic symmetry, and illustrating square and triangular circle-packing networks (Figs. 1–2) and inscribed/escribed circles of an equilateral triangle.
+- **Figures:**
+  - ``0187.g1.png`` — Fig. 1, Circle packing generating a square network (``[657, 1050, 1080, 1280]``, 423 × 230 px).
+  - ``0187.g2.png`` — Fig. 2, Circle packing generating an equilateral-triangle network (``[593, 1587, 1144, 1818]``, 551 × 231 px).

@@ -1,0 +1,1341 @@
+{
+  "edition": "dynamic_symmetry",
+  "source": "Internet Archive: dynamicsymmetryg00hamb",
+  "title": "Dynamic Symmetry: The Greek Vase (Yale University Press, 1920)",
+  "total_scans": 222,
+  "total_mb": 97.74,
+  "scans": [
+    {
+      "folio": "0001",
+      "leaf": 0,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$0/full/1600,/0/default.jpg",
+      "bytes": 1967059
+    },
+    {
+      "folio": "0002",
+      "leaf": 1,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$1/full/1600,/0/default.jpg",
+      "bytes": 2472624
+    },
+    {
+      "folio": "0003",
+      "leaf": 2,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$2/full/1600,/0/default.jpg",
+      "bytes": 267505
+    },
+    {
+      "folio": "0004",
+      "leaf": 3,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$3/full/1600,/0/default.jpg",
+      "bytes": 260933
+    },
+    {
+      "folio": "0005",
+      "leaf": 4,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$4/full/1600,/0/default.jpg",
+      "bytes": 182533
+    },
+    {
+      "folio": "0006",
+      "leaf": 5,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$5/full/1600,/0/default.jpg",
+      "bytes": 137808
+    },
+    {
+      "folio": "0007",
+      "leaf": 6,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$6/full/1600,/0/default.jpg",
+      "bytes": 175603
+    },
+    {
+      "folio": "0008",
+      "leaf": 7,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$7/full/1600,/0/default.jpg",
+      "bytes": 796967
+    },
+    {
+      "folio": "0009",
+      "leaf": 8,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$8/full/1600,/0/default.jpg",
+      "bytes": 686635
+    },
+    {
+      "folio": "0010",
+      "leaf": 9,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$9/full/1600,/0/default.jpg",
+      "bytes": 334449
+    },
+    {
+      "folio": "0011",
+      "leaf": 10,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$10/full/1600,/0/default.jpg",
+      "bytes": 614468
+    },
+    {
+      "folio": "0012",
+      "leaf": 11,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$11/full/1600,/0/default.jpg",
+      "bytes": 280152
+    },
+    {
+      "folio": "0013",
+      "leaf": 12,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$12/full/1600,/0/default.jpg",
+      "bytes": 474151
+    },
+    {
+      "folio": "0014",
+      "leaf": 13,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$13/full/1600,/0/default.jpg",
+      "bytes": 199934
+    },
+    {
+      "folio": "0015",
+      "leaf": 14,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$14/full/1600,/0/default.jpg",
+      "bytes": 666650
+    },
+    {
+      "folio": "0016",
+      "leaf": 15,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$15/full/1600,/0/default.jpg",
+      "bytes": 203857
+    },
+    {
+      "folio": "0017",
+      "leaf": 16,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$16/full/1600,/0/default.jpg",
+      "bytes": 676262
+    },
+    {
+      "folio": "0018",
+      "leaf": 17,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$17/full/1600,/0/default.jpg",
+      "bytes": 295729
+    },
+    {
+      "folio": "0019",
+      "leaf": 18,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$18/full/1600,/0/default.jpg",
+      "bytes": 543056
+    },
+    {
+      "folio": "0020",
+      "leaf": 19,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$19/full/1600,/0/default.jpg",
+      "bytes": 238485
+    },
+    {
+      "folio": "0021",
+      "leaf": 20,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$20/full/1600,/0/default.jpg",
+      "bytes": 682874
+    },
+    {
+      "folio": "0022",
+      "leaf": 21,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$21/full/1600,/0/default.jpg",
+      "bytes": 200731
+    },
+    {
+      "folio": "0023",
+      "leaf": 22,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$22/full/1600,/0/default.jpg",
+      "bytes": 738346
+    },
+    {
+      "folio": "0024",
+      "leaf": 23,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$23/full/1600,/0/default.jpg",
+      "bytes": 246529
+    },
+    {
+      "folio": "0025",
+      "leaf": 24,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$24/full/1600,/0/default.jpg",
+      "bytes": 846855
+    },
+    {
+      "folio": "0026",
+      "leaf": 25,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$25/full/1600,/0/default.jpg",
+      "bytes": 543240
+    },
+    {
+      "folio": "0027",
+      "leaf": 26,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$26/full/1600,/0/default.jpg",
+      "bytes": 526487
+    },
+    {
+      "folio": "0028",
+      "leaf": 27,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$27/full/1600,/0/default.jpg",
+      "bytes": 415984
+    },
+    {
+      "folio": "0029",
+      "leaf": 28,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$28/full/1600,/0/default.jpg",
+      "bytes": 524213
+    },
+    {
+      "folio": "0030",
+      "leaf": 29,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$29/full/1600,/0/default.jpg",
+      "bytes": 565516
+    },
+    {
+      "folio": "0031",
+      "leaf": 30,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$30/full/1600,/0/default.jpg",
+      "bytes": 506663
+    },
+    {
+      "folio": "0032",
+      "leaf": 31,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$31/full/1600,/0/default.jpg",
+      "bytes": 592083
+    },
+    {
+      "folio": "0033",
+      "leaf": 32,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$32/full/1600,/0/default.jpg",
+      "bytes": 527162
+    },
+    {
+      "folio": "0034",
+      "leaf": 33,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$33/full/1600,/0/default.jpg",
+      "bytes": 560255
+    },
+    {
+      "folio": "0035",
+      "leaf": 34,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$34/full/1600,/0/default.jpg",
+      "bytes": 556736
+    },
+    {
+      "folio": "0036",
+      "leaf": 35,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$35/full/1600,/0/default.jpg",
+      "bytes": 581950
+    },
+    {
+      "folio": "0037",
+      "leaf": 36,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$36/full/1600,/0/default.jpg",
+      "bytes": 490608
+    },
+    {
+      "folio": "0038",
+      "leaf": 37,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$37/full/1600,/0/default.jpg",
+      "bytes": 627717
+    },
+    {
+      "folio": "0039",
+      "leaf": 38,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$38/full/1600,/0/default.jpg",
+      "bytes": 494104
+    },
+    {
+      "folio": "0040",
+      "leaf": 39,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$39/full/1600,/0/default.jpg",
+      "bytes": 526303
+    },
+    {
+      "folio": "0041",
+      "leaf": 40,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$40/full/1600,/0/default.jpg",
+      "bytes": 469065
+    },
+    {
+      "folio": "0042",
+      "leaf": 41,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$41/full/1600,/0/default.jpg",
+      "bytes": 475272
+    },
+    {
+      "folio": "0043",
+      "leaf": 42,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$42/full/1600,/0/default.jpg",
+      "bytes": 432495
+    },
+    {
+      "folio": "0044",
+      "leaf": 43,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$43/full/1600,/0/default.jpg",
+      "bytes": 477862
+    },
+    {
+      "folio": "0045",
+      "leaf": 44,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$44/full/1600,/0/default.jpg",
+      "bytes": 499966
+    },
+    {
+      "folio": "0046",
+      "leaf": 45,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$45/full/1600,/0/default.jpg",
+      "bytes": 378468
+    },
+    {
+      "folio": "0047",
+      "leaf": 46,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$46/full/1600,/0/default.jpg",
+      "bytes": 434572
+    },
+    {
+      "folio": "0048",
+      "leaf": 47,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$47/full/1600,/0/default.jpg",
+      "bytes": 485722
+    },
+    {
+      "folio": "0049",
+      "leaf": 48,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$48/full/1600,/0/default.jpg",
+      "bytes": 498924
+    },
+    {
+      "folio": "0050",
+      "leaf": 49,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$49/full/1600,/0/default.jpg",
+      "bytes": 401440
+    },
+    {
+      "folio": "0051",
+      "leaf": 50,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$50/full/1600,/0/default.jpg",
+      "bytes": 390869
+    },
+    {
+      "folio": "0052",
+      "leaf": 51,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$51/full/1600,/0/default.jpg",
+      "bytes": 383895
+    },
+    {
+      "folio": "0053",
+      "leaf": 52,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$52/full/1600,/0/default.jpg",
+      "bytes": 360954
+    },
+    {
+      "folio": "0054",
+      "leaf": 53,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$53/full/1600,/0/default.jpg",
+      "bytes": 346230
+    },
+    {
+      "folio": "0055",
+      "leaf": 54,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$54/full/1600,/0/default.jpg",
+      "bytes": 388465
+    },
+    {
+      "folio": "0056",
+      "leaf": 55,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$55/full/1600,/0/default.jpg",
+      "bytes": 409262
+    },
+    {
+      "folio": "0057",
+      "leaf": 56,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$56/full/1600,/0/default.jpg",
+      "bytes": 398174
+    },
+    {
+      "folio": "0058",
+      "leaf": 57,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$57/full/1600,/0/default.jpg",
+      "bytes": 406097
+    },
+    {
+      "folio": "0059",
+      "leaf": 58,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$58/full/1600,/0/default.jpg",
+      "bytes": 364770
+    },
+    {
+      "folio": "0060",
+      "leaf": 59,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$59/full/1600,/0/default.jpg",
+      "bytes": 363614
+    },
+    {
+      "folio": "0061",
+      "leaf": 60,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$60/full/1600,/0/default.jpg",
+      "bytes": 455944
+    },
+    {
+      "folio": "0062",
+      "leaf": 61,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$61/full/1600,/0/default.jpg",
+      "bytes": 406725
+    },
+    {
+      "folio": "0063",
+      "leaf": 62,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$62/full/1600,/0/default.jpg",
+      "bytes": 577173
+    },
+    {
+      "folio": "0064",
+      "leaf": 63,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$63/full/1600,/0/default.jpg",
+      "bytes": 409032
+    },
+    {
+      "folio": "0065",
+      "leaf": 64,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$64/full/1600,/0/default.jpg",
+      "bytes": 292620
+    },
+    {
+      "folio": "0066",
+      "leaf": 65,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$65/full/1600,/0/default.jpg",
+      "bytes": 329334
+    },
+    {
+      "folio": "0067",
+      "leaf": 66,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$66/full/1600,/0/default.jpg",
+      "bytes": 416649
+    },
+    {
+      "folio": "0068",
+      "leaf": 67,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$67/full/1600,/0/default.jpg",
+      "bytes": 477013
+    },
+    {
+      "folio": "0069",
+      "leaf": 68,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$68/full/1600,/0/default.jpg",
+      "bytes": 513704
+    },
+    {
+      "folio": "0070",
+      "leaf": 69,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$69/full/1600,/0/default.jpg",
+      "bytes": 305438
+    },
+    {
+      "folio": "0071",
+      "leaf": 70,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$70/full/1600,/0/default.jpg",
+      "bytes": 442618
+    },
+    {
+      "folio": "0072",
+      "leaf": 71,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$71/full/1600,/0/default.jpg",
+      "bytes": 440541
+    },
+    {
+      "folio": "0073",
+      "leaf": 72,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$72/full/1600,/0/default.jpg",
+      "bytes": 403544
+    },
+    {
+      "folio": "0074",
+      "leaf": 73,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$73/full/1600,/0/default.jpg",
+      "bytes": 224553
+    },
+    {
+      "folio": "0075",
+      "leaf": 74,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$74/full/1600,/0/default.jpg",
+      "bytes": 415553
+    },
+    {
+      "folio": "0076",
+      "leaf": 75,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$75/full/1600,/0/default.jpg",
+      "bytes": 242598
+    },
+    {
+      "folio": "0077",
+      "leaf": 76,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$76/full/1600,/0/default.jpg",
+      "bytes": 489979
+    },
+    {
+      "folio": "0078",
+      "leaf": 77,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$77/full/1600,/0/default.jpg",
+      "bytes": 278273
+    },
+    {
+      "folio": "0079",
+      "leaf": 78,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$78/full/1600,/0/default.jpg",
+      "bytes": 443195
+    },
+    {
+      "folio": "0080",
+      "leaf": 79,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$79/full/1600,/0/default.jpg",
+      "bytes": 322967
+    },
+    {
+      "folio": "0081",
+      "leaf": 80,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$80/full/1600,/0/default.jpg",
+      "bytes": 363894
+    },
+    {
+      "folio": "0082",
+      "leaf": 81,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$81/full/1600,/0/default.jpg",
+      "bytes": 332143
+    },
+    {
+      "folio": "0083",
+      "leaf": 82,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$82/full/1600,/0/default.jpg",
+      "bytes": 328493
+    },
+    {
+      "folio": "0084",
+      "leaf": 83,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$83/full/1600,/0/default.jpg",
+      "bytes": 277870
+    },
+    {
+      "folio": "0085",
+      "leaf": 84,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$84/full/1600,/0/default.jpg",
+      "bytes": 315205
+    },
+    {
+      "folio": "0086",
+      "leaf": 85,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$85/full/1600,/0/default.jpg",
+      "bytes": 414799
+    },
+    {
+      "folio": "0087",
+      "leaf": 86,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$86/full/1600,/0/default.jpg",
+      "bytes": 363127
+    },
+    {
+      "folio": "0088",
+      "leaf": 87,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$87/full/1600,/0/default.jpg",
+      "bytes": 258577
+    },
+    {
+      "folio": "0089",
+      "leaf": 88,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$88/full/1600,/0/default.jpg",
+      "bytes": 327484
+    },
+    {
+      "folio": "0090",
+      "leaf": 89,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$89/full/1600,/0/default.jpg",
+      "bytes": 328339
+    },
+    {
+      "folio": "0091",
+      "leaf": 90,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$90/full/1600,/0/default.jpg",
+      "bytes": 239716
+    },
+    {
+      "folio": "0092",
+      "leaf": 91,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$91/full/1600,/0/default.jpg",
+      "bytes": 250292
+    },
+    {
+      "folio": "0093",
+      "leaf": 92,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$92/full/1600,/0/default.jpg",
+      "bytes": 326823
+    },
+    {
+      "folio": "0094",
+      "leaf": 93,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$93/full/1600,/0/default.jpg",
+      "bytes": 286412
+    },
+    {
+      "folio": "0095",
+      "leaf": 94,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$94/full/1600,/0/default.jpg",
+      "bytes": 452957
+    },
+    {
+      "folio": "0096",
+      "leaf": 95,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$95/full/1600,/0/default.jpg",
+      "bytes": 339067
+    },
+    {
+      "folio": "0097",
+      "leaf": 96,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$96/full/1600,/0/default.jpg",
+      "bytes": 348836
+    },
+    {
+      "folio": "0098",
+      "leaf": 97,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$97/full/1600,/0/default.jpg",
+      "bytes": 263817
+    },
+    {
+      "folio": "0099",
+      "leaf": 98,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$98/full/1600,/0/default.jpg",
+      "bytes": 416175
+    },
+    {
+      "folio": "0100",
+      "leaf": 99,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$99/full/1600,/0/default.jpg",
+      "bytes": 313340
+    },
+    {
+      "folio": "0101",
+      "leaf": 100,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$100/full/1600,/0/default.jpg",
+      "bytes": 362882
+    },
+    {
+      "folio": "0102",
+      "leaf": 101,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$101/full/1600,/0/default.jpg",
+      "bytes": 331962
+    },
+    {
+      "folio": "0103",
+      "leaf": 102,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$102/full/1600,/0/default.jpg",
+      "bytes": 268712
+    },
+    {
+      "folio": "0104",
+      "leaf": 103,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$103/full/1600,/0/default.jpg",
+      "bytes": 351067
+    },
+    {
+      "folio": "0105",
+      "leaf": 104,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$104/full/1600,/0/default.jpg",
+      "bytes": 446195
+    },
+    {
+      "folio": "0106",
+      "leaf": 105,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$105/full/1600,/0/default.jpg",
+      "bytes": 275528
+    },
+    {
+      "folio": "0107",
+      "leaf": 106,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$106/full/1600,/0/default.jpg",
+      "bytes": 389416
+    },
+    {
+      "folio": "0108",
+      "leaf": 107,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$107/full/1600,/0/default.jpg",
+      "bytes": 352613
+    },
+    {
+      "folio": "0109",
+      "leaf": 108,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$108/full/1600,/0/default.jpg",
+      "bytes": 292852
+    },
+    {
+      "folio": "0110",
+      "leaf": 109,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$109/full/1600,/0/default.jpg",
+      "bytes": 284963
+    },
+    {
+      "folio": "0111",
+      "leaf": 110,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$110/full/1600,/0/default.jpg",
+      "bytes": 335683
+    },
+    {
+      "folio": "0112",
+      "leaf": 111,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$111/full/1600,/0/default.jpg",
+      "bytes": 234747
+    },
+    {
+      "folio": "0113",
+      "leaf": 112,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$112/full/1600,/0/default.jpg",
+      "bytes": 390254
+    },
+    {
+      "folio": "0114",
+      "leaf": 113,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$113/full/1600,/0/default.jpg",
+      "bytes": 275808
+    },
+    {
+      "folio": "0115",
+      "leaf": 114,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$114/full/1600,/0/default.jpg",
+      "bytes": 325225
+    },
+    {
+      "folio": "0116",
+      "leaf": 115,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$115/full/1600,/0/default.jpg",
+      "bytes": 475525
+    },
+    {
+      "folio": "0117",
+      "leaf": 116,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$116/full/1600,/0/default.jpg",
+      "bytes": 328450
+    },
+    {
+      "folio": "0118",
+      "leaf": 117,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$117/full/1600,/0/default.jpg",
+      "bytes": 265541
+    },
+    {
+      "folio": "0119",
+      "leaf": 118,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$118/full/1600,/0/default.jpg",
+      "bytes": 357420
+    },
+    {
+      "folio": "0120",
+      "leaf": 119,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$119/full/1600,/0/default.jpg",
+      "bytes": 523148
+    },
+    {
+      "folio": "0121",
+      "leaf": 120,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$120/full/1600,/0/default.jpg",
+      "bytes": 278908
+    },
+    {
+      "folio": "0122",
+      "leaf": 121,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$121/full/1600,/0/default.jpg",
+      "bytes": 297925
+    },
+    {
+      "folio": "0123",
+      "leaf": 122,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$122/full/1600,/0/default.jpg",
+      "bytes": 386531
+    },
+    {
+      "folio": "0124",
+      "leaf": 123,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$123/full/1600,/0/default.jpg",
+      "bytes": 237598
+    },
+    {
+      "folio": "0125",
+      "leaf": 124,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$124/full/1600,/0/default.jpg",
+      "bytes": 416681
+    },
+    {
+      "folio": "0126",
+      "leaf": 125,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$125/full/1600,/0/default.jpg",
+      "bytes": 359561
+    },
+    {
+      "folio": "0127",
+      "leaf": 126,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$126/full/1600,/0/default.jpg",
+      "bytes": 283686
+    },
+    {
+      "folio": "0128",
+      "leaf": 127,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$127/full/1600,/0/default.jpg",
+      "bytes": 294734
+    },
+    {
+      "folio": "0129",
+      "leaf": 128,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$128/full/1600,/0/default.jpg",
+      "bytes": 280663
+    },
+    {
+      "folio": "0130",
+      "leaf": 129,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$129/full/1600,/0/default.jpg",
+      "bytes": 307753
+    },
+    {
+      "folio": "0131",
+      "leaf": 130,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$130/full/1600,/0/default.jpg",
+      "bytes": 442737
+    },
+    {
+      "folio": "0132",
+      "leaf": 131,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$131/full/1600,/0/default.jpg",
+      "bytes": 243670
+    },
+    {
+      "folio": "0133",
+      "leaf": 132,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$132/full/1600,/0/default.jpg",
+      "bytes": 361222
+    },
+    {
+      "folio": "0134",
+      "leaf": 133,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$133/full/1600,/0/default.jpg",
+      "bytes": 326803
+    },
+    {
+      "folio": "0135",
+      "leaf": 134,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$134/full/1600,/0/default.jpg",
+      "bytes": 354566
+    },
+    {
+      "folio": "0136",
+      "leaf": 135,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$135/full/1600,/0/default.jpg",
+      "bytes": 279337
+    },
+    {
+      "folio": "0137",
+      "leaf": 136,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$136/full/1600,/0/default.jpg",
+      "bytes": 407063
+    },
+    {
+      "folio": "0138",
+      "leaf": 137,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$137/full/1600,/0/default.jpg",
+      "bytes": 352857
+    },
+    {
+      "folio": "0139",
+      "leaf": 138,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$138/full/1600,/0/default.jpg",
+      "bytes": 410663
+    },
+    {
+      "folio": "0140",
+      "leaf": 139,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$139/full/1600,/0/default.jpg",
+      "bytes": 397946
+    },
+    {
+      "folio": "0141",
+      "leaf": 140,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$140/full/1600,/0/default.jpg",
+      "bytes": 280583
+    },
+    {
+      "folio": "0142",
+      "leaf": 141,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$141/full/1600,/0/default.jpg",
+      "bytes": 309305
+    },
+    {
+      "folio": "0143",
+      "leaf": 142,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$142/full/1600,/0/default.jpg",
+      "bytes": 393691
+    },
+    {
+      "folio": "0144",
+      "leaf": 143,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$143/full/1600,/0/default.jpg",
+      "bytes": 330781
+    },
+    {
+      "folio": "0145",
+      "leaf": 144,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$144/full/1600,/0/default.jpg",
+      "bytes": 338371
+    },
+    {
+      "folio": "0146",
+      "leaf": 145,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$145/full/1600,/0/default.jpg",
+      "bytes": 429328
+    },
+    {
+      "folio": "0147",
+      "leaf": 146,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$146/full/1600,/0/default.jpg",
+      "bytes": 379906
+    },
+    {
+      "folio": "0148",
+      "leaf": 147,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$147/full/1600,/0/default.jpg",
+      "bytes": 351102
+    },
+    {
+      "folio": "0149",
+      "leaf": 148,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$148/full/1600,/0/default.jpg",
+      "bytes": 385687
+    },
+    {
+      "folio": "0150",
+      "leaf": 149,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$149/full/1600,/0/default.jpg",
+      "bytes": 353932
+    },
+    {
+      "folio": "0151",
+      "leaf": 150,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$150/full/1600,/0/default.jpg",
+      "bytes": 323541
+    },
+    {
+      "folio": "0152",
+      "leaf": 151,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$151/full/1600,/0/default.jpg",
+      "bytes": 241135
+    },
+    {
+      "folio": "0153",
+      "leaf": 152,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$152/full/1600,/0/default.jpg",
+      "bytes": 309605
+    },
+    {
+      "folio": "0154",
+      "leaf": 153,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$153/full/1600,/0/default.jpg",
+      "bytes": 249437
+    },
+    {
+      "folio": "0155",
+      "leaf": 154,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$154/full/1600,/0/default.jpg",
+      "bytes": 259359
+    },
+    {
+      "folio": "0156",
+      "leaf": 155,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$155/full/1600,/0/default.jpg",
+      "bytes": 173049
+    },
+    {
+      "folio": "0157",
+      "leaf": 156,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$156/full/1600,/0/default.jpg",
+      "bytes": 499395
+    },
+    {
+      "folio": "0158",
+      "leaf": 157,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$157/full/1600,/0/default.jpg",
+      "bytes": 235000
+    },
+    {
+      "folio": "0159",
+      "leaf": 158,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$158/full/1600,/0/default.jpg",
+      "bytes": 224886
+    },
+    {
+      "folio": "0160",
+      "leaf": 159,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$159/full/1600,/0/default.jpg",
+      "bytes": 277195
+    },
+    {
+      "folio": "0161",
+      "leaf": 160,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$160/full/1600,/0/default.jpg",
+      "bytes": 346934
+    },
+    {
+      "folio": "0162",
+      "leaf": 161,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$161/full/1600,/0/default.jpg",
+      "bytes": 307102
+    },
+    {
+      "folio": "0163",
+      "leaf": 162,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$162/full/1600,/0/default.jpg",
+      "bytes": 424581
+    },
+    {
+      "folio": "0164",
+      "leaf": 163,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$163/full/1600,/0/default.jpg",
+      "bytes": 312571
+    },
+    {
+      "folio": "0165",
+      "leaf": 164,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$164/full/1600,/0/default.jpg",
+      "bytes": 341337
+    },
+    {
+      "folio": "0166",
+      "leaf": 165,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$165/full/1600,/0/default.jpg",
+      "bytes": 252829
+    },
+    {
+      "folio": "0167",
+      "leaf": 166,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$166/full/1600,/0/default.jpg",
+      "bytes": 321144
+    },
+    {
+      "folio": "0168",
+      "leaf": 167,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$167/full/1600,/0/default.jpg",
+      "bytes": 366331
+    },
+    {
+      "folio": "0169",
+      "leaf": 168,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$168/full/1600,/0/default.jpg",
+      "bytes": 304850
+    },
+    {
+      "folio": "0170",
+      "leaf": 169,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$169/full/1600,/0/default.jpg",
+      "bytes": 389468
+    },
+    {
+      "folio": "0171",
+      "leaf": 170,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$170/full/1600,/0/default.jpg",
+      "bytes": 247265
+    },
+    {
+      "folio": "0172",
+      "leaf": 171,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$171/full/1600,/0/default.jpg",
+      "bytes": 224539
+    },
+    {
+      "folio": "0173",
+      "leaf": 172,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$172/full/1600,/0/default.jpg",
+      "bytes": 290252
+    },
+    {
+      "folio": "0174",
+      "leaf": 173,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$173/full/1600,/0/default.jpg",
+      "bytes": 348272
+    },
+    {
+      "folio": "0175",
+      "leaf": 174,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$174/full/1600,/0/default.jpg",
+      "bytes": 337351
+    },
+    {
+      "folio": "0176",
+      "leaf": 175,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$175/full/1600,/0/default.jpg",
+      "bytes": 410158
+    },
+    {
+      "folio": "0177",
+      "leaf": 176,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$176/full/1600,/0/default.jpg",
+      "bytes": 193945
+    },
+    {
+      "folio": "0178",
+      "leaf": 177,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$177/full/1600,/0/default.jpg",
+      "bytes": 235128
+    },
+    {
+      "folio": "0179",
+      "leaf": 178,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$178/full/1600,/0/default.jpg",
+      "bytes": 372770
+    },
+    {
+      "folio": "0180",
+      "leaf": 179,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$179/full/1600,/0/default.jpg",
+      "bytes": 231681
+    },
+    {
+      "folio": "0181",
+      "leaf": 180,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$180/full/1600,/0/default.jpg",
+      "bytes": 332547
+    },
+    {
+      "folio": "0182",
+      "leaf": 181,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$181/full/1600,/0/default.jpg",
+      "bytes": 223606
+    },
+    {
+      "folio": "0183",
+      "leaf": 182,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$182/full/1600,/0/default.jpg",
+      "bytes": 301301
+    },
+    {
+      "folio": "0184",
+      "leaf": 183,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$183/full/1600,/0/default.jpg",
+      "bytes": 214805
+    },
+    {
+      "folio": "0185",
+      "leaf": 184,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$184/full/1600,/0/default.jpg",
+      "bytes": 320990
+    },
+    {
+      "folio": "0186",
+      "leaf": 185,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$185/full/1600,/0/default.jpg",
+      "bytes": 230079
+    },
+    {
+      "folio": "0187",
+      "leaf": 186,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$186/full/1600,/0/default.jpg",
+      "bytes": 411565
+    },
+    {
+      "folio": "0188",
+      "leaf": 187,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$187/full/1600,/0/default.jpg",
+      "bytes": 354474
+    },
+    {
+      "folio": "0189",
+      "leaf": 188,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$188/full/1600,/0/default.jpg",
+      "bytes": 424563
+    },
+    {
+      "folio": "0190",
+      "leaf": 189,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$189/full/1600,/0/default.jpg",
+      "bytes": 294143
+    },
+    {
+      "folio": "0191",
+      "leaf": 190,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$190/full/1600,/0/default.jpg",
+      "bytes": 550260
+    },
+    {
+      "folio": "0192",
+      "leaf": 191,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$191/full/1600,/0/default.jpg",
+      "bytes": 616517
+    },
+    {
+      "folio": "0193",
+      "leaf": 192,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$192/full/1600,/0/default.jpg",
+      "bytes": 628491
+    },
+    {
+      "folio": "0194",
+      "leaf": 193,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$193/full/1600,/0/default.jpg",
+      "bytes": 560305
+    },
+    {
+      "folio": "0195",
+      "leaf": 194,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$194/full/1600,/0/default.jpg",
+      "bytes": 624703
+    },
+    {
+      "folio": "0196",
+      "leaf": 195,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$195/full/1600,/0/default.jpg",
+      "bytes": 656253
+    },
+    {
+      "folio": "0197",
+      "leaf": 196,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$196/full/1600,/0/default.jpg",
+      "bytes": 659538
+    },
+    {
+      "folio": "0198",
+      "leaf": 197,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$197/full/1600,/0/default.jpg",
+      "bytes": 518503
+    },
+    {
+      "folio": "0199",
+      "leaf": 198,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$198/full/1600,/0/default.jpg",
+      "bytes": 695653
+    },
+    {
+      "folio": "0200",
+      "leaf": 199,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$199/full/1600,/0/default.jpg",
+      "bytes": 647992
+    },
+    {
+      "folio": "0201",
+      "leaf": 200,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$200/full/1600,/0/default.jpg",
+      "bytes": 683744
+    },
+    {
+      "folio": "0202",
+      "leaf": 201,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$201/full/1600,/0/default.jpg",
+      "bytes": 476239
+    },
+    {
+      "folio": "0203",
+      "leaf": 202,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$202/full/1600,/0/default.jpg",
+      "bytes": 672846
+    },
+    {
+      "folio": "0204",
+      "leaf": 203,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$203/full/1600,/0/default.jpg",
+      "bytes": 560236
+    },
+    {
+      "folio": "0205",
+      "leaf": 204,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$204/full/1600,/0/default.jpg",
+      "bytes": 619478
+    },
+    {
+      "folio": "0206",
+      "leaf": 205,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$205/full/1600,/0/default.jpg",
+      "bytes": 595835
+    },
+    {
+      "folio": "0207",
+      "leaf": 206,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$206/full/1600,/0/default.jpg",
+      "bytes": 652200
+    },
+    {
+      "folio": "0208",
+      "leaf": 207,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$207/full/1600,/0/default.jpg",
+      "bytes": 572534
+    },
+    {
+      "folio": "0209",
+      "leaf": 208,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$208/full/1600,/0/default.jpg",
+      "bytes": 551786
+    },
+    {
+      "folio": "0210",
+      "leaf": 209,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$209/full/1600,/0/default.jpg",
+      "bytes": 492420
+    },
+    {
+      "folio": "0211",
+      "leaf": 210,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$210/full/1600,/0/default.jpg",
+      "bytes": 728251
+    },
+    {
+      "folio": "0212",
+      "leaf": 211,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$211/full/1600,/0/default.jpg",
+      "bytes": 721513
+    },
+    {
+      "folio": "0213",
+      "leaf": 212,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$212/full/1600,/0/default.jpg",
+      "bytes": 631167
+    },
+    {
+      "folio": "0214",
+      "leaf": 213,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$213/full/1600,/0/default.jpg",
+      "bytes": 54936
+    },
+    {
+      "folio": "0215",
+      "leaf": 214,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$214/full/1600,/0/default.jpg",
+      "bytes": 121121
+    },
+    {
+      "folio": "0216",
+      "leaf": 215,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$215/full/1600,/0/default.jpg",
+      "bytes": 46702
+    },
+    {
+      "folio": "0217",
+      "leaf": 216,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$216/full/1600,/0/default.jpg",
+      "bytes": 199428
+    },
+    {
+      "folio": "0218",
+      "leaf": 217,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$217/full/1600,/0/default.jpg",
+      "bytes": 132263
+    },
+    {
+      "folio": "0219",
+      "leaf": 218,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$218/full/1600,/0/default.jpg",
+      "bytes": 2403391
+    },
+    {
+      "folio": "0220",
+      "leaf": 219,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$219/full/1600,/0/default.jpg",
+      "bytes": 2198383
+    },
+    {
+      "folio": "0221",
+      "leaf": 220,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$220/full/1600,/0/default.jpg",
+      "bytes": 1994923
+    },
+    {
+      "folio": "0222",
+      "leaf": 221,
+      "url": "https://iiif.archive.org/iiif/dynamicsymmetryg00hamb$221/full/1600,/0/default.jpg",
+      "bytes": 2139028
+    }
+  ]
+}

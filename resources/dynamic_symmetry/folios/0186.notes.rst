@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``137``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Final page of Chapter XI (``ch_11``).
+- **Print condition:** Crisp typography and diagram; light marginal speckling.
+- **Cross-folio continuity:** Opens mid-sentence (``and neck follow proportional subdivisions...``, continuing from p. 136 / folio ``0185``) and concludes Chapter XI.
+- **Figures:**
+  - ``0186.g1.png`` — Fig. 16, Red-figured Lekythos G. R. 589, Metropolitan Museum, New York (``[374, 629, 1127, 1742]``, 753 × 1113 px). Measured and drawn by the Museum Staff; includes drawn labels ``A, B, C, D, E, G, H, I, J, K, L, M, N``.

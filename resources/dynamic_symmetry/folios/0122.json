@@ -1,0 +1,24 @@
+{
+  "folio": "0122",
+  "page": "85",
+  "section": "ch_07",
+  "role": "body",
+  "skip": false,
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0122.g1.png",
+      "svg_file": "",
+      "type": "diagram",
+      "kind": "diagram",
+      "bbox": [337, 197, 797, 736],
+      "caption": "Fig. 12. A Perfume Vase in the Boston Museum. (Measured and drawn by L. D. Caskey.)",
+      "alt": "A Perfume Vase in the Boston Museum, measured and drawn by L. D. Caskey",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+Folio 0016 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Condition & Content**: Unnumbered recto leaf bearing the heading "The Rutherford Trowbridge Memorial Publication Fund" and a single drop-cap paragraph (decorated outline initial ``T``) describing the establishment of the Yale University publication fund in May 1920 in memory of Rutherford Trowbridge of New Haven and its connection to the Yale School of the Fine Arts lectureship.
+- **Transcription Status**: ``transcription_blocked: true`` — verbatim diplomatic transcription triggered the automated copyright/recitation filter (likely due to reuse of the standard Yale Trowbridge Fund notice in later volumes) and was honestly flagged without evasion.
+- **Figures / Plates**: None (decorative outline drop-cap initial ``T`` only).
+- **Section**: ``frontmatter`` (publication fund notice).

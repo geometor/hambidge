@@ -1,0 +1,16 @@
+:folio: 0210
+:page: 161
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Philological & Archival Audit — Folio 0210 (p. 161)
+===================================================
+
+- **Witness**: Internet Archive ``ia:dynamicsymmetryg00hamb`` (1600×2524 px, ``white_point: [247, 247, 247]``).
+- **Section**: Notes — concludes Note XIV with subsection **THE DUPLICATION OF THE CUBE** (recto page 161, concluding the Notes; running header ``DYNAMIC SYMMETRY``).
+- **Continuity**: Completes the Allman quotation begun at the bottom of folio ``0209`` (p. 160).
+- **Typography & Printed Forms Preserved Verbatim**:
+  - Decorative drop-cap ``P`` opens ``PROCLUS`` (omitting an opening quotation mark before the drop-cap, though closing with ``” Allman, p. 84.``).
+  - Preserves ``Allman p. 159.`` (without comma) and ``he said; ‘double it...’`` (semicolon as printed).
+- **Figure Inventory**: None (pure prose).

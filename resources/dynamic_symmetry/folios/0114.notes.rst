@@ -1,0 +1,7 @@
+Folio 0114 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed p. 81 (running header ``DYNAMIC SYMMETRY``).
+- **Continuity**: Opens mid-sentence continuing from p. 80 (``unnecessary.``); ends mid-sentence continuing to p. 82 (``...and is the basic motif in``).
+- **Caption punctuation**: Preserved verbatim absence of comma after ``12.236.2`` in ``Fig. 7. Nolan Amphora 12.236.2 Metropolitan Museum, New York.``.
+- **Graphics**: One black-on-white line diagram cropped: ``0114.g1.png`` (Fig. 7, Nolan Amphora 12.236.2 Metropolitan Museum, New York; measured and drawn by the Museum Staff).

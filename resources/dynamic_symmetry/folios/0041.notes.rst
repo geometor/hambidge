@@ -1,0 +1,8 @@
+Folio 0041 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 22, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter Two (``ch_02``), including centered small-caps subheading ``The Reciprocal Ratios Within a Square``.
+- **Orthography & Printer Details**: Preserves original spellings ``Iamblicus`` [sic for Iamblichus], ``T. F. Heath`` [sic for T. L. Heath], ``fl. *circa* 300 A. D.``, ``*i. e.*,``, and spaced four-dot ellipsis ``. . . .``. Expression ``.4472 x 2`` encoded as ``:math:`.4472 \times 2```.
+- **Diagrams**: Three line diagrams cropped cleanly: ``0041.g1.png`` (Fig. 6, preserving vertical dimension labels ``.382`` and ``.618`` on left), ``0041.g2.png`` (Fig. 7), and ``0041.g3.png`` (Fig. 8, preserving bottom dimension labels ``.4472``, ``.7236``, ``.4472`` and excluding an unrelated dark ink blot in the left margin).
+- **Continuity**: Continues mid-sentence from folio 0040 (p. 21); ends mid-sentence (``a root-two``), continuing at the top of folio 0042 (p. 23).

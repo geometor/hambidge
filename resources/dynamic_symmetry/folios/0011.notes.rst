@@ -1,0 +1,6 @@
+Folio 0011 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Condition & Content**: Blank verso of folio 0010; slight vertical paper rippling and minor bottom-edge chipping.
+- **Role**: ``blank`` (skipped in codex assembly).

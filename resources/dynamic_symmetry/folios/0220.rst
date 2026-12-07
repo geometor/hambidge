@@ -1,0 +1,8 @@
+:folio: 0220
+:page:
+:section: backmatter
+:role: cover
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. Rear binding / textured endpaper or board (non-content cover leaf).

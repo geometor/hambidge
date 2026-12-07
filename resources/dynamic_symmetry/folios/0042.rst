@@ -1,0 +1,16 @@
+:folio: 0042
+:page: 23
+:section: ch_02
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+rectangle and DE is its diagonal. A diagonal to a root-two rectangle cuts the quadrant arc at H. GD is a root-three rectangle, the diagonal of which cuts the quadrant arc at J. DI is a root-four rectangle and its diagonal cuts the quadrant arc at L. DK is a root-five rectangle and so on. All the root rectangles may be thus obtained within a square.
+
+.. picture:: 0042.g1.png
+   :alt: Fig. 9 — Construction of reciprocal root rectangles (sqrt(2), sqrt(3), sqrt(4), sqrt(5)) inside unit square ADBC using quadrant arc AB centered at D
+   :caption: Fig. 9.
+   :class: archival-plate
+
+The root ratios outside of a square are obtained from diagonals, Fig. 10.
+
+AB, the diagonal of the unit form or square, determines the point C, the side of a root-two rectangle. The diagonal of a root-two rectangle, as AD, becomes the side of a root-three rectangle, as AE. AF, the diagonal of a root-three rectangle, becomes the side of a root-four rectangle, as AG. AH, the diagonal of a root-four rectangle, becomes the side of a root-five rectangle, as AI. AJ, the diagonal of a root-five rectangle becomes the side of a root-six rectangle, and so on to infinity. In any of these rectangles a square on the end is some even multiple of a square on the side. The square constructed on the line AC is double the square on AK; the square on AE is three times the area of the square on AK; the square on AG is four times the square on AK; the square on AI is five times the square on AK, etc. This was the Greek method of describing squares which would be any multiple of a square on a given linear unit.\ :sup:`5` The given linear unit is the line AK. The rectangles inside the square are the reciprocals of the rectangles outside the square. A root-two rectangle inside the square, for example, is one-half the area of the root-two rectangle outside the same square; a root-three inside, one-third of a root-three outside; a root-four inside, one-

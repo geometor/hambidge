@@ -1,0 +1,23 @@
+This element is the side of one of the squares, which is employed to establish the strongly emphasized line AB. (See Fig. 3.)
+
+.. figure:: 0093.g1.png
+   :alt: Dotted outline elevation drawing Fig. 3 of the Brygos kantharos highlighting the heavy horizontal line AB across the base of the bowl
+   :class: archival-plate
+
+   Fig. 3.
+
+The arrangement of the area which constitutes the selected theme, depends upon the application of four whirling square rectangles constructed upon the four sides of the rectangle. These applied rectangles overlap and produce the pattern shown in Fig. 4.
+
+.. figure:: 0093.g2.png
+   :alt: Diagram Fig. 4 showing four overlapping whirling square rectangles AB, CD, DE, and BF applied to the four sides of the enclosing rectangle with labeled vertices D, F, A, C, E, B
+   :class: archival-plate
+
+   Fig. 4.
+
+The whirling square rectangles are AB, CD, DE and BF. The areas AC, FE, are the important features of the design. The area AC determines the width of the bowl and FE the width of the stem at its juncture with the bowl.
+
+.. figure:: 0093.g3.png
+   :alt: Diagram Fig. 5 showing containing rectangle AD with dashed diagonals AB and BC intersecting the whirling square rectangle side at F and establishing the bowl width
+   :class: archival-plate
+
+   Fig. 5.

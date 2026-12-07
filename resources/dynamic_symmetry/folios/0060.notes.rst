@@ -1,0 +1,7 @@
+Folio 0060 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 41, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter Three (``ch_03``).
+- **Typography**: Preserves original alternation between spelled-out ``thirteenth book`` (paragraph 1) and numeral ``13th book`` (paragraph 2), original spacing ``B. C.``, and sentence breaking visually across ``Fig. 34.``. Line-break hyphen in ``semi- / circle`` resolved to ``semicircle`` consistent with three unhyphenated mid-line occurrences of ``semicircle`` on the same page.
+- **Diagrams**: Two line diagrams cropped cleanly: ``0060.g1.png`` (Fig. 33, preserving labels ``G``, ``H``, ``E``, ``M``, ``A``, ``K``, ``C``, ``L``, ``B``) and ``0060.g2.png`` (Fig. 34).

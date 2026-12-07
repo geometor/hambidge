@@ -1,0 +1,30 @@
+{
+  "folio": "0014",
+  "printed_page": "",
+  "section": "frontmatter",
+  "sections_present": [
+    "frontmatter"
+  ],
+  "running_header": "",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "frontmatter",
+  "graphics": [
+    {
+      "id": "0014.g1",
+      "file": "0014.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        1057,
+        860,
+        330,
+        423
+      ],
+      "figure_number": null,
+      "label": "Title-page emblem",
+      "caption": "Dynamic symmetry rectangle with diagonal and reciprocal diagonal.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

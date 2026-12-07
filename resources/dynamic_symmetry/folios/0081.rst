@@ -1,0 +1,13 @@
+.. figure:: 0081.g1.png
+   :alt: Geometric elevation drawing Fig. 17 of the black-figured kylix from the Fogg Museum, Harvard, showing root-two construction lines and labeled points A, N, E, J, K, R, M, L, B, P, Q, D, C, G, S, T, I, F
+   :class: archival-plate
+
+   Fig. 17. Black-figured Kylix from the Fogg Museum, Harvard.
+
+composed of two squares and a root-two rectangle, the sides of which, added, equal the width of the foot. The square CJ in the root-two rectangle AC determines the area LA, a square and a root-two rectangle. The square EM fixes the area NM, also a square and a root-two rectangle. The diagonal NM is the angle-pitch of the lip and is a similar angle to the diagonal of the
+
+.. figure:: 0081.g2.png
+   :alt: Geometric elevation drawing Fig. 18 of a root-two oinochoe from the Boston Museum, showing diagonal construction grid and vertices K, O, P, L, A, B, M, N, E, F, U, V, I, Q, R, J, C, D, G, S, T, H
+   :class: archival-plate
+
+   Fig. 18. A root-two Oinochoe from the Boston Museum.

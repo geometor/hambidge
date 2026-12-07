@@ -1,0 +1,11 @@
+Folio 0129 (Page 90) — Diplomatic Notes
+=======================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: ``90`` (top left) — ``DYNAMIC SYMMETRY`` (top center); omitted from ``0129.rst`` body.
+- **Section**: ``ch_07`` (closing page of Chapter Seven; Chapter Eight opens on Folio ``0130``, p. 91).
+- **Graphics**: ``0129.g1.png`` — black-on-white analytical line diagram of Fig. 17, Bell Krater 07.286.81 (Metropolitan Museum, New York), cropped tightly to ``bbox: [446, 505, 893, 743]``.
+- **Orthographic & Punctuation Notes**:
+  - Preserved original punctuation ``AC, DB, are rectangles`` (comma after ``DB``).
+  - Hyphenated line break ``rec- / tangles`` joined silently as ``rectangles``.
+- **Continuity**: Opens mid-sentence (``plus .7071.``) continuing from Folio ``0128`` (p. 89); closes Chapter Seven with Fig. 17.

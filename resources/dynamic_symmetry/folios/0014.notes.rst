@@ -1,0 +1,8 @@
+Folio 0014 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Condition & Content**: Unnumbered title page recto, clean letterpress impression with raised middle dots (``·``) in the imprint lines and a blind perforated ownership stamp (``NEW YORK PUBLIC LIBRARY``) at lower right (omitted from diplomatic transcription).
+- **Figures / Plates**:
+  - ``0014.g1.png`` — Title-page dynamic symmetry rectangle emblem showing a vertical rectangle with its primary diagonal and perpendicular reciprocal diagonal (``kind: diagram``, ``publish_png: true``, ``invert_png: true``), cropped at ``bbox [1057, 860, 1387, 1283]``.
+- **Section**: ``frontmatter`` (title page).

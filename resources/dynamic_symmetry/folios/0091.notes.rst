@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``64``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Concludes Chapter V (``ch_05``).
+- **Cross-folio continuity:** Opens mid-sentence (``of a rectangle, ...`` continuing ``If the width of the foot is considered as an end and the full height as the side`` from folio ``0090`` / p. 63) and closes Chapter V on a mostly blank lower page.
+- **Orthography & typography:** Preserved verbatim ``*i. e.*,`` and decimal values ``2.732``, ``1.7321``, ``1.366``, ``.366``, ``.732``.
+- **Figures:** None.

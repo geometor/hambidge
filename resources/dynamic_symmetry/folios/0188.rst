@@ -1,0 +1,25 @@
+.. figure:: 0188.g1.png
+   :alt: Fig. 3. Equilateral triangle with inscribed and escribed circles (AB, CD).
+   :class: archival-plate
+
+   Fig. 3.
+
+.. figure:: 0188.g2.png
+   :alt: Fig. 4. Concentric series of equilateral triangles and binary circles.
+   :class: archival-plate
+
+   Fig. 4.
+
+AB in Fig. 3 is one-half CD, and if a series of equilateral triangles be arranged as in Fig. 4 the ratio of the diameters of the circles is binary or doubling. The side of an equilateral triangle compared to the radius of the escribing circle is as one is to the square root of three. Very often both in nature and in art forms, the spaces between the expanding circles in an equilateral triangle pattern, will be occupied by zones of form which are root-three distances from the center of the system; *i. e.*, the radius of a circle represented by such a zone of form units would be equal to the side of an equilateral triangle inscribed in one of the preceding binary circles. But the basic ratio in an expanding system of this type is binary.
+
+The relation between the diameters of circles inscribing and escribing a square is as one is to the square root of two.
+
+This relationship is shown in Fig. 5. CD is to AB as a side is to a diagonal of a square, or unity to root two. But CD is to EF as one is to two.
+
+.. figure:: 0188.g3.png
+   :alt: Fig. 5. Square with inscribed and escribed circles and inscribed rotated square (A, B, C, D, E, F).
+   :class: archival-plate
+
+   Fig. 5.
+
+In a system of squares expanding from a center, as in Fig. 6, the relationship of any three consecutive circles, by radius or diameter, is as :math:`1 : \sqrt{2} : 2`. The equilateral triangle produces the relationship :math:`1 : \sqrt{3} : 2`. The square produces the relationship :math:`1 : \sqrt{2} : 2`. In each case the basic ratio is binary. There is no record that this binary ratio was ever understood though there is abundant evidence that equilateral triangles and squares were used consciously in art for the purpose of maintaining definite relationship between the parts and the whole of a composition. These simple figures form the base of most of the

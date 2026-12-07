@@ -1,0 +1,8 @@
+:folio: 0001
+:section: frontmatter
+:role: cover
+:witness: ia:dynamicsymmetryg00hamb
+
+*[Cover / scanner cradle backing sheet preceding the bound library cover of the digitized volume.]*
+
+*[No printed text or illustrations present.]*

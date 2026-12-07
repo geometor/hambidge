@@ -1,0 +1,12 @@
+Folio 0150 (Page 107) — Diplomatic Notes
+========================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: ``DYNAMIC SYMMETRY`` (top center) — ``107`` (top right).
+- **Section**: ``ch_09`` (Chapter Nine: Skyphoi).
+- **Transcription Status**: ``transcription_blocked: true`` — prose transcription omitted due to automated content/recitation filter trigger during folio processing.
+- **Graphics** (3 analytical diagrams):
+  - ``0150.g1.png`` — Fig. 5, Dr. Caskey's subdivision diagram showing squares (``S``), root-five (:math:`\sqrt{5}`), and whirling square (``W``) areas (``bbox: [100, 995, 624, 349]``).
+  - ``0150.g2.png`` — Fig. 6, diagonal subdivision of the skyphos containing rectangle (``bbox: [749, 997, 620, 347]``).
+  - ``0150.g3.png`` — Fig. 7, three vertical whirling square rectangles (``W``) spanning the skyphos profile (``bbox: [423, 1407, 618, 351]``).
+- **Contents Overview**: Continuation of New York skyphos analysis, discussion of the black-figured Adams Skyphos in the Boston Museum (Fig. 4 and Dr. Caskey's diagrams Figs. 5–7), and opening analysis of a small black-glaze skyphos at Yale (Fig. 8, ratio 2.1213).

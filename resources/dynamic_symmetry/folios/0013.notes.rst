@@ -1,0 +1,8 @@
+Folio 0013 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Condition & Content**: Unnumbered tipped-in photographic frontispiece plate (verso facing the title page) reproducing a black-glazed Attic red-figure Nolan amphora in the Fogg Museum at Harvard, framed by a single hairline border.
+- **Figures / Plates**:
+  - ``0013.g1.png`` — Frontispiece museum photographic plate (``kind: plate``, ``publish_png: true``, ``invert_png: false``), cropped cleanly around the hairline rule at ``bbox [300, 179, 1401, 1967]``.
+- **Section**: ``frontmatter`` (frontispiece plate, ``role: plate``).

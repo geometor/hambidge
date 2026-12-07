@@ -1,0 +1,6 @@
+Folio 0126 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), unnumbered tipped-in museum photographic plate between printed pp. 88 and 89 (Chapter VII, ``ch_07``).
+- **Printed caption layout**: Three centered lines below the black-bordered halftone photograph: lines 1–2 in all capitals ``A LARGE BELL KRATER WITH LUG HANDLES, / MUSEUM OF FINE ARTS, BOSTON``; line 3 in roman ``This vase is known as the Actaeon Krater`` (no final period printed).
+- **Graphics**: One halftone museum photographic plate cropped: ``0126.g1.png`` (``kind: plate``, ``invert_png: false``, ``:class: museum-plate``).

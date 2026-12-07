@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``63``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Chapter V (``ch_05``).
+- **Transcription status:** Verbatim ``.rst`` transcription blocked by the model content/recitation filter (``"transcription_blocked": true``); no ``.rst`` written per filter-honesty policy.
+- **Page summary:** Continues from folio ``0089`` / p. 62 the analysis of black-figured hydria ``108`` in the Stoddard Collection at Yale (``Fig. 5.``), examining the rectangular root-three mesh created by overlapping squares, the points fixing foot width, bowl width, foot height, lip base width, and the band separating the two pictures, and opens a final paragraph comparing the foot width to full height (continuing onto folio ``0091`` / p. 64).
+- **Figures:**
+  - ``0090.g1.png`` (``Fig. 5.``, bbox ``[358, 179, 1188, 1098]``): elevation drawing of Black-figured Hydria ``108`` in the Stoddard Collection at Yale including outer labels ``C``, ``O``, ``H``, ``I``, ``A``, ``Q``, ``E``, ``B``, cropped cleanly excluding running header and printed caption.

@@ -1,0 +1,33 @@
+:folio: 0201
+:page: 152
+:section: notes
+:title: II. Golden Section
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+II. GOLDEN SECTION.
+-------------------
+
+In the “Elements” of Euclid (who flourished about 300 B. C.), the following propositions occur: (1) “To cut a given straight line so that the rectangle contained by the whole and one of the segments is equal to the square on the remaining segment” (Book II, proposition 11); (2) “To cut a given finite line in extreme and mean ratio” (Book VI, proposition 30).\ [#f0201_1]_ While these propositions are equivalent in statement the methods of construction given by Euclid are quite different. There can be little doubt that the construction in the second is due to Euclid and in the first to the Pythagoreans (fifth century B. C.). The result is used “To construct an isosceles triangle having each of the angles at the base double of the remaining one” (Elements, Book IV, 10) and this leads to the construction of a regular pentagon (Book IV, 11).
+
+In the Elements, book XIII, the first five propositions, which are preliminary to the construction and comparison of the five regular solids, and deal with properties of a line segment divided in extreme and mean ratio, are usually attributed to Eudoxus, who flourished about 365 B. C. Proclus tells us that Eudoxus “greatly added to the number of the theorems which Plato originated regarding the section”; scholars agree that “the section” refers to the division in extreme and mean ratio.
+
+The so-called book XIV of Euclid’s Elements, written by Hypsicles of Alexandria between 200 and 100 B. C., contains some results concerning “the section.”
+
+In recent times the name golden section has been applied to the division of a line segment as above\ [#f0201_2]_ in the ratio :math:`(\sqrt{5} - 1) : 2`. Terquem believed that the expression “extreme and mean ratio” (which is an exact translation of Euclid’s Greek phrase) is “une réunion de mots ne présentant aucun sens,”\ [#f0201_3]_ and following J. F. Lorenz (1781) employed the term “continued section.” Terquem has also suggested:\ [#f0201_4]_ “diviser une droite décagonalement.” Leslie introduced the term “medial section.”\ [#f0201_5]_ “Divine proportion” was used by Fra Luca Pacioli in 1509\ [#f0201_6]_ and possibly earlier by Pier della Francesca;\ [#f0201_7]_ “sectio divina” and “proportio divina” occur in the writings of Kepler.
+
+.. [#f0201_1] These enunciations are taken from *The Thirteen Books of Euclid’s Elements* translated with introduction and commentary by T. L. Heath, 3 vols., Cambridge, at the University Press, 1908. For statements in connection with our discussion see particularly, Vol. 1, pp. 137, 403; Vol. 2, p. 99; Vol. 3, p. 441.
+
+.. [#f0201_2] The earliest instances which I find of the use of the term golden section are in J. Helmes, “Eine einfachere, auf einer neuen Analyse beruhende Auflösung der sectio aurea, nebst einer kritischen Beleuchtung der gewöhnlichen Auflösung und der Betrachtung ihres pädagogischen Werthes.” *Archiv der Mathematik*, Grunert, Band 4, 1844, pp. 15–22; in A. Wiegand, *Geometrische Lehrsätze und Aufgaben*, Band 2, 1. Abtheilung, Halle, 1847, p. 142; and also in A. Wiegand, *Der allgemeine goldene Schnitt und sein Zusammenhang mit der harmonischen Theilung.* . . . Halle, 1849.
+
+   Much negative evidence seems to indicate that the term ‘golden section’ was originated within the thirty years 1815–1844. For example, it is not mentioned in Klügel–Mollweide’s *Mathematisches Wörterbuch*, which contains so many references to the literature of different topics. We do, however, find the following (Erste Abtheilung, vierter Theil, Leipzig, 1823, p. 363): “Die Aufgabe bey Eukleides II, 11, oder VI. 30, ist sonst auch bisweilen *sectio divina* genannt.”
+
+.. [#f0201_3] *Nouvelles annales de mathématiques*, Paris, tome 12, 1853, p. 38.
+
+.. [#f0201_4] *Journal de mathématiques pures et appliquées*, Paris, tome 3, 1838, p. 98.
+
+.. [#f0201_5] J. Leslie, *Elements of Geometry, geometrical Analysis and plane Trigonometry*, Edinburgh, 1809, p. 66.
+
+.. [#f0201_6] *Divina Proportione opera a tutti gli ingegni perspicaci e curiosi necessaria que ciaseum studioso di philosophia: prospettiva, pictura, sculptura, architectura: musica: e altre matematice* . . . *Venetiis* . . . *1509.* Although not printed till 1509 the manuscript of this work was completed in 1497. The geometrical drawings were made by Leonardo da Vinci; *cf.* G. Libri, *Histoire des Sciences math. en Italie*, tome 3, Paris, 1840, p. 144, note 2. Another edition of the Latin text “herausgegeben, übersetzt und erläutert von C. Winterberg” appeared at Vienna (Gräser) 1889. Another edition 1866, 6 + 367 pp. A full analysis of Pacioli’s work is to be found in A. G. Kästner, *Geschichte der Mathematik* . . . Band I, Göttingern, 1796, pp. 417–449. See also M. Cantor, *Vorlesungen über Geschichte der Mathematik*, Band 2, 2. Auflage, Leipzig, 1900, pp. 341 ff., 347.
+
+.. [#f0201_7] It has been shown by G. Mancini that parts of Pacioli’s *Divina Proportione* were taken from a Vatican manuscript by Pier della Francesca. See (1) G. Pittarelli, *Atti del IV. congresso dei matematici*, tomo 3, Roma, 1909; (2) G. Mancini, “L’opera ‘De Corporibus Regularibus’ di Pietro Franceschi detto Francesca usurpata da Fra Luca Pacioli” (con dodici tavole) *Reale accademia dei Lincei*, 1915. See review by F. Cajori in the *American Mathematical Monthly*, Vol. 23, 1916, p. 384. (3) G. B. de Toni, “Intorno al codice sforzesco ‘De divina proportione’ di Luca Pacioli e i disegni geometrici di qust’ opera attributi a Leonardo da Vinci,” *Modena soc. dei naturalistic e matematici, atti*, 13\ :sup:`4`, 1911, pp. 52–79.

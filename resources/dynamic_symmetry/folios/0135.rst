@@ -1,0 +1,31 @@
+:folio: 0135
+:page: 96
+:section: ch_08
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0135.g1.png
+   :alt: Geometric construction diagram Fig. 9 showing a 1.382 rectangle AB with central root-five rectangle CD indicating lip and foot curves
+   :caption: Fig. 9.
+   :class: archival-plate
+
+.. picture:: 0135.g2.png
+   :alt: Geometric construction diagram Fig. 10 showing direct subdivision of a 1.382 rectangle with squares AB and CD, .382 shapes AD and CB, and whirling square rectangle AE
+   :caption: Fig. 10.
+   :class: archival-plate
+
+.. picture:: 0135.g3.png
+   :alt: Geometric construction diagram Fig. 11 showing a 1.382 rectangle subdivided by a central root-five rectangle CK with vertices A through K
+   :caption: Fig. 11.
+   :class: archival-plate
+
+of two squares, while EI, and the similar shape on the other side of the square BI are each double whirling square rectangles. BI is a square in the center of the whirling square rectangle AE, Fig. 10. Considered arithmetically the major area, as affected by the root-five shape, is as follows:
+
+The reciprocal of 1.382 is .7236. If the side FH, Fig. 11, represents unity, then the end HJ represents .7236. In relation to this fraction, the end of the root-five rectangle CK is expressed by .4472, and this fraction subtracted from .7236 leaves .2764. Dividing this by 2 the fraction .1382 is obtained. Thus the areas AJ and KF are each composed of ten similar shapes to the whole, or ten 1.382 rectangles. The ratio of the ground plan of the Parthenon is 2.1382, *i. e.*, it is composed of two squares plus a rectangle similar to AJ or KF of this pelike design. The fraction .1382 may be further identified as the difference between .309 and .4472 or a root-five shape minus two whirling square rectangles. The diagram, Fig. 12, shows this relationship.
+
+.. picture:: 0135.g4.png
+   :alt: Geometric construction diagram Fig. 12 showing root-five rectangle AB with central square FG, whirling square rectangles AF, ED, AE, FD, and .1382 strip CB
+   :caption: Fig. 12.
+   :class: archival-plate
+
+AB is a root-five rectangle with the square FG in the center. AF, ED are two whirling square rectangles, as are also AE, FD. The shape CB is a .1382 rec-

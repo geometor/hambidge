@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``140``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Continues Chapter XII (``ch_12``).
+- **Print condition:** Crisp typography and diagram; light marginal foxing.
+- **Footnotes:** Asterisk footnote (``*``) at ``wearisome.*`` encoded as folio-scoped ``[#f0189_1]_`` (citing Gwilt's *Encyclopedia of Architecture*, Leonardo da Vinci's sketch books, Villars de Honecourt's *Note Book*, and Viollet le Duc).
+- **Cross-folio continuity:** Opens mid-sentence (``"systems" of proportion...``, continuing from p. 139 / folio ``0188``) and ends mid-sentence (``equilateral triangle appears and``, continuing on p. 141 / folio ``0190``).
+- **Figures:**
+  - ``0189.g1.png`` — Fig. 6, Concentric series of squares and binary circles (``[703, 401, 1113, 810]``, 410 × 409 px).

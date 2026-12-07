@@ -1,0 +1,8 @@
+:folio: 0109
+:page:
+:section: ch_07
+:kind: blank
+:role: blank
+:skip: true
+:language: en
+:witness: ia:dynamicsymmetryg00hamb

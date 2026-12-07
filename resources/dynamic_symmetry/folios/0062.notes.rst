@@ -1,0 +1,7 @@
+Folio 0062 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 43, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter Three (``ch_03``), concluding page of Chapter Three.
+- **Figure Numbering**: Printed figure numbering skips ``Fig. 38`` between folio 0061 (p. 42, ``Fig. 37.``) and this folio (``Fig. 39.``, ``Fig. 40.``); preserved verbatim.
+- **Diagrams**: Two line diagrams cropped cleanly: ``0062.g1.png`` (Fig. 39, preserving exterior labels ``M``, ``A``, ``K``, ``G``, ``D``, ``J``, ``F``, ``L``) and ``0062.g2.png`` (Fig. 40, preserving exterior ``A``, ``I``, ``J`` and interior labels).

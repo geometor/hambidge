@@ -1,0 +1,14 @@
+:folio: 0200
+:page: 151
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Philological & Archival Audit — Folio 0200 (p. 151)
+===================================================
+
+- **Witness**: Internet Archive ``ia:dynamicsymmetryg00hamb`` (1600×2524 px, ``white_point: [246, 246, 246]``).
+- **Section**: Notes — concludes Part I (*The Logarithmic Spiral*) of Note V (R. C. Archibald, recto page 151; running header ``DYNAMIC SYMMETRY``).
+- **Transcription Status**: ``transcription_blocked: true`` — verbatim RST transcription was blocked by automated recitation/content safety filters and is omitted cleanly per filter-honesty protocol.
+- **Content Overview**: Discusses applications of the logarithmic spiral to cams and non-circular wheels (citing Rankine, MacCord, Reuleaux, Schwamb & Merrill, McKay, and Furman), organic spirals in shells (Sir John Leslie 1821, Canon Moseley 1838, D'Arcy Thompson 1917, T. A. Cook 1903/1914, Guido Grandi 1701, Th. Olivier, P. Serret, Gomes Teixeira, G. Holzmüller, and Haton de la Goupillière), and phyllotaxis (A. H. Church 1904, H. Brocard 1909, H. A. Naber 1908). The top of the footnote zone completes footnote 8 from folio ``0199`` (Gilbert's *Annalen der Physik*, Band 6, 1800, pp. 81–95), followed by footnotes 1–8.
+- **Figure Inventory**: None (pure prose and footnotes).

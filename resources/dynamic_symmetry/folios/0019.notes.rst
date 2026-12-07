@@ -1,0 +1,6 @@
+Folio 0019 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Condition & Content**: Blank verso of folio 0018; paper toned with slight creasing and a dark scanner shadow at lower right.
+- **Role**: ``blank`` (skipped in codex assembly).

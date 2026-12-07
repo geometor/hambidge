@@ -1,0 +1,32 @@
+{
+  "folio": "0090",
+  "printed_page": "63",
+  "section": "ch_05",
+  "sections_present": [
+    "ch_05"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "0090.g1",
+      "file": "0090.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        358,
+        179,
+        830,
+        919
+      ],
+      "figure_number": "5",
+      "label": "Fig. 5. Black-figured Hydria 108, Stoddard Collection at Yale",
+      "caption": "Fig. 5. Black-figured Hydria 108, Stoddard Collection at Yale. (Theme in root-three with the application of squares.)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

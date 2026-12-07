@@ -1,0 +1,7 @@
+Folio 0051 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 32, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter Three (``ch_03``).
+- **Typography & Endnote**: Superscript endnote call ``12`` after ``vases.`` preserved via ``:sup:``. Original comma placement (``Fig. 7, is``, ``.691, is``, ``Fig. 9, is``) preserved verbatim.
+- **Diagrams**: Three line diagrams cropped cleanly: ``0051.g1.png`` (Fig. 7, preserving right-edge vertical labels ``A``, ``.691``, ``D``, ``.309``, ``C``, ``.809``, ``B``, ``.191``), ``0051.g2.png`` (Fig. 8, preserving right-edge ``.691``, ``.691``, ``.618``), and ``0051.g3.png`` (Fig. 9, preserving bottom-right ``.191`` label).

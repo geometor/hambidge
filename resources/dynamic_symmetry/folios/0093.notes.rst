@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``66``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Chapter VI (``ch_06``).
+- **Orthography & typography:** Preserved verbatim commas (``selected theme, depends``, ``areas AC, FE, are``).
+- **Figures:** Three line diagrams cropped cleanly excluding printed captions:
+  - ``0093.g1.png`` (``Fig. 3.``): dotted kantharos outline highlighting heavy line ``AB``.
+  - ``0093.g2.png`` (``Fig. 4.``): overlapping whirling square rectangles ``AB``, ``CD``, ``DE``, ``BF``.
+  - ``0093.g3.png`` (``Fig. 5.``): containing rectangle ``AD`` with dashed diagonals ``AB`` and ``BC``.

@@ -1,0 +1,74 @@
+{
+  "folio": "0044",
+  "printed_page": "25",
+  "section": "ch_02",
+  "sections_present": [
+    "ch_02"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0044.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        166,
+        451,
+        377,
+        409
+      ],
+      "caption": "Fig. 12a.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "g2",
+      "file": "0044.g2.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        544,
+        467,
+        380,
+        378
+      ],
+      "caption": "Fig. 12b.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "g3",
+      "file": "0044.g3.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        926,
+        467,
+        377,
+        389
+      ],
+      "caption": "Fig. 12c.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "g4",
+      "file": "0044.g4.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        487,
+        1335,
+        504,
+        471
+      ],
+      "caption": "Fig. 13.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "folio": "0178",
+  "printed_page": "129",
+  "section": "ch_11",
+  "sections_present": [
+    "ch_11"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0178.g1",
+      "file": "0178.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        396,
+        463,
+        660,
+        1067
+      ],
+      "figure_number": "Fig. 8",
+      "label": "Fig. 8. Amphora 01.8059, Boston Museum.",
+      "caption": "Fig. 8. Amphora 01.8059, Boston Museum. (Measured, drawn and analyzed by L. D. Caskey.)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

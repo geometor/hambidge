@@ -1,0 +1,11 @@
+Folio 0153 (Page 110) — Diplomatic Notes
+========================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: ``110`` (top left) — ``DYNAMIC SYMMETRY`` (top center); omitted from ``0153.rst`` body.
+- **Section**: ``ch_09`` (Chapter Nine: Skyphoi).
+- **Graphics** (2 analytical diagrams):
+  - ``0153.g1.png`` — Fig. 12, Boston Skyphos 01.8032 (``bbox: [418, 362, 1045, 612]``).
+  - ``0153.g2.png`` — Fig. 13, Yale Skyphos 398 (``bbox: [393, 1236, 1078, 610]``).
+- **Typography**: Preserved lack of trailing period in printed caption ``Fig. 13. Yale Skyphos 398``.
+- **Continuity**: Opens analyzing Fig. 11 from Folio ``0152`` (p. 109), followed by complete analyses of Figs. 12 and 13.

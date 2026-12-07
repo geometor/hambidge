@@ -1,0 +1,23 @@
+:folio: 0060
+:page: 41
+:section: ch_03
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+In the 18th proposition of the thirteenth book a diagram is furnished which illustrates the setting out of the “five figures” for the purpose of comparison. The “five figures,” of course, mean the five regular solids. These solids were of much interest to the Greeks of the Sixth Century B. C., because it was then thought that the atoms of the elements, which made up the universe, were shaped like the tetrahedron, the octahedron, the cube and the icosahedron. The dodecahedron was regarded as the shape which encompassed all the others.
+
+The basis of the diagram in the 18th proposition of the 13th book is a semicircle on a given line. In brief the operation is this:
+
+.. picture:: 0060.g1.png
+   :alt: Fig. 33 — Diagram of Euclid XIII, 18 with semicircle AEB on diameter AB, perpendicular AG = AB, midpoint C, chord GC cutting arc at H, and vertices K, L, M
+   :caption: Fig. 33.
+   :class: archival-plate
+
+AB is the given line and ABE is the semicircle. (See Fig. 33.) Euclid in substance says: at A draw a line equal to AB at right angles to that line and call its point of termination G. The point C is midway between A and B. Connect C and G. In Euclid’s diagram the point H is the intersection of the line GC with the arc of the semicircle AEB. From H a line is drawn parallel
+
+.. picture:: 0060.g2.png
+   :alt: Fig. 34 — Simplified diagram of Euclid XIII, 18 showing the semicircle on AB, perpendicular AG, chord CG, and vertical lines defining the central square HLKM and flanking whirling square rectangles HA and MB
+   :caption: Fig. 34.
+   :class: archival-plate
+
+to AG to meet AB at K, BL is made equal to AK. From the point L a line is drawn, parallel to AG to meet the arc of the semicircle at M. It is obvious that HLKM is a square and that HA and MB are rectangles of the whirling squares. In other words, Euclid has here constructed a root-five rectangle and defined the square in the center, as is often necessary in the analysis of Greek design.

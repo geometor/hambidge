@@ -1,0 +1,6 @@
+Folio 0100 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed p. 71 (running header ``DYNAMIC SYMMETRY``).
+- **Continuity**: Opens mid-sentence continuing from p. 70; ends mid-sentence continuing to p. 72.
+- **Graphics**: One black-on-white line diagram cropped: ``0100.g1.png`` (Fig. 13, Kalpis 08.417, Boston Museum).

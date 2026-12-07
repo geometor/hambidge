@@ -1,0 +1,8 @@
+Folio 0124 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed p. 87 (running header ``DYNAMIC SYMMETRY``).
+- **Continuity**: Opens mid-word continuing from p. 86 (``sym-`` / ``metry, such as are furnished...``); ends mid-sentence continuing to p. 88 (``...10.185 in the Boston Museum``).
+- **Line-break de-hyphenation**: ``de-tails`` -> ``details``.
+- **Caption typography**: Printed labels ``Fig. 14a.``, ``Fig. 14b.``, and ``Fig. 14c.`` set ``a``, ``b``, and ``c`` in italics.
+- **Graphics**: Three black-on-white line diagrams cropped: ``0124.g1.png`` (Fig. 14a, Kalpis 90.156 in the Boston Museum, measured, drawn and analyzed by L. D. Caskey), ``0124.g2.png`` (Fig. 14b, area-subdivision diagram ``W / S / W`` over ``W``), and ``0124.g3.png`` (Fig. 14c, body-in-square ``S`` diagram).

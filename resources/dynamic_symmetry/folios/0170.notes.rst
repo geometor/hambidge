@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** Unnumbered tipped-in photographic plate (inserted between printed pp. 124 and 125).
+- **Section:** Chapter XI (``ch_11``); role ``plate``.
+- **Print condition:** Crisp halftone museum photograph framed by a thin single-rule border. Natural tonal polarity preserved (``invert_png: false``).
+- **Caption (printed verbatim):** ``AN EARLY BLACK-FIGURED LEKYTHOS, / STODDARD COLLECTION AT YALE`` / ``A theme in root-two within two squares``.
+- **Figures:**
+  - ``0170.g1.png`` — Full-page museum photographic plate of an early black-figured lekythos in the Stoddard Collection at Yale (``[260, 112, 1269, 1932]``, 1009 × 1820 px).

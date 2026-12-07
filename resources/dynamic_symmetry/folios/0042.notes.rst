@@ -1,0 +1,8 @@
+Folio 0042 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 23, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter Two (``ch_02``).
+- **Typography & Endnote**: Superscript endnote call ``5`` after ``given linear unit.`` preserved via ``:sup:``. Punctuation preserved verbatim (including absence of comma after ``root-five rectangle`` in the sentence beginning ``AJ,``).
+- **Diagrams**: One line diagram cropped cleanly: ``0042.g1.png`` (Fig. 9, preserving vertex labels ``A``, ``C``, ``D``, ``B``, ``F``, ``E``, ``H``, ``G``, ``J``, ``I``, ``L``, ``K`` and external right-edge radical labels ``√2``, ``√3``, ``√4``, ``√5``).
+- **Continuity**: Continues mid-sentence from folio 0041 (p. 22); ends with hyphenated ``one-`` continuing onto folio 0043 (p. 24).

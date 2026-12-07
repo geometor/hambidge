@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``118``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Continues Chapter X (``ch_10``).
+- **Transcription status:** ``transcription_blocked: true`` — verbatim prose transcription of printed p. 118 triggered the model's recitation/copyright filter. Per project filter-honesty rules, no evasion was attempted; the diagram crop and full folio metadata are recorded.
+- **Content summary (editorial metadata only):** Continues analysis of Boston Kylix 92.2654 (Fig. 4), introduces New York eye kylix 14.136 signed by Nikosthenes (Fig. 5), and begins discussion of New York red-figured kylix 06.1021.167 (Fig. 6).
+- **Figures:**
+  - ``0163.g1.png`` — Fig. 5, New York Kylix by Nikosthenes (``[257, 787, 1481, 1237]``, 1224 × 450 px). Measured and drawn by the Museum Staff.

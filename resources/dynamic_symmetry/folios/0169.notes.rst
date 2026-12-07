@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``124``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Continues Chapter XI (``ch_11``).
+- **Print condition:** Light marginal foxing; diagram and text cleanly legible.
+- **Cross-folio continuity:** Bottom line ends mid-sentence (``to determine the width of the``), continuing on printed p. 125 after the tipped-in museum photographic plate (folios ``0170``–``0171``).
+- **Figures:**
+  - ``0169.g1.png`` — Fig. 2, Olpe from the Metropolitan Museum, New York (``[498, 207, 1348, 1590]``, 850 × 1383 px). Drawn labels ``A, B, C, D``; measured and drawn by the Museum Staff.

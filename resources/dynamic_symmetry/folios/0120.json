@@ -1,0 +1,24 @@
+{
+  "folio": "0120",
+  "page": "",
+  "section": "ch_07",
+  "role": "plate",
+  "skip": false,
+  "running_header": "",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0120.g1.png",
+      "svg_file": "",
+      "type": "plate",
+      "kind": "plate",
+      "bbox": [118, 108, 1268, 1830],
+      "caption": "A BLACK-FIGURED AMPHORA FROM THE BOSTON MUSEUM — These early black-figured vases rank among the best designs the Greeks ever made. The adjustment of the human motif to the shape theme is superb",
+      "alt": "A Black-Figured Amphora from the Boston Museum",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

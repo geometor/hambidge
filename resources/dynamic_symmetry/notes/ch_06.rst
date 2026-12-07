@@ -1,0 +1,19 @@
+:layout: book
+:type: notes
+:title: Chapter Six: A Brygos Kantharos and Other Pottery Examples of Similar Rectangle Shapes — Notes & Concordance
+:canonical_id: DS Ch. VI (Notes)
+:breadcrumb_title: Notes
+:order: 8
+:tracks: English: index | Summary: summary | Notes: notes
+
+Chapter Six: A Brygos Kantharos and Other Pottery Examples of Similar Rectangle Shapes — Notes & Concordance
+============================================================================================================
+
+.. rubric:: Critical Apparatus, Archival Witness & GEOMETOR Concordance
+
+Empirical Methodology & Archival Notes
+--------------------------------------
+
+* **Double Root-Five Ratio**: The Brygos kantharos encloses ratio :math:`1.1180\dots = \frac{\sqrt{5}}{2}`, decomposing symmetrically into two stacked :math:`\sqrt{5}` rectangles or two central unit squares flanked by four reciprocal :term:`whirling-square rectangles <whirling-square-rectangle>`.
+* **Kiln-Shrinkage Metrology**: Folios ``0095`` and ``0098`` (Figs. 8–9) illustrate Hambidge and L. D. Caskey's physical attention to ceramic deformation during firing, distinguishing slight potter/kiln tolerances from underlying geometric design plans.
+* **Archival Witness**: Preserves 1 true-tone museum photograph plate of the Boston Brygos kantharos (folio ``0096``) and 15 inverted line diagrams across 11 folios (8 transcribed verbatim; 3 blocked folios ``0094``, ``0095``, ``0099`` with all cropped figures embedded).

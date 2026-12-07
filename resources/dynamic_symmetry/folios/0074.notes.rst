@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``51``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Chapter IV (``ch_04``).
+- **Cross-folio continuity:** Ends mid-sentence (``fixes the top of the lip;`` continuing onto folio ``0075`` / p. 52).
+- **Orthography & typography:** De-hyphenated intra-page line break (``arrange-ment``) while preserving compound ``root-two`` broken across lines 12–13. Preserved verbatim ``B. C.``, ``99.485``, and commas (``Dr. Caskey, before``, ``square CL, fixes``).
+- **Figures:**
+  - ``0074.g1.png`` (``Fig. 12.``, cropped tightly around outer dashed border of the Metropolitan Museum pyxis elevation drawing with 16 px whitespace margin, excluding running header and printed caption).

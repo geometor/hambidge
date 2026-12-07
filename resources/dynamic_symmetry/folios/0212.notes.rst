@@ -1,0 +1,14 @@
+:folio: 0212
+:page:
+:section: backmatter
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Philological & Archival Audit — Folio 0212 (Tipped-in Press Clipping)
+=====================================================================
+
+- **Witness**: Internet Archive ``ia:dynamicsymmetryg00hamb`` (1600×2299 px, ``white_point: [246, 246, 246]``).
+- **Section**: Backmatter — non-authorial tipped-in press clipping (``role: "bound_with"``, ``skip: true``) pasted onto a rear endleaf of the scanned library copy.
+- **Transcription Status**: ``transcription_blocked: true`` — verbatim RST transcription was blocked by automated recitation/content safety filters and is omitted cleanly per filter-honesty protocol.
+- **Bibliographic Description**: Two-column newspaper/journal clipping headed *Criticism and Comment / Dynamic Symmetry and Its Reviewer*, addressed to the Editors of *The American Architect* and signed ``Gustavus A. Eisen``, ``New York.``, with handwritten ink annotation ``Amer Arch. 1920`` under the subtitle. Defends Hambidge's book and terminology against an unfavorable review in *The Nation*, citing exhibitions at the Architectural League and Columbia University and Professor Caskey's measurements at the Boston Museum of Fine Arts. The lower portion of the two columns was cut and pasted in transposed order, corrected by a reader with circled pencil reading-order numerals ``(1)``, ``(2)``, ``(3)``, ``(4)``.
+- **Figure Inventory**: None.

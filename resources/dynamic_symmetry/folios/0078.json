@@ -1,0 +1,32 @@
+{
+  "folio": "0078",
+  "printed_page": null,
+  "section": "ch_04",
+  "sections_present": [
+    "ch_04"
+  ],
+  "running_header": null,
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "plate",
+  "graphics": [
+    {
+      "id": "0078.g1",
+      "file": "0078.g1.png",
+      "kind": "plate",
+      "type": "plate",
+      "bbox": [
+        194,
+        319,
+        1053,
+        1834
+      ],
+      "rotation": 90,
+      "figure_number": null,
+      "label": "An Early Black-Figured Kylix of Unusual Distinction, Boston Museum of Fine Arts",
+      "caption": "AN EARLY BLACK-FIGURED KYLIX OF UNUSUAL DISTINCTION, BOSTON MUSEUM OF FINE ARTS — A theme in three root-two rectangles",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

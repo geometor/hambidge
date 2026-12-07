@@ -1,0 +1,7 @@
+.. figure:: 0096.g1.png
+   :alt: Halftone museum photograph of the red-figured Brygos kantharos in the Museum of Fine Arts, Boston, showing high looped handles and mythological combat frieze
+   :class: museum-plate
+
+   IN THE WRITER’S OPINION THIS KANTHAROS IS ONE OF THE FINEST OF GREEK CUPS
+
+   A theme in double root-five

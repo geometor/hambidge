@@ -1,0 +1,63 @@
+{
+  "folio": "0190",
+  "printed_page": "141",
+  "section": "ch_12",
+  "sections_present": [
+    "ch_12"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "0190.g1",
+      "file": "0190.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        310,
+        263,
+        281,
+        317
+      ],
+      "figure_number": "Fig. 7",
+      "label": "Fig. 7. Root-three rectangle within a regular hexagon.",
+      "caption": "Fig. 7.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0190.g2",
+      "file": "0190.g2.png",
+      "kind": "diagram",
+      "bbox": [
+        801,
+        179,
+        412,
+        405
+      ],
+      "figure_number": "Fig. 8",
+      "label": "Fig. 8. Root-two rectangle within rotated squares.",
+      "caption": "Fig. 8.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0190.g3",
+      "file": "0190.g3.png",
+      "kind": "diagram",
+      "bbox": [
+        502,
+        1431,
+        533,
+        292
+      ],
+      "figure_number": "Fig. 9",
+      "label": "Fig. 9. Hidden square inside two squares via diagonals.",
+      "caption": "Fig. 9.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

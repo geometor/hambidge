@@ -1,0 +1,13 @@
+Folio 0135 (Page 96) — Diplomatic Notes
+=======================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: ``96`` (top left) — ``DYNAMIC SYMMETRY`` (top center); omitted from ``0135.rst`` body.
+- **Section**: ``ch_08`` (Chapter Eight: Further Analyses of Vase Forms).
+- **Graphics** (4 analytical diagrams):
+  - ``0135.g1.png`` — Fig. 9 (``bbox: [350, 203, 357, 475]``).
+  - ``0135.g2.png`` — Fig. 10 (``bbox: [707, 205, 364, 473]``).
+  - ``0135.g3.png`` — Fig. 11 (``bbox: [1071, 202, 365, 471]``).
+  - ``0135.g4.png`` — Fig. 12 (``bbox: [494, 1505, 814, 401]``).
+- **Typography**: Preserved italic ``*i. e.*,`` with internal space; Figs. 9–11 are printed in a top horizontal row and cropped individually cleanly between adjacent vertex labels.
+- **Continuity**: Opens mid-sentence (``of two squares...``) continuing from Folio ``0134`` (p. 95); ends with page-break hyphenation ``rec-``, continuing ``tangle`` on Folio ``0136`` (p. 97).

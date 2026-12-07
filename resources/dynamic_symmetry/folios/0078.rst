@@ -1,0 +1,7 @@
+.. figure:: 0078.g1.png
+   :alt: Halftone museum photograph of an early black-figured kylix in the Boston Museum of Fine Arts, rotated upright to landscape orientation
+   :class: museum-plate
+
+   AN EARLY BLACK-FIGURED KYLIX OF UNUSUAL DISTINCTION, BOSTON MUSEUM OF FINE ARTS
+
+   A theme in three root-two rectangles

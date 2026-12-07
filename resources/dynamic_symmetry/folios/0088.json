@@ -1,0 +1,31 @@
+{
+  "folio": "0088",
+  "printed_page": "61",
+  "section": "ch_05",
+  "sections_present": [
+    "ch_05"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0088.g1",
+      "file": "0088.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        376,
+        170,
+        763,
+        1258
+      ],
+      "figure_number": "2",
+      "label": "Fig. 2. Nolan Amphora 01.8109 in the Boston Museum",
+      "caption": "Fig. 2. Nolan Amphora 01.8109 in the Boston Museum. (Measured, drawn and analyzed by L. D. Caskey.)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

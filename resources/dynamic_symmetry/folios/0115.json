@@ -1,0 +1,24 @@
+{
+  "folio": "0115",
+  "page": "82",
+  "section": "ch_07",
+  "role": "body",
+  "skip": false,
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0115.g1.png",
+      "svg_file": "",
+      "type": "diagram",
+      "kind": "diagram",
+      "bbox": [556, 506, 658, 1182],
+      "caption": "Fig. 8. Amphora 12.236.1 Metropolitan Museum, New York. (Drawn and measured by the Museum Staff.)",
+      "alt": "Amphora 12.236.1 Metropolitan Museum, New York (drawn and measured by the Museum Staff)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

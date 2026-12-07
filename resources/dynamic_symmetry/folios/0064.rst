@@ -1,0 +1,14 @@
+:folio: 0064
+:page: 45
+:section: ch_04
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0064.g1.png
+   :alt: Fig. 1 — Proportional elevation line drawing of a Nolan Amphora in the Fogg Museum at Harvard with overlaid 1.7071 dynamic symmetry construction grid
+   :caption: Fig. 1. Nolan Amphora in the Fogg Museum at Harvard.
+   :class: archival-plate
+
+an area, it is composed of a square plus the reciprocal of a root-two rectangle, *i. e.*, 1. plus .7071, the fraction being the square root of two divided by two.
+
+The amphora is contained within the area of a root-two rectangle plus a square on its side. The width of the lip, in relation to the overall form, shows that it is a side of a square comprehended in the center of the root-two rectangle. When this square is drawn and its sides produced through the major square, an interesting situation exists in area manipulation. The projection of the sides of this square through the major square produces in the center of that square a root-two rectangle so that the shape as defined by the lip is a square plus a root-two rectangle, Fig. 3\ *a*, but the square is on the end of the rectangle instead of on the side as it is in the major shape. The method of simple con-

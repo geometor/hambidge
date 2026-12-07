@@ -1,0 +1,21 @@
+:folio: 0047
+:page: 28
+:section: ch_02
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+root-two rectangle and the simple method of construction is shown in Fig. 17. BC is a square and the side of the rectangle is equal in length to the diagonal of this square:
+
+.. picture:: 0047.g1.png
+   :alt: Fig. 17 — Vertical root-two rectangle AB formed on square BC with diagonals intersecting side CF at points D and F
+   :caption: Fig. 17.
+   :class: archival-plate
+
+AB equals BC. DB and EF are root-two rectangles, the side of each being equal to half the diagonal of the major square, or the line BG. Diagonals to the whole intersect the side of the major square at the points D F.
+
+Another theme in root-two is disclosed in Fig. 18. The general shape is a square, carefully defined by incised lines, as in the other examples.
+
+.. picture:: 0047.g2.png
+   :alt: Fig. 18 — Line drawing of an Egyptian bas-relief of a hawk before formalized lotus flowers flanked by two hippopotamus deities within an incised square with dotted root-two construction lines
+   :caption: Fig. 18.
+   :class: archival-plate

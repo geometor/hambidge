@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``54``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Chapter IV (``ch_04``).
+- **Transcription status:** Verbatim ``.rst`` transcription blocked by the model content/recitation filter (``"transcription_blocked": true``); no ``.rst`` written per filter-honesty policy.
+- **Page summary:** Continues the Boston Attic black-figured hydria (``95.62``) analysis from folio ``0076`` / p. 53, examining its bowl-width/height ratio ``1.2071`` (reciprocal ``.8284``), overall ratio including handles ``1.0356``, and the root-two and square subdivisions fixing the foot, lip, handles, pictorial composition base, painted rays, and dividing band.
+- **Figures:**
+  - ``0077.g1.png`` (``Fig. 15.``, bbox ``[297, 216, 1426, 722]``): elevation drawing of the black-figured kylix in the Stoddard Collection at Yale, cropped tightly around top labels ``A``, ``B`` and bottom labels ``M``, ``F``, ``E``, ``L`` with 16 px margin, excluding printed caption.

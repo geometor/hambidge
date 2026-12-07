@@ -1,0 +1,30 @@
+{
+  "folio": "0013",
+  "printed_page": "",
+  "section": "frontmatter",
+  "sections_present": [
+    "frontmatter"
+  ],
+  "running_header": "",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "plate",
+  "graphics": [
+    {
+      "id": "0013.g1",
+      "file": "0013.g1.png",
+      "kind": "plate",
+      "bbox": [
+        300,
+        179,
+        1101,
+        1788
+      ],
+      "figure_number": null,
+      "label": "Frontispiece",
+      "caption": "AN UNUSUALLY HANDSOME NOLAN AMPHORA, FOGG MUSEUM AT HARVARD — A theme in root-two",
+      "publish_png": true,
+      "invert_png": false
+    }
+  ]
+}

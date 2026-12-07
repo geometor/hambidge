@@ -1,0 +1,24 @@
+{
+  "folio": "0102",
+  "page": "73",
+  "section": "ch_06",
+  "role": "body",
+  "skip": false,
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0102.g1.png",
+      "svg_file": "",
+      "type": "diagram",
+      "kind": "diagram",
+      "bbox": [375, 1161, 744, 829],
+      "caption": "Fig. 15. Drawing of large Volute Krater in the Boston Museum. (Measured, drawn and analyzed by L. D. Caskey.)",
+      "alt": "Drawing of large Volute Krater in the Boston Museum, measured, drawn and analyzed by L. D. Caskey",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

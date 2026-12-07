@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** Unnumbered tipped-in photographic plate (inserted between printed pp. 128 and 129).
+- **Section:** Chapter XI (``ch_11``); role ``plate``.
+- **Print condition:** Crisp halftone museum photograph framed by a thin single-rule border. Natural tonal polarity preserved (``invert_png: false``).
+- **Caption (printed verbatim):** ``A BLACK GLAZE OINOCHOE FROM THE STODDARD / COLLECTION AT YALE`` / ``A theme in square and root-five``.
+- **Figures:**
+  - ``0176.g1.png`` — Full-page museum photographic plate of a black glaze oinochoe from the Stoddard Collection at Yale (``[118, 93, 1423, 1918]``, 1305 × 1825 px).

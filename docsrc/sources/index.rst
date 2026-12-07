@@ -9,23 +9,16 @@
 Sources
 =======
 
-.. rubric:: Primary Witnesses, Semantic Assembly & Graphics Provenance
+.. rubric:: Primary Archival Witnesses & Critical Editions
 
-*The Elements of Dynamic Symmetry* is transcribed directly from Public Domain archival scans indexed in ``resources/dynamic_symmetry/``, preserving original pagination and figure provenance without relying on raw OCR.
-
-Semantic Assembly & Graphics
-----------------------------
-
-* **Folio-to-Codex Assembly** — Visually inspected archival folios under ``resources/dynamic_symmetry/`` compile into synchronized reading tracks (EN · Summary · Notes) with bottom-bar folio links and GitHub provenance tables.
-* **Structured Semantic Apparatus** — Prose tracks carry cross-corpus links to definitions, people, primary-source citations, and symbolic modeling studies.
-
-.. include:: _stats.rst.inc
+*Dynamic Symmetry: The Greek Vase* (New Haven: Yale University Press, 1920; Internet Archive `ia:dynamicsymmetryg00hamb <https://archive.org/details/dynamicsymmetryg00hamb>`__) is assembled directly from 300-DPI archival scans of the New York Public Library copy, preserving original pagination, 16 museum plates, and 231 analytical diagrams without relying on raw OCR.
 
 Specimen Pages
 --------------
 
-* :doc:`The Dynamic Symmetry of the Plant (Sunflower Phyllotaxis) </dynamic_symmetry/plant_phyllotaxis/index>` — Opening unit of the compiled Book Codex.
-* :doc:`Root Rectangles and Euclidean Commensurability in Square </dynamic_symmetry/root_rectangles/index>` — Synchronized parallel reading unit.
+* :doc:`Chapter One: The Basis of Design in Nature </dynamic_symmetry/ch_01/index>` — Logarithmic spirals, rectangular frets, and sunflower phyllotaxis.
+* :doc:`Chapter Two: The Root Rectangles </dynamic_symmetry/ch_02/index>` — Commensurability in square, application of areas, and Egyptian bas-reliefs.
+* :doc:`Chapter Six: A Brygos Kantharos and Other Pottery Examples of Similar Rectangle Shapes </dynamic_symmetry/ch_06/index>` — Double root-five ceramic geometry and museum plate showcase.
 
 Apparatus Scope
 ---------------

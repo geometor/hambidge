@@ -1,0 +1,17 @@
+:folio: 0209
+:page: 160
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Philological & Archival Audit — Folio 0209 (p. 160)
+===================================================
+
+- **Witness**: Internet Archive ``ia:dynamicsymmetryg00hamb`` (1600×2524 px, ``white_point: [247, 247, 247]``).
+- **Section**: Notes — concludes Note X (Plato's *Theaetetus* dialogue via Allman, pp. 201–210), presents **NOTE XI.** (drop-cap ``S``), **NOTE XII.** (drop-cap ``T``), **NOTE XIII.** (drop-cap ``T``), and opens **NOTE XIV.** (drop-cap ``T``) on verso page 160 (running header ``DYNAMIC SYMMETRY``).
+- **Continuity**: Opens mid-sentence from folio ``0208`` (p. 159) and breaks mid-sentence at page end (``whose area was``) into folio ``0210`` (p. 161).
+- **Typography & Printed Forms**:
+  - Four decorative drop-cap initials (``S``, ``T``, ``T``, ``T``) begin Notes XI–XIV; opening capitalized lead words are preserved verbatim.
+  - Note XIV prints ``“the rules of the chord,”`` (spelled ``chord`` here vs. ``cord`` on p. 144).
+  - Final line has a tiny ink smudge between ``shown`` and ``how`` and above ``w`` of ``whose`` (non-textual scan artifacts).
+- **Figure Inventory**: None (pure prose).

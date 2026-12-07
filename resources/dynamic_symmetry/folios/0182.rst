@@ -1,0 +1,9 @@
+One of these root-five shapes fixes the details of the foot. Many other arrangements of the encompassing area could be made. For example; 1.2764 is composed of .7236 plus .5528. .7236 is the reciprocal of 1.382, .5528 is the reciprocal of 1.809, 1.2764 plus .7236 equals 2. 1.2764 multiplied by 2 equals 2.5528, .7236 plus 2.5528 equals 3.2764. Such combinations of area units as this should prove of the greatest value to designers. All of these areas may be readily determined with a scale, and after the forms are studied, fixed by construction.
+
+.. figure:: 0182.g1.png
+   :alt: Fig. 12. Black-figured Lekythos 06.1021.60, Metropolitan Museum, New York.
+   :class: archival-plate
+
+   Fig. 12. Black-figured Lekythos 06.1021.60, Metropolitan Museum, New York. (Measured and drawn by the Museum Staff.)
+
+Lekythos G. R. 540 in the New York Museum, Fig. 14, has a ratio of root-eight, *i. e.*, root-two multiplied by two. The proportional correlation of foot and neck is by root-two rectangles, diagonals of squares and diagonals of the whole.

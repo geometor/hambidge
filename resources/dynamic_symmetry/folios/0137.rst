@@ -1,0 +1,14 @@
+:folio: 0137
+:page: 98
+:section: ch_08
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+der band above the figure composition. Fig. 15 shows the geometrical method for constructing a root-five shape in the center of a 1.382 rectangle. AB is a .382 figure and C and D are the centers of the two squares. EF is a root-five rectangle.
+
+Black-figured Amphora 06.1021.69 in the Metropolitan Museum, New York, Fig. 16, has a ratio, with the handles, of 1.3455 and without the handles, 1.382. The fraction .3455 is one-fourth of 1.382. The width of the lip is the end of a root-five rectangle of which the height of the vase is the side. The end of a root-five rectangle, of which the side is 1.382, is represented numerically by .618. The width of the foot is the end of a 2.472 rectangle described in the center of the 1.382 shape. This rectangle is composed of four whirling square rectangles; .618 multiplied by 4 equals 2.472. CG is one of these .618 rectangles. The compositional band at the base of the panelled picture, GH, is midway between the top and bottom of the vase. The line EF is one-fourth the total height. The angle pitch of the lip is determined by a line drawn to the center of the foot, or the diagonal of a root-twenty rectangle.
+
+.. picture:: 0137.g1.png
+   :alt: Analytical geometric line diagram of black-figured amphora 06.1021.69 in the Metropolitan Museum, New York, showing 1.3455 and 1.382 rectangles, central 2.472 foot zone, and diagonals fixing lip pitch
+   :caption: Fig. 16. Black-figured Amphora 06.1021.69, Metropolitan Museum, New York. (Measured and drawn by the Museum Staff.)
+   :class: archival-plate

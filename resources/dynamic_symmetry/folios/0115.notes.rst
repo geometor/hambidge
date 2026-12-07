@@ -1,0 +1,8 @@
+Folio 0115 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed p. 82 (running header ``DYNAMIC SYMMETRY``).
+- **Continuity & float layout**: Opens mid-sentence continuing from p. 81 (``the plan of the Parthenon.``); ends mid-sentence continuing to p. 83 (``If the bowl of the dinos is``). On the printed page, Fig. 8 floats in the center of the page visually bisecting the sentence ``...composed of four`` / ``root-five rectangles...``; in RST, the sentence is kept unbroken and ``.. picture:: 0115.g1.png`` is placed cleanly below the paragraph.
+- **Line-break de-hyphenation**: ``multi-plied`` -> ``multiplied``.
+- **Caption details**: Preserved verbatim absence of comma after ``12.236.1`` and reversed wording ``(Drawn and measured by the Museum Staff.)``.
+- **Graphics**: One black-on-white line diagram cropped: ``0115.g1.png`` (Fig. 8, Amphora 12.236.1 Metropolitan Museum, New York).

@@ -1,0 +1,9 @@
+Folio 0059 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 40, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter Three (``ch_03``).
+- **Transcription Status**: ``transcription_blocked: true`` — verbatim RST transcription of this page triggered the output recitation filter and was omitted per filter-honesty protocol.
+- **Page Content Overview**: Displays Figs. 31 and 31a (illustrating Euclid XIII, 9–10 from p. 39), notes how Euclid XIII, 18 reveals the rectangular root-five relationship, and presents Hambidge's semicircle construction (Fig. 32) for inscribing root-five rectangle ``HB`` inside square ``AB``.
+- **Reader Annotations**: Faint reader pencil notes (``1.618`` left of Fig. 32 and ``1`` above its top edge) are excluded from the ``0059.g3.png`` crop.
+- **Diagrams**: Three line diagrams cropped cleanly: ``0059.g1.png`` (Fig. 31), ``0059.g2.png`` (Fig. 31a, circle and right triangle pair), and ``0059.g3.png`` (Fig. 32, square ``AB`` with semicircle on ``DG`` and labels ``A``, ``H``, ``G``, ``C``, ``D``, ``E``, ``F``, ``I``, ``B``).

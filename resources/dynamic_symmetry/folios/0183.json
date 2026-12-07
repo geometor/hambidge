@@ -1,0 +1,30 @@
+{
+  "folio": "0183",
+  "printed_page": "134",
+  "section": "ch_11",
+  "sections_present": [
+    "ch_11"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0183.g1",
+      "file": "0183.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        630,
+        232,
+        550,
+        1632
+      ],
+      "figure_number": "Fig. 13",
+      "label": "Fig. 13. Lekythos 12.229.10, Metropolitan Museum, New York.",
+      "caption": "Fig. 13. Lekythos 12.229.10, Metropolitan Museum, New York. (Measured and drawn by the Museum Staff.)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

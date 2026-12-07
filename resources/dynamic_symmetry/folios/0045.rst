@@ -1,0 +1,16 @@
+:folio: 0045
+:page: 26
+:section: ch_02
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+the major square are carefully incised in the stone by four bars, two of which have slight pointed projections on either end. The general construction was that of *a* in Fig. 12. Spacing for additional elements of the design is shown in *c*, Fig. 12, while *b*, Fig. 12, exhibits the grouping of the hieroglyphic writing.
+
+.. picture:: 0045.g1.png
+   :alt: Fig. 14 — Line drawing of a square Egyptian bas-relief with dynamic symmetry analysis lines overlaid over the figures and hieroglyphic groups
+   :caption: Fig. 14.
+   :class: archival-plate
+
+Another bas-relief from Egypt shows also how a square which is defined by bars cut in the stone at the top and bottom of the composition has its area dynamically divided for a pictorial composition. In this example the designer has used a root-five rectangle in the center of a square, Fig. 12\ *a*. The plan of this arrangement is obvious, Fig. 15.
+
+A simple theme in root-two is exhibited in Fig. 16. A goddess is pictured supporting a formalized sky in the shape of a bar. The spaces between the bars on either side of the figure were filled with hieroglyphic writing. These have been omitted in this reproduction. The overall shape of this composition is a

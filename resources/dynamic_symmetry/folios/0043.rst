@@ -1,0 +1,28 @@
+:folio: 0043
+:page: 24
+:section: ch_02
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+fourth of a root-four outside and a root-five inside, one-fifth of a root-five outside. And a reciprocal to any rectangle is obtained by drawing a perpendicular from one corner.
+
+.. picture:: 0043.g1.png
+   :alt: Fig. 10 — Construction of root rectangles (sqrt(1) through sqrt(5)) outside unit square AKBC by swinging successive diagonals AB, AD, AF, AH, AJ
+   :caption: Fig. 10.
+   :class: archival-plate
+
+The whirling square rectangle and the root-five rectangle are placed within a square thus:
+
+.. picture:: 0043.g2.png
+   :alt: Fig. 11a — Construction of the whirling square rectangle FE inside a square by bisecting along AB and subtracting BE from diagonal CB at D
+   :caption: Fig. 11a.
+   :class: archival-plate
+
+.. picture:: 0043.g3.png
+   :alt: Fig. 11b — Construction of the root-five rectangle GH inside a square by drawing a line through D parallel to a side of the square
+   :caption: Fig. 11b.
+   :class: archival-plate
+
+The square is first bisected by the line AB, to obtain a root-four rectangle or two squares. From the diagonal of this rectangle CB, unity, or BE, is subtracted to determine the point D, and CD, furnishes the side of the whirling square rectangle FE. See Fig. 11\ *a*. A line drawn through the point D, parallel to a side of the square, determines the root-five rectangle GH. Fig. 11\ *b*.
+
+In a whirling square rectangle inscribed in a square, if lines be drawn through the eyes and produced to the opposite side of the square, a root-five rectangle is

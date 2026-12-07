@@ -1,0 +1,19 @@
+:folio: 0119
+:page: 84
+:section: ch_07
+:kind: body
+:role: body
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0119.g1.png
+   :alt: Development of the plan theme of the Boston Dinos in five comparative subdivision panels
+   :caption: Fig. 10. Development of the plan theme of the Boston Dinos.
+   :class: archival-plate
+
+This area may be subdivided in various ways but the method employed by Dr. Caskey in his analysis is, in all probability, the right one. It is .618 plus .618 plus .236. AB is one .618 shape, CD is the other, while the area AD represents .236. The width of the lip as the end and the total height of the vase as side is a 2.382 rectangle. By the same method, using the width of the foot as an end, the rectangle is 2.944 or 1.472 multiplied by two. The width of the lip
+
+.. picture:: 0119.g2.png
+   :alt: Amphora from the Boston Museum, drawn, measured and analyzed by L. D. Caskey
+   :caption: Fig. 11. Amphora from the Boston Museum. (Drawn, measured and analyzed by L. D. Caskey.)
+   :class: archival-plate

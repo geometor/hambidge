@@ -1,0 +1,17 @@
+:folio: 0106
+:page: 75
+:section: ch_07
+:kind: body
+:role: body
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+CHAPTER SEVEN: A HYDRIA, A STAMNOS, A PYXIS AND OTHER VASE FORMS
+----------------------------------------------------------------
+
+.. picture:: 0106.g1.png
+   :alt: Bronze Hydria, Metropolitan Museum, New York (measured and drawn by the Museum Staff)
+   :caption: Fig. 1. Bronze Hydria, Metropolitan Museum, New York. (Measured and drawn by the Museum Staff.)
+   :class: archival-plate
+
+A bronze hydria, 06.1078 in the New York Museum, Fig. 1, supplies a ratio of 1.045. The ratio 2.045 appears in a handsome bronze oinochoe in the Boston Museum. The 1.045 area occurs frequently in Greek pottery. It is composed of a whirling square rectangle, .618 plus .427. The fraction .427 appears in the pentagon form (see Chapter III as .854, *i. e.*, .427 multiplied by two). .809 plus .236 also equals 1.045. In this example it is clear that the designer had this subdivision in view because the area BD is this ratio, *i. e.*, two whirling square rectangles. BC is a square and JM is a root-five rectangle in the center of this square; that is, the vase without the lip is a square. The end of this root-five rectangle

@@ -1,0 +1,7 @@
+Folio 0008 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Condition & Content**: Unnumbered half-title leaf recto bearing the single centered display line ``DYNAMIC SYMMETRY`` in all-caps serif type. Paper is creased and mottled with darkened right-edge shading.
+- **Figures / Plates**: None.
+- **Section**: ``frontmatter`` (half-title).

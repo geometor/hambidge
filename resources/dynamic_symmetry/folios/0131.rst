@@ -1,0 +1,18 @@
+:folio: 0131
+:page: 92
+:section: ch_08
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0131.g1.png
+   :alt: Analytical geometric line diagram of red-figured pelike 03.793 in the Boston Museum, showing 1.309 rectangle, major square AB, whirling square rectangles CD and HI, and foot-to-lip line NO
+   :caption: Fig. 2. Pelike 03.793, Boston Museum.
+   :class: archival-plate
+
+IJ is a 1.382 shape. HR is a 1.309 shape or a square plus two whirling square rectangles. The area JD has the ratio .472.
+
+A red-figured pelike, 03.793 in the Boston Museum, Fig. 2, furnishes a ratio of 1.309. AB is a major square. CD and HI are whirling square rectangles. The points of construction in these shapes are clear. The width of the foot in relation to the height is :math:`1 : 1.854`. :math:`.618 \times 3 = 1.854`. The relation of this foot to the lip is shown by the line NO.
+
+Attic red-figured pelike, G. R. 580, Metropolitan Museum, New York, Fig. 3. This vase furnishes a ratio of 1.309, a square plus two whirling square rectangles, .309 being .618 divided by 2. The design is unusually simple and it supplies an excellent example for detailed inspection.
+
+The 1.309 shape is subdivided by two whirling square rectangles overlapping, as AE, GD, so as to produce an area in the center of the major form the side of which is equal to the width of the lip of the vase. The relation of the width of the foot to the lip is apparent. This area in the center of the 1.309 shape is expressed by the ratio 2.118, a fairly common form in Greek design. Arithmetically, this ratio may be written 2.236, or root-five, divided by 2, or 1.118; to this ratio a square or unity is added, making 2.118. This area may also be described as two squares, or 2 plus .118. In the analysis of the vase it will be observed that this arrangement of two squares plus a small fraction was

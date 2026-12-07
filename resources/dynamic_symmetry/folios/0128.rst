@@ -1,0 +1,18 @@
+:folio: 0128
+:page: 89
+:section: ch_07
+:kind: body
+:role: body
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.882 shape HQ, the base of the meander band MN is fixed and the area NQ is a .382 rectangle. The points O and P are intersections of the diagonals of the square FG with the sides of the rectangle QJ. This rectangle is also connected with the 1.309 rectangle because the fraction of the ratio 1.764, *i. e.*, .764, is the reciprocal of 1.309. If a square on the end be applied to the area QJ the excess would be a 1.309 shape. The area of an .882 rectangle, as subdivided by the details of a well-known and high-class Greek vase, is now sufficiently clear for the artist and designer.
+
+.. picture:: 0128.g1.png
+   :alt: Dr. Caskey’s four-panel analysis of the Bell Krater (panels 1–4 showing composing square and whirling square units)
+   :caption: Fig. 16. Dr. Caskey’s analysis of the Bell Krater, showing the composing units of form.
+   :class: archival-plate
+
+For the benefit of the reader unskilled in the technique of design the point is stressed that the basic facts pertaining to the area occupied by a composition are paramount. The average layman, when analyzing a design, almost invariably looks for an aesthetic motive, some arrangement of elements which creates a pattern or movement for example. This is a fallacy, for the reason that such effects are always due to personal selection or disposition and consequently cannot be taught except superficially. The facts connected with areas and volumes, however, are impersonal, are general, may be exhaustively analyzed and successfully taught.
+
+Red-figured Krater 07.286.81, Fig. 17, Metropolitan Museum, New York, a large vase, furnishes the same ratio as the two pyxides described in Chapter IV, *i. e.*, 1.2071, the comprising figures being two squares plus a root-two rectangle, .5

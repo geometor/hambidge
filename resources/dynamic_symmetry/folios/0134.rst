@@ -1,0 +1,20 @@
+:folio: 0134
+:page: 95
+:section: ch_08
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0134.g1.png
+   :alt: Analytical geometric line diagram of pelike 06.1021.191 in the Metropolitan Museum, New York, showing a 1.382 containing rectangle with central root-five rectangle and base ratios .1382, .4472, .1382, and .7236
+   :caption: Fig. 8. Pelike 06.1021.191, Metropolitan Museum, New York.
+   :class: archival-plate
+
+A large simple pelike, 06.1021.191 in the Metropolitan Museum, New York, Fig. 8, is a theme in the often occurring rectangle 1.382. This vase supplies material which sheds considerable light on Greek design practice.
+
+The width of the lip considered as the end of a rectangle, of which the full height of the vessel is the side, defines the area of a root-five shape. The end of this rectangle is also the width of the bottom of the foot of the vase. At some stage of development the design probably looked like the diagram in Fig. 9.
+
+AB is a 1.382 rectangle, CD is a root-five rectangle in the center of the major shape. The short curved lines inside this latter rectangle at the top and outside at the bottom, suggest respectively the lip and foot.
+
+The direct subdivision of a 1.382 rectangle is shown in Fig. 10 where AB and CD are the two squares described on the ends of the shape. AD and CB are two .382 shapes and AE is a rectangle of the whirling squares.
+
+When a root-five rectangle is applied to the center of this containing shape, as in Fig. 11, the major area is subdivided in an interesting manner. AB, CD are two whirling square rectangles, AE, BF, CG and DH are each composed

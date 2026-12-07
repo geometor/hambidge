@@ -1,0 +1,18 @@
+:folio: 0202
+:page: 153
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Philological & Archival Audit — Folio 0202 (p. 153)
+===================================================
+
+- **Witness**: Internet Archive ``ia:dynamicsymmetryg00hamb`` (1600×2524 px, ``white_point: [247, 247, 247]``).
+- **Section**: Notes — continuation of Note V, Part II (*Golden Section*, recto page 153; running header ``DYNAMIC SYMMETRY``).
+- **Continuity**: Breaks mid-title at page end (``E. Catalan’s “Théorèmes et Problèmes de``) into folio ``0203`` (p. 154).
+- **Mathematics & Typography Preserved Verbatim**:
+  - Displayed equations (1), (2), and the continued fraction for :math:`\frac{\sqrt{5}-1}{2}` rendered in ``.. math::``.
+  - Footnote 1 preserves ``und ihre Anwendung`` (sic) and ``Cf. ftn. 4, p. 155.``.
+  - Footnote 3 preserves ``Curiostés`` (sic for *Curiosités*) and ``Memoire`` (sic for *Memorie*).
+  - Footnotes 1–5 are scoped as ``[#f0202_1]`` through ``[#f0202_5]``.
+- **Figure Inventory**: None (pure prose, equations, and scholarly footnotes).

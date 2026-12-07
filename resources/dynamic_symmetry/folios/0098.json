@@ -1,0 +1,48 @@
+{
+  "folio": "0098",
+  "page": "69",
+  "section": "ch_06",
+  "role": "body",
+  "skip": false,
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0098.g1.png",
+      "svg_file": "",
+      "type": "diagram",
+      "kind": "diagram",
+      "bbox": [254, 165, 910, 809],
+      "caption": "Fig. 9. Drawing of the Boston Kantharos with Handles Corrected.",
+      "alt": "Drawing of the Boston Kantharos with Handles Corrected",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "g2",
+      "file": "0098.g2.png",
+      "svg_file": "",
+      "type": "diagram",
+      "kind": "diagram",
+      "bbox": [102, 1495, 615, 241],
+      "caption": "Fig. 10.",
+      "alt": "Subdivision diagram of ratio 2.927 into square (1.), two whirling square rectangles (.309), and two root-five rectangles (1.118)",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "g3",
+      "file": "0098.g3.png",
+      "svg_file": "",
+      "type": "diagram",
+      "kind": "diagram",
+      "bbox": [717, 1483, 599, 250],
+      "caption": "Fig. 11.",
+      "alt": "Subdivision diagram of ratio 2.927 into square (1.), whirling square rectangle (.618), square (1.), and two whirling square rectangles (.309)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

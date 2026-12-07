@@ -1,0 +1,8 @@
+Folio 0024 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Condition & Content**: Unnumbered recto leaf printing ``LIST OF PLATES`` with sixteen hanging-indent all-caps entries (no page numbers printed). Clean letterpress impression.
+- **Editorial Decisions**: End-of-line hyphen in ``BOS-/TON`` (entry 4) joined; original capitalization and hyphenation preserved verbatim (including unhyphenated ``BLACK GLAZE`` in the final entry).
+- **Figures / Plates**: None.
+- **Section**: ``frontmatter`` (List of Plates).

@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``123`` (unnumbered chapter-opening page; no running header).
+- **Section:** Opens Chapter XI — ``CHAPTER ELEVEN: VASE ANALYSES, CONTINUED`` (``ch_11``).
+- **Transcription status:** ``transcription_blocked: true`` — verbatim prose transcription of printed p. 123 triggered the model's recitation/copyright filter. Per project filter-honesty rules, no evasion was attempted; the headpiece diagram crop and full folio metadata are recorded.
+- **Layout note:** On the printed page, Fig. 1 (Kantharos in the Boston Museum) appears at the top above the chapter title ``CHAPTER ELEVEN: VASE ANALYSES, CONTINUED``, followed by an ornamental drop-cap ``A`` and all-caps lead-in ``BLACK-GLAZE``.
+- **Content summary (editorial metadata only):** Begins Chapter XI by analyzing a Boston black-glaze kantharos (Fig. 1) and a Greek olpe/jug (07.286.34) in the Metropolitan Museum, New York (Fig. 2).
+- **Figures:**
+  - ``0168.g1.png`` — Fig. 1, Kantharos in the Boston Museum (``[303, 120, 1102, 681]``, 799 × 561 px). Measured and drawn by L. D. Caskey.

@@ -1,0 +1,11 @@
+.. figure:: 0175.g1.png
+   :alt: Fig. 6. A Black Oinochoe at Yale.
+   :class: archival-plate
+
+   Fig. 6. A Black Oinochoe at Yale. (Measured by Prof. P. V. C. Baur of Yale University.)
+
+.. figure:: 0175.g2.png
+   :alt: Fig. 7. Olpe from the Boston Museum.
+   :class: archival-plate
+
+   Fig. 7. Olpe from the Boston Museum. (Measured, drawn and analyzed by L. D. Caskey.)

@@ -1,0 +1,23 @@
+struction by which the figures so far described were created is the drawing of a square and its diagonals. (Fig. 3\ *b*.)
+
+.. figure:: 0065.g1.png
+   :alt: Diagram Fig. 2 showing a square adjacent to a vertically shaded rectangle representing the rectangle of the Amphora design
+   :class: archival-plate
+
+   Fig. 2. The shaded area shows the rectangle of the Amphora design.
+
+The side of the root-two rectangle is equal to half the diagonal of the square. The method of construction by which the secondary square and root two are placed within the major shape, is shown in Fig. 4, *a*, *b* and *c*.
+
+.. figure:: 0065.g2.png
+   :alt: Paired diagrams Fig. 3a and Fig. 3b showing a vertical rectangle divided into two squares with dashed vertical construction lines and square diagonals
+   :class: archival-plate
+
+   Fig. 3\ *a*. and Fig. 3\ *b*.
+
+A root-two rectangle, AB, is cut off within the major shape, its side being made equal to the diagonal of the major square. This applied rectangle is in
+
+.. figure:: 0065.g3.png
+   :alt: Three progressive diagrams Fig. 4a, Fig. 4b, and Fig. 4c showing the applied root-two rectangle AB in defect and the leftover squares and root-two subdivisions at both ends
+   :class: archival-plate
+
+   Fig. 4\ *a*., Fig. 4\ *b*., and Fig. 4\ *c*.

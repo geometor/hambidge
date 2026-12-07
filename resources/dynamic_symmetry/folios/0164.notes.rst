@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``119``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Continues Chapter X (``ch_10``).
+- **Print condition:** Clean scan with crisp line diagrams and body prose; light speckling in margins.
+- **Figures:**
+  - ``0164.g1.png`` — Fig. 6, Kylix 06.1021.167, Metropolitan Museum, New York (``[147, 192, 1343, 626]``, 1196 × 434 px).
+  - ``0164.g2.png`` — Fig. 7, Boston Kylix 95.35 (``[138, 856, 1359, 1288]``, 1221 × 432 px).

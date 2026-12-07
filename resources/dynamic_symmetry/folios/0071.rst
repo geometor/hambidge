@@ -1,0 +1,19 @@
+square, HL two squares and a root-two rectangle. The application of this area to the square HQ leaves the area CL, a root-two rectangle. HA is a root-two rectangle. The application of the square HQ leaves the area CA, a square and a root-two rectangle.
+
+.. figure:: 0071.g1.png
+   :alt: Diagram Fig. 10 showing diagonal intersections A and B within the root-two rectangle of the Metropolitan Museum pyxis, with lines HF, EG, IJ, LK through points C and D and vertices M, H, E, N, I, J, L, K, P, F, G, O
+   :class: archival-plate
+
+   Fig. 10.
+
+.. figure:: 0071.g2.png
+   :alt: Diagram Fig. 11 showing square AB, produced sides determining root-two rectangle BC, and base intersections D and E with diagonals of the whole
+   :class: archival-plate
+
+   Fig. 11.
+
+The design plan of the pyxis in the Metropolitan Museum, New York, depends upon a manipulation of the diagonal to the overall shape and to the two composing figures, the root-four and root-two reciprocals. The manner in which this is done discloses an interesting feature of Greek design practice. It seems to have been recognized early that diagonals were the most important lines in the determination of both direct and indirect proportions. In the present example diagonals of the whole intersect diagonals of the root-two rectangle at A and B, Fig. 10. Through these points are drawn the lines HF, EG, IJ and LK, through the points C and D. These lines subdivide the area of the root-two rectangle into squares and root-two shapes. CE, AG are squares, MC, DN, AP and BO are root-two rectangles. AI and BJ are two root-four rectangles, *i. e.*, shapes of two squares each. IJ is the top of the pyxis, DH the square enclosing the handle or knob.
+
+AB in Fig. 11, is a square, one side of which is the width of the bowl at the narrowest point. The sides of this square produced, determine the root-two rectangle BC and fix the line of the base by their intersection with the diagonals of the whole at the points D and E.
+
+The intersection of the diagonals of the whole with the diagonals of half the major shape, at AB in Fig. 12, determine the thickness of the lid.

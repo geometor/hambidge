@@ -1,0 +1,7 @@
+.. figure:: 0082.g1.png
+   :alt: Halftone museum photograph of a black-figured hydria in the Museum of Fine Arts, Boston, showing frieze scenes of warriors, chariot, and dancing figures
+   :class: museum-plate
+
+   A BLACK-FIGURED HYDRIA, MUSEUM OF FINE ARTS, BOSTON
+
+   A theme in root-two. There is no break in the sequence of the theme

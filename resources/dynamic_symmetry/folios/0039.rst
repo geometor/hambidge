@@ -1,0 +1,31 @@
+:folio: 0039
+:page: 20
+:section: ch_02
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+and, of course, the whirling square rectangle. We will commence with the latter, which is intimately connected with extreme and mean ratio, a geometrical conception of great artistic and scientific interest to the early Greeks. Using dynamic symmetry, this problem of cutting a line in extreme and mean ratio may be solved through subtracting unity from the diagonal of a root-four rectangle: the Greek method was not essentially different. To the early geometers it was the cutting of a line so that the rectangle formed by the whole line and the lesser segment would equal the area of the square described on the greater segment.\ :sup:`5`
+
+.. picture:: 0039.g1.png
+   :alt: Fig. 1a — Root-two rectangle with the square on its end applied, leaving a smaller square and root-two rectangle
+   :caption: Fig. 1a.
+   :class: archival-plate
+
+.. picture:: 0039.g2.png
+   :alt: Fig. 1b — Root-two rectangle with overlapping end squares dividing the area into three squares and three root-two rectangles
+   :caption: Fig. 1b.
+   :class: archival-plate
+
+.. picture:: 0039.g3.png
+   :alt: Fig. 1c — Square on the side of a root-two rectangle exceeding the rectangle by two squares and one root-two rectangle
+   :caption: Fig. 1c.
+   :class: archival-plate
+
+Euclidean construction furnishes an easy method for describing not only the whirling square, but also the root-five rectangle, after the following manner: A square is drawn and one side bisected at A. The line AB is used as a radius and the semi-circle CBFD described. DE is a root-five rectangle. BC and DF are rectangles of the whirling square, as are also CF and BD. (Fig. 2.)
+
+.. picture:: 0039.g4.png
+   :alt: Fig. 2 — Euclidean construction of the root-five rectangle DE and whirling square rectangles BC, DF, CF, BD from a square bisected at A with semicircle CBFD
+   :caption: Fig. 2.
+   :class: archival-plate
+
+The relation of the rectangles, which have been described, to certain compound shapes derived from them will now be shown. If, in a rectangle of the whirling squares mapped out as in Fig. 3, a line parallel to the sides be drawn through the eyes A and B, it cuts from the major shape a root-five rectangle, *i. e.*, a square and two whirling square rectangles, C, D, and E,—D being the square. Fig. 4 shows how a line drawn through the eyes F and G, parallel to

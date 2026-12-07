@@ -1,0 +1,14 @@
+:folio: 0194
+:page: 145
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Philological & Archival Audit — Folio 0194 (p. 145)
+===================================================
+
+- **Witness**: Internet Archive ``ia:dynamicsymmetryg00hamb`` (1600×2524 px, ``white_point: [246, 246, 246]``).
+- **Section**: Notes — concludes Note II and opens **NOTE III.** (with a decorative drop-cap ``T``) on recto page 145 (running header ``DYNAMIC SYMMETRY``).
+- **Transcription Status**: ``transcription_blocked: true`` — verbatim RST transcription was blocked by automated recitation/content safety filters and is omitted cleanly per filter-honesty protocol.
+- **Content Overview**: Upper half concludes Note II with remarks on Euclid I.47, Egyptian rope-stretching right triangles (3-4-5, 5-12-13, 8-15-17), Pythagoras and Plato's rules (citing Allman), and T. L. Heath's *Elements of Euclid*. Lower half begins ``NOTE III.`` discussing Vitruvius, David Ramsey Hay's nineteenth-century symmetry studies, and Roman static symmetry versus Greek dynamic symmetry (continuing onto p. 146).
+- **Figure Inventory**: None (pure prose page).

@@ -1,0 +1,22 @@
+CHAPTER SIX: A BRYGOS KANTHAROS AND OTHER POTTERY EXAMPLES OF SIMILAR RECTANGLE SHAPES
+----------------------------------------------------------------------------------------
+
+A strikingly beautiful kantharos of the Fifth Century B. C., now in the Museum of Fine Arts at Boston, furnishes an admirable example of the use of a compound shape derived from a root-five rectangle. The area of the enclosing shape has an end to side relationship of :math:`1 : 1.118`. The ratio 1.118 multiplied by two equals 2.236, the square root of five. The ratio may be stated as root-five divided by two. A root-five rectangle divided by two, or cut in half, is composed of two root-five rectangles one over or one beside the other. The heavy lines of the diagram define this shape. The area AB is the overall rectangle of the kantharos.
+
+.. figure:: 0092.g1.png
+   :alt: Diagram Fig. 1 showing a 2.236 root-five rectangle with its right half (width 1.118, labeled AB) outlined in heavy lines and divided horizontally into two stacked root-five rectangles labeled with root-5 symbols and vertices A, B, C, D
+   :class: archival-plate
+
+   Fig. 1.
+
+This area is that part of a square defined by the pentagon and shown in Fig. 6\ *a*, Chapter III.
+
+The double root-five shape may be subdivided in many ways to produce themes in abstract form. The primary subdivision would be that of each composing rectangle into a square and two whirling square rectangles. And, because this is a vase elevation design with elements symmetrically disposed, the two squares would be constructed in the center as in Fig. 2. The entire area
+
+.. figure:: 0092.g2.png
+   :alt: Diagram Fig. 2 showing two stacked root-five rectangles each subdivided symmetrically into a central square S flanked by two whirling square rectangles WS
+   :class: archival-plate
+
+   Fig. 2.
+
+would be divided into two squares and four whirling square rectangles. The designer of the kantharos, however, used but one element of this arrangement.

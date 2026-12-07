@@ -1,0 +1,11 @@
+entire figure. The area KD is composed of two squares. BO, OD are diagonals to squares and root-two rectangles. OPOQ is a root-two rectangle. RS and RT determine the angle pitch of the foot.
+
+A red-figured oinochoe in the Boston Museum, Fig. 18, is a simple root-two rectangle. A and B are poles or eyes of the two root-two figures MK and NL. U and V are eyes to the major or overall shape. C and D are eyes to the two root-two rectangles GQ and HR. GF is a square, JK is a square. The decorative band at the base of the figure composition passes through the center of the square RS while a side of the square GF passes through the compositional band at the top of the figures.
+
+A Nolan amphora in the Stoddard Collection at Yale, Fig. 19, duplicates the ratio 1.7071 of the amphora of the Fogg Museum at Harvard. The division of
+
+.. figure:: 0084.g1.png
+   :alt: Geometric elevation drawing Fig. 19 of a Nolan amphora from the Stoddard Collection at Yale, overlaid with root-two construction grid and labeled vertices E, H, K, C, I, G, F, J, A, D, L, P, R, M, Q, T, S, N, V, O, W, B
+   :class: archival-plate
+
+   Fig. 19. Nolan Amphora from Yale.

@@ -1,0 +1,30 @@
+{
+  "folio": "0181",
+  "printed_page": "132",
+  "section": "ch_11",
+  "sections_present": [
+    "ch_11"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0181.g1",
+      "file": "0181.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        597,
+        524,
+        535,
+        1004
+      ],
+      "figure_number": "Fig. 11",
+      "label": "Fig. 11. Boston Lekythos 95.15.",
+      "caption": "Fig. 11. Boston Lekythos 95.15. (Measured, drawn and analyzed by L. D. Caskey.)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

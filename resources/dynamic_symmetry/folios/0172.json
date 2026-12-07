@@ -1,0 +1,30 @@
+{
+  "folio": "0172",
+  "printed_page": "125",
+  "section": "ch_11",
+  "sections_present": [
+    "ch_11"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0172.g1",
+      "file": "0172.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        407,
+        189,
+        663,
+        1259
+      ],
+      "figure_number": "Fig. 3",
+      "label": "Fig. 3. Lekythos 111 at Yale.",
+      "caption": "Fig. 3. Lekythos 111 at Yale. (Measured by Prof. P. V. C. Baur of Yale University.)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

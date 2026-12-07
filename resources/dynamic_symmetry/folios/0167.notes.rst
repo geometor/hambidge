@@ -1,0 +1,6 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``122``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Final page of Chapter X (``ch_10``).
+- **Print condition:** Light foxing in margins; all text and diagram lines clearly legible.
+- **Figures:**
+  - ``0167.g1.png`` — Fig. 12, Yale Kylix 165 (``[275, 834, 1512, 1267]``, 1237 × 433 px). Includes drawn vertex labels ``A, B, C, D, E, F, G, H``.

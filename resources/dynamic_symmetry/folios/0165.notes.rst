@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``120``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Continues Chapter X (``ch_10``).
+- **Print condition:** Light foxing and speckling; all diagrams, drawn notes, and typography fully legible.
+- **Figures:**
+  - ``0165.g1.png`` — Fig. 8, Black-figured Kylix 06.1097, Metropolitan Museum, New York (``[384, 215, 1384, 642]``, 1000 × 427 px).
+  - ``0165.g2.png`` — Fig. 9a, Boston Kylix 01.8089 with baseline dimension arrows and drawn legend ``M.F.A. 01.8089`` (``[264, 1034, 1503, 1550]``, 1239 × 516 px).
+  - ``0165.g3.png`` — Fig. 9b, Boston Kylix 01.8089 alternate subdivision diagram (``[266, 1606, 1492, 1972]``, 1226 × 366 px).

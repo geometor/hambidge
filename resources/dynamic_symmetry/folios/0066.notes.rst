@@ -1,0 +1,8 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``47``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Chapter IV (``ch_04``).
+- **Cross-folio continuity:** Opens mid-sentence (``“defect”`` continuing ``This applied rectangle is in`` from folio ``0065`` / p. 46).
+- **Orthography & typography:** De-hyphenated intra-page line breaks (``paral-lel``, ``manipu-lation``, ``diag-onal``); preserved italic subfigure letters ``*b*`` and ``4*c*`` and Roman point/line designators ``LK``, ``DE``, ``CB``, ``AB``, ``J``, ``I``, ``C``.
+- **Figures:** Two line diagrams cropped cleanly excluding printed captions:
+  - ``0066.g1.png`` (``Fig. 5.``, bbox ``[573, 306, 855, 752]``): dashed corner-square diagonals and secondary rectangle.
+  - ``0066.g2.png`` (``Fig. 6.``, bbox ``[256, 1705, 1146, 1993]``): base foot construction with diagonal ``AB`` intersecting at ``C``.

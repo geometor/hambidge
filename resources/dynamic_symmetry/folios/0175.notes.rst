@@ -1,0 +1,7 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``128``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Continues Chapter XI (``ch_11``); diagram-only page (no body prose).
+- **Print condition:** Light paper grain and foxing; both line diagrams and captions are cleanly legible.
+- **Figures:**
+  - ``0175.g1.png`` — Fig. 6, A Black Oinochoe at Yale (``[577, 213, 1151, 954]``, 574 × 741 px). Measured by Prof. P. V. C. Baur of Yale University; includes drawn labels ``A, B, C, D, E, F, G, H, I, J, K, L, M``.
+  - ``0175.g2.png`` — Fig. 7, Olpe from the Boston Museum (``[517, 1044, 1258, 2038]``, 741 × 994 px). Measured, drawn and analyzed by L. D. Caskey.

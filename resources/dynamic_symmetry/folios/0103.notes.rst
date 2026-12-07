@@ -1,0 +1,6 @@
+Folio 0103 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed p. 74 (running header ``DYNAMIC SYMMETRY``).
+- **Continuity**: Opens mid-sentence continuing from p. 73 (``through the center of the overall shape.``); concludes Chapter VI (``ch_06``).
+- **Graphics**: None on this folio.

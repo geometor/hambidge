@@ -1,0 +1,26 @@
+{
+  "folio": "0158",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "page": "",
+  "section": "ch_10",
+  "role": "plate",
+  "kind": "plate",
+  "skip": false,
+  "running_header": "",
+  "language": "en",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0158.g1.png",
+      "kind": "plate",
+      "type": "plate",
+      "bbox": [307, 338, 805, 1826],
+      "size": [1826, 805],
+      "rotation_cw_deg": 90,
+      "publish_png": true,
+      "invert_png": false,
+      "caption": "A BLACK-FIGURED EYE KYLIX, MUSEUM OF FINE ARTS, BOSTON — A theme in whirling-square rectangles with a root-five bowl"
+    }
+  ]
+}

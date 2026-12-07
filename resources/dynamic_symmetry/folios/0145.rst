@@ -1,0 +1,9 @@
+:folio: 0145
+:page: 104
+:section: ch_08
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+also cuts the diagonal of the square HI at J. The line GM cuts the diagonal of the whirling square rectangle KL to determine the line NO, which fixes the width of the bowl. The line NO meets the diagonal of the whirling square rectangle AB at O and the diagonal of the .382 shape at N. This shows that the lip and the foot of the vessel are proportioned respectively in terms of the two main divisions of the overall shape, *i. e.*, .618 and .382, and that both foot and lip are directly proportioned to the width of the bowl. The theme is an arrangement in diagonals of the two main subdivisions of the containing square and diagonals of half these shapes.
+
+Kalpis 06.1021.192 in the New York Museum, Fig. 22, is contained in a square. A small error is shown at the points where the handles do not quite touch the sides of this square. The width of the bowl and the height define a 1.2764 rectangle. The fraction .2764 is the reciprocal of 3.618, *i. e.*, two squares plus a whirling square rectangle. The area of the lip and neck is composed of these two squares, while AC and DE, added, form the whirling square rectangle. AB is a square. The width of the foot is the side of the 2.618 shape FG. FH is a square, and HK is 1.618. FI is a whirling square rectangle. The area of the foot elevation is composed of two whirling square rectangles plus a square or the ratio 4.236.

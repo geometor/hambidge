@@ -1,0 +1,8 @@
+Folio 0063 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), unnumbered chapter-opening page [44] (no running header or printed folio number).
+- **Section**: Opening of Chapter Four, ``CHAPTER FOUR: ROOT RECTANGLES AND SOME VASE FORMS`` (``ch_04``).
+- **Transcription Status**: ``transcription_blocked: true`` — verbatim RST transcription of this page triggered the output recitation filter and was omitted per filter-honesty protocol.
+- **Page Content Overview**: Opens Chapter Four with a five-line decorative hollow initial ``A``; discusses how Greek and Egyptian artists worked within predetermined enclosing rectangles, contrasts modern artistic aims with Greek refinement of traditional standardized vase forms (Amphora, Kylix, Kalpis, Hydria, Skyphos, Oinochoe, Lekythos), and introduces the red-figured Nolan amphora in the Fogg Museum with height-to-width ratio ``1.7071`` (continuing mid-sentence onto folio 0064, p. 45).
+- **Scan Condition**: A small dark ink blot obscures ``ws t`` in ``shows that`` on the final line (plus a small spot after ``width`` on the line above), and ``tech / nique`` in paragraph 3 lacks a printed line-end hyphen.

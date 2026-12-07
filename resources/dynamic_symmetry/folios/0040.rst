@@ -1,0 +1,36 @@
+:folio: 0040
+:page: 21
+:section: ch_02
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+the end, defines also a root-five rectangle, C being the square. Obviously this may be done at either end and side, resulting in the determination of four root-five rectangles overlapping each other within the major shape. In a whirling square rectangle (Fig. 5\ *a*), if lines be drawn through the eyes A, B, C, D parallel to the ends, and A and B connected by another line, an area will be
+
+.. picture:: 0040.g1.png
+   :alt: Fig. 3 — Whirling square rectangle with line through eyes A and B cutting off root-five rectangle C, D, E
+   :caption: Fig. 3.
+   :class: archival-plate
+
+.. picture:: 0040.g2.png
+   :alt: Fig. 4 — Whirling square rectangle with line through eyes F and G parallel to the end defining a root-five rectangle with square C
+   :caption: Fig. 4.
+   :class: archival-plate
+
+defined, composed of the square E and the rectangle F. This shape, composed of E and F, is numerically described as the rectangle 1.382. The square E is unity. The rectangle F is the fraction .382, this being the reciprocal of 2.618, *i. e.*, it is a whirling square rectangle, 1.618 plus 1. (Fig. 5\ *b*.) If this 1.382 rectangle is divided by 2, the shapes G, H (Fig. 5\ *c*), result and each is composed of a square and a root-five rectangle. 1.382 divided by 2 equals .691, which, divided into unity, proves to be the reciprocal of 1.4472, and .4472 is the reciprocal of root-five and is itself a root-five rectangle. Many Greek vases were constructed according to the principles inherent in this 1.382 shape.
+
+.. picture:: 0040.g3.png
+   :alt: Fig. 5a — Whirling square rectangle with lines through eyes A, B, C, D defining central 1.382 rectangle composed of square E and rectangle F
+   :caption: Fig. 5a.
+   :class: archival-plate
+
+.. picture:: 0040.g4.png
+   :alt: Fig. 5b — Central 1.382 rectangle composed of unit square S and .382 area (square S plus whirling square WS)
+   :caption: Fig. 5b.
+   :class: archival-plate
+
+.. picture:: 0040.g5.png
+   :alt: Fig. 5c — Central 1.382 rectangle bisected into two shapes G and H, each composed of a square S and a root-five rectangle
+   :caption: Fig. 5c
+   :class: archival-plate
+
+If a whirling square rectangle is subtracted from, or applied to, a square, the defect is .382 or a whirling square rectangle plus a square. (See Fig. 6.) .618 subtracted from 1. equals .382. If, as in Fig. 7, a whirling square rectangle is

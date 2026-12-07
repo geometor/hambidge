@@ -1,0 +1,9 @@
+intersection of the diagonal to two and one-half squares, AS, with the diagonal of the square GH. EH and FG are diagonals to two squares, F and E being midway between AH and AG. In the large square IM the lines ML and IK are each diagonals to two squares. The point T is the center of the vase at its base and J the middle of the side of the square IC. The curve touches FG at Q, HE at P, the point J, IK at O, LM at N and the point T. Artists will appreciate the quality possessed by a curve of this character, where it is perfectly related to the composing elements of a theme in design and is not in any way mathematical. Curves were, apparently, drawn by tangents in this manner all through the Greek classical period. Hardly a vase, among the hundreds so far examined, fails to disclose this method of relating curve to angle, area and line. The constructions necessary to show this have been kept out purposely in other examples to avoid confusion. No mathematical curves have, so far, been found in Greek art.
+
+.. figure:: 0174.g1.png
+   :alt: Fig. 5. Dinos 13.205, Boston Museum.
+   :class: archival-plate
+
+   Fig. 5. Dinos 13.205, Boston Museum. (Measured and drawn by L. D. Caskey.)
+
+The shape of a black-glaze oinochoe in the Stoddard collection at Yale University, Fig. 6, is a 1.4472 rectangle, a square plus root-five. AB, CD are each squares and CB, AD are each root-five rectangles. A 1.4472 rectangle divided into two parts produces two 1.382 rectangles. 1.4472 divided by 2 equals .7236 and this fraction is a reciprocal of 1.382. The lines GM and FL pass through the center of the two 1.382 shapes. These lines intersect diagonals to the two root-five rectangles at M and L, determining the width of the lip and foot, also the height of the neck as shown by the square HI. The line JK shows that the height of the

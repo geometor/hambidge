@@ -24,6 +24,7 @@ class RootRectangle:
     n: int
 
     def __post_init__(self) -> None:
+        """Validate that the root rectangle index ``n`` is positive."""
         if self.n < 1:
             raise ValueError(f"Root rectangle index must be >= 1, got {self.n}")
 
@@ -104,7 +105,9 @@ class WhirlingSquareRectangle:
         return {
             "root_five_flanked": "√5 = 1 + 2 * φ⁻¹ = 1 + (√5 - 1)",
             "root_five_sum": "√5 = φ + φ⁻¹",
-            "whirling_overlap": "2 * φ - √5 = 1 (two overlapping golden rectangles share a unit square)",
+            "whirling_overlap": (
+                "2 * φ - √5 = 1 (two overlapping golden rectangles share a unit square)"
+            ),
             "reciprocal_gnomon": "φ - φ⁻¹ = 1 (unit square gnomon)",
             "golden_equation": "φ² - φ - 1 = 0",
         }

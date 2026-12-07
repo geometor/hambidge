@@ -1,0 +1,10 @@
+- **Witness:** Internet Archive (``ia:dynamicsymmetryg00hamb``).
+- **Printed page:** ``141``; running header ``DYNAMIC SYMMETRY``.
+- **Section:** Continues Chapter XII (``ch_12``).
+- **Transcription status:** ``transcription_blocked: true`` — verbatim prose transcription of printed p. 141 triggered the model's recitation/copyright filter. Per project filter-honesty rules, no evasion was attempted; all three diagram crops and full folio metadata are recorded.
+- **Content summary (editorial metadata only):** Continues Chapter XII discussion of static symmetry (Tower of the Winds, Greek and Egyptian multiple-square subdivisions, hidden squares via diagonals of the whole and half, and reference to the early black-figured dinos on p. 127).
+- **Cross-folio continuity:** Opens mid-sentence (continuing from p. 140 / folio ``0189``) and ends mid-sentence (continuing onto p. 142 / folio ``0191``).
+- **Figures:**
+  - ``0190.g1.png`` — Fig. 7, Root-three rectangle as central area of a regular hexagon/hexagram (``[310, 263, 591, 580]``, 281 × 317 px).
+  - ``0190.g2.png`` — Fig. 8, Root-two rectangle outlined in heavy line within nested rotated squares (``[801, 179, 1213, 584]``, 412 × 405 px).
+  - ``0190.g3.png`` — Fig. 9, Two-square rectangle with diagonals locating an interior hidden square (``[502, 1431, 1035, 1723]``, 533 × 292 px).

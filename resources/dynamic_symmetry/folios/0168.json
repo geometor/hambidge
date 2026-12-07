@@ -1,0 +1,31 @@
+{
+  "folio": "0168",
+  "printed_page": "123",
+  "section": "ch_11",
+  "sections_present": [
+    "ch_11"
+  ],
+  "running_header": null,
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "transcription_blocked": true,
+  "graphics": [
+    {
+      "id": "0168.g1",
+      "file": "0168.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        303,
+        120,
+        799,
+        561
+      ],
+      "figure_number": "Fig. 1",
+      "label": "Fig. 1. Kantharos in the Boston Museum.",
+      "caption": "Fig. 1. Kantharos in the Boston Museum. (Measured and drawn by L. D. Caskey.)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

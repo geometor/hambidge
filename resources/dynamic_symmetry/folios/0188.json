@@ -1,0 +1,62 @@
+{
+  "folio": "0188",
+  "printed_page": "139",
+  "section": "ch_12",
+  "sections_present": [
+    "ch_12"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0188.g1",
+      "file": "0188.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        281,
+        200,
+        333,
+        314
+      ],
+      "figure_number": "Fig. 3",
+      "label": "Fig. 3. Equilateral triangle with inscribed and escribed circles.",
+      "caption": "Fig. 3.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0188.g2",
+      "file": "0188.g2.png",
+      "kind": "diagram",
+      "bbox": [
+        849,
+        193,
+        325,
+        321
+      ],
+      "figure_number": "Fig. 4",
+      "label": "Fig. 4. Concentric equilateral triangles and binary circles.",
+      "caption": "Fig. 4.",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0188.g3",
+      "file": "0188.g3.png",
+      "kind": "diagram",
+      "bbox": [
+        591,
+        1330,
+        270,
+        262
+      ],
+      "figure_number": "Fig. 5",
+      "label": "Fig. 5. Square with inscribed and escribed circles.",
+      "caption": "Fig. 5.",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

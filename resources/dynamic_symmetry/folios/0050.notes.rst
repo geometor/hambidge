@@ -1,0 +1,7 @@
+Folio 0050 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 31, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter Three (``ch_03``).
+- **Typography**: Original comma placement (``center A, is``, ``line AC, is``, ``Fig. 5, is``) preserved verbatim.
+- **Diagrams**: Six line diagrams cropped cleanly: ``0050.g1.png`` (Fig. 2), ``0050.g2.png`` (Fig. 3), ``0050.g3.png`` (Fig. 4), ``0050.g4.png`` (Fig. 5), ``0050.g5.png`` (Fig. 6a), and ``0050.g6.png`` (Fig. 6b), all separated cleanly from the running header and captions.

@@ -1,0 +1,10 @@
+:folio: 0010
+:section: frontmatter
+:role: frontmatter
+:witness: ia:dynamicsymmetryg00hamb
+
+| PUBLISHED UNDER THE AUSPICES OF
+| THE SCHOOL OF THE FINE ARTS, YALE UNIVERSITY,
+| ON THE FOUNDATION ESTABLISHED
+| IN MEMORY OF
+| RUTHERFORD TROWBRIDGE

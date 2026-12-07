@@ -1,0 +1,46 @@
+{
+  "folio": "0161",
+  "printed_page": "116",
+  "section": "ch_10",
+  "sections_present": [
+    "ch_10"
+  ],
+  "running_header": "DYNAMIC SYMMETRY",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "skip": false,
+  "role": "body",
+  "graphics": [
+    {
+      "id": "0161.g1",
+      "file": "0161.g1.png",
+      "kind": "diagram",
+      "bbox": [
+        190,
+        217,
+        1407,
+        548
+      ],
+      "figure_number": "Fig. 1",
+      "label": "Fig. 1. Black-figured Kylix 03.784 in the Boston Museum.",
+      "caption": "Fig. 1. Black-figured Kylix 03.784 in the Boston Museum. (Measured, drawn and analyzed by L. D. Caskey.)",
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "0161.g2",
+      "file": "0161.g2.png",
+      "kind": "diagram",
+      "bbox": [
+        262,
+        981,
+        1257,
+        498
+      ],
+      "figure_number": "Fig. 2",
+      "label": "Fig. 2. Boston Eye Kylix 13.83.",
+      "caption": "Fig. 2. Boston Eye Kylix 13.83. (Measured, drawn and analyzed by L. D. Caskey.)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

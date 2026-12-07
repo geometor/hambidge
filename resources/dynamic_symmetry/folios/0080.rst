@@ -1,0 +1,11 @@
+.. figure:: 0080.g1.png
+   :alt: Geometric elevation drawing Fig. 16 of Boston black-figured hydria 95.62 measured and drawn by L. D. Caskey, with root-two construction grid and top/bottom ratio bars 1.7071, 2.2071, .8284, .10355, and 1.0355
+   :class: archival-plate
+
+   Fig. 16. Boston Black-figured Hydria 95.62. (Measured and drawn by L. D. Caskey.)
+
+If the width of the foot is considered as the end, and the full height, AG, as the side of a rectangle, it will be a 2.2071 shape, *i. e.*, two squares plus .2071. The area value of this fraction is two squares plus two root-two rectangles. That the designer of this vase must have known something of this value is evidenced by the fact that the rectangle J′U is a .2071 shape and the height of the vase, minus the foot, is equal to twice the width of the foot.
+
+If the width of the lip is considered as the end and the full height, AG, as the side of a rectangle the ratio for the shape is 1.7071, the scheme of the Fogg amphora of this chapter.
+
+An early black-figured kylix in the Fogg Museum, at Harvard, has the same ratio as the kylix from Yale (see Fig. 15), *i. e.*, 2.4142, a square and a root-two figure. The method of subdivision however is quite different. The square AB is applied to the root-two figure AC and its base line produced to D. This determines the root-two figure DE in the square EF. The excess area FB is

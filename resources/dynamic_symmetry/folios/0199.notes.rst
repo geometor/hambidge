@@ -1,0 +1,18 @@
+:folio: 0199
+:page: 150
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Philological & Archival Audit — Folio 0199 (p. 150)
+===================================================
+
+- **Witness**: Internet Archive ``ia:dynamicsymmetryg00hamb`` (1600×2524 px, ``white_point: [246, 246, 246]``).
+- **Section**: Notes — continuation of Note V (R. C. Archibald, *I. The Logarithmic Spiral*, verso page 150; running header ``DYNAMIC SYMMETRY``).
+- **Continuity**: Opens mid-sentence after ``Cesàro`` at the bottom of folio ``0198`` (p. 149). Footnote 8 (F. H. Chapman, 1796) continues at the top of the footnote zone of folio ``0200`` (p. 151).
+- **Typography & Printed Forms Preserved Verbatim**:
+  - Olivier quotation prints ``un compass simple permettant de traces`` (sic for *compas* / *tracer*), preserved verbatim.
+  - Footnote 7 preserves Collins's 1675 spelling (``log\ :sup:`cal` ``, ``rumb``, ``PÆ``, ``EÆ``, ``Galileus``).
+  - Footnote 5 prints ``Band III\ :sub:`3` ``.
+  - Footnotes 1–8 are scoped as ``[#f0199_1]`` through ``[#f0199_8]``.
+- **Figure Inventory**: None (pure prose and footnotes).

@@ -1,0 +1,8 @@
+Folio 0044 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed page 25, running header ``DYNAMIC SYMMETRY``.
+- **Section**: Chapter Two (``ch_02``).
+- **Typography**: Preserves original comma after ``CD,`` in ``whirling square rectangle CD, is defined``.
+- **Diagrams**: Four line diagrams cropped cleanly: ``0044.g1.png`` (Fig. 12a, preserving top ``B`` and bottom ``A`` labels), ``0044.g2.png`` (Fig. 12b), ``0044.g3.png`` (Fig. 12c, preserving bottom ``C`` and interior ``D``), and ``0044.g4.png`` (Fig. 13, preserving perimeter labels ``F``, ``J``, ``K``, ``D``, ``E``, ``C``, ``H`` and interior ``A``, ``B``).
+- **Continuity**: Continues mid-sentence from folio 0043 (p. 24); ends mid-sentence (``The outlines of``), continuing onto folio 0045 (or following an interposed tipped-in plate—to be checked on 0045/0046).

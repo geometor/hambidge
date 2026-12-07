@@ -1,0 +1,9 @@
+.. figure:: 0068.g1.png
+   :alt: Halftone museum photograph of a white-ground pyxis from the Museum of Fine Arts, Boston, showing painted female figures playing aulos and offering fruit
+   :class: museum-plate
+
+   A WHITE-GROUND PYXIS, MUSEUM OF FINE ARTS, BOSTON
+
+   (*Compare with White-Ground Pyxis from New York*)
+
+   A theme in root-two

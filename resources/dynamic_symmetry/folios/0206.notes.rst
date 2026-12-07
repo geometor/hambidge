@@ -1,0 +1,14 @@
+:folio: 0206
+:page: 157
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Philological & Archival Audit — Folio 0206 (p. 157)
+===================================================
+
+- **Witness**: Internet Archive ``ia:dynamicsymmetryg00hamb`` (1600×2524 px, ``white_point: [247, 247, 247]``).
+- **Section**: Notes — concludes Note V, Part III (*The Fibonacci Series* — phyllotaxis bibliography) and opens **NOTE VI.** (with decorative drop-cap ``T``) on recto page 157 (running header ``DYNAMIC SYMMETRY``).
+- **Transcription Status**: ``transcription_blocked: true`` — verbatim RST transcription was blocked by automated recitation/content safety filters and is omitted cleanly per filter-honesty protocol.
+- **Content Overview**: Upper portion concludes R. C. Archibald's Note V with references to Dickson's *History of the Theory of Numbers* and phyllotaxis memoirs by Braun/Schimper, L. and A. Bravais, Ellis, Dickson, Wright, Airy, Günther, Ludwig, Tait, Church, Cook, and Thompson (footnotes 1–12, including Archibald's note that Church/Ludwig's "Gerhardt'sche" series is likely a misreading of "Girard'sche"). Lower portion opens ``NOTE VI.`` discussing Euclid Book X commensurability in square and Hambidge's subsequent analyses of Greek temples, bronzes, stele heads, human skeletal/living anatomy, and Greek statuary (continuing onto folio ``0207``).
+- **Figure Inventory**: None (pure prose and footnotes).

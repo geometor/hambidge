@@ -1,0 +1,16 @@
+:folio: 0014
+:section: frontmatter
+:role: frontmatter
+:witness: ia:dynamicsymmetryg00hamb
+
+| DYNAMIC SYMMETRY
+| THE GREEK VASE
+| BY JAY HAMBIDGE
+
+.. figure:: 0014.g1.png
+   :alt: Title-page dynamic symmetry rectangle emblem with diagonal and perpendicular reciprocal diagonal
+   :class: archival-plate
+
+| MCMXX · YALE UNIVERSITY PRESS
+| NEW HAVEN CONNECTICUT AND NEW YORK CITY
+| LONDON · HUMPHREY MILFORD · OXFORD UNIVERSITY PRESS

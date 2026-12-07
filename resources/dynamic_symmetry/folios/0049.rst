@@ -1,0 +1,26 @@
+:folio: 0049
+:page: 30
+:section: ch_03
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+CHAPTER THREE: THE LEAF
+-----------------------
+
+The rectangles of dynamic symmetry consist of the root rectangles, the rectangle of the whirling squares, and compound shapes derived from subdivision or multiplication of either the square root forms or the rectangle of the whirling squares.
+
+In both Greek and Egyptian design the compound shapes derived from the rectangle of the whirling squares and the root-five shape greatly preponderate. The rectangle of the whirling squares, as a separate design shape, appears, but seldom. This fact suggests that extreme and mean ratio, *per se*, has little aesthetic significance. Its chief feature appears to be its power as a coordinating factor when used with certain of the compound rectangles.
+
+There is unquestionable documentary evidence that the use of the compound rectangles, found so plentifully in Greek art, was not arbitrary. Their bases exist in nature and it is historical that the Greeks thoroughly understood the source from which they are derived. (See the Thirteenth Book of Euclid’s Elements.) Their discovery in nature by the writer resulted from examination of the trussing of a maple leaf. The shape of this leaf strikingly resembles a regular pentagon.
+
+.. picture:: 0049.g1.png
+   :alt: Fig. 1a — Line drawing of a maple leaf with its radial vein trussing
+   :caption: Fig. 1a.
+   :class: archival-plate
+
+.. picture:: 0049.g2.png
+   :alt: Fig. 1b — Regular pentagon with radial lines matching the trussing of the maple leaf
+   :caption: Fig. 1b.
+   :class: archival-plate
+
+The leaf is shown above in Fig. 1\ *a*, and the resemblance of the shape itself and of its trussing to the regular pentagon and its diagonals, is apparent in Fig. 1\ *b*. In a regular pentagon inscribed in a circle the relation of the radius of the escribed circle to the radius of the inscribed circle is :math:`1 : .809`. The fraction .809 multiplied by 2 equals 1.618, or the ratio of the whirling square rectangle. This means that if we escribe a square to the circle escribing a regular pentagon (Fig. 2), the area shown by the heavy lines is represented by the ratio 1.809. A is a square and B two whirling square rectangles. This is a ratio often found in Greek design, among amphorae and skyphoi especially. The division of the pentagon with its escribed square produces two such areas, as in Fig. 3.

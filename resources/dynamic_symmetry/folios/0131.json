@@ -1,0 +1,25 @@
+{
+  "folio": "0131",
+  "witness": "ia:dynamicsymmetryg00hamb",
+  "page": "92",
+  "section": "ch_08",
+  "role": "body",
+  "kind": "body",
+  "skip": false,
+  "running_header": "DYNAMIC SYMMETRY",
+  "language": "en",
+  "image_size": [1600, 2524],
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0131.g1.png",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [561, 197, 634, 813],
+      "size": [634, 813],
+      "publish_png": true,
+      "invert_png": true,
+      "caption": "Fig. 2. Pelike 03.793, Boston Museum."
+    }
+  ]
+}

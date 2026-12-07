@@ -1,0 +1,12 @@
+:folio: 0156
+:page: 113
+:section: ch_09
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+.. picture:: 0156.g1.png
+   :alt: Analytical geometric line diagram of Yale black-glaze Skyphos 400 showing 1.854 overall ratio, 1.236 bowl ratio, squares AC, CG, and HJ, whirling square rectangles AI, and points A through I
+   :caption: Fig. 18. Yale Skyphos.
+   :class: archival-plate
+
+A black-glaze skyphos in the Stoddard Collection at Yale, 400, Fig. 18, has a ratio of 1.854 or three whirling square rectangles. The bowl ratio is 1.236 or two whirling square rectangles. AC, CG are two squares. The point H is the intersection of the diagonals of the square HJ and the two whirling square rectangles AI.

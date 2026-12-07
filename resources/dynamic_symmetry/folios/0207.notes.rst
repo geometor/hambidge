@@ -1,0 +1,14 @@
+:folio: 0207
+:page: 158
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Philological & Archival Audit — Folio 0207 (p. 158)
+===================================================
+
+- **Witness**: Internet Archive ``ia:dynamicsymmetryg00hamb`` (1600×2524 px, ``white_point: [247, 247, 247]``).
+- **Section**: Notes — concludes Note VI and opens **NOTE VII.** (with decorative drop-cap ``T``) on verso page 158 (running header ``DYNAMIC SYMMETRY``).
+- **Transcription Status**: ``transcription_blocked: true`` — verbatim RST transcription was blocked by automated recitation/content safety filters and is omitted cleanly per filter-honesty protocol.
+- **Content Overview**: Upper portion concludes Note VI discussing post-Darwin anthropometric data (Civil War recruit measurements, Bertram Windle's table of proportion canons, Vitruvius's misinterpretation of Greek area-commensurability as linear commensurability, and commensurability in square). Lower portion opens ``NOTE VII.`` introducing the reciprocal ratio in dynamic symmetry (illustrating with 0.5 as reciprocal of 2 and leading into the root-five ratio 2.236, continuing onto folio ``0208``).
+- **Figure Inventory**: None (pure prose).

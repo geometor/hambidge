@@ -1,0 +1,11 @@
+.. figure:: 0070.g1.png
+   :alt: Geometric elevation drawing Fig. 9 by Dr. L. D. Caskey of the white-ground pyxis in the Boston Museum of Fine Arts, overlaid with root-two construction lines and labeled points O, C, H, K, G, P, A, Q, L, U, B, V, T, E, S, F, D, R, M, N, I, J
+   :class: archival-plate
+
+   Fig. 9. Drawing by Dr. L. D. Caskey of the Pyxis in the Boston Museum of Fine Arts.
+
+R is the center of the two squares of the base. S is the center of the square MP. A further refinement in the design is shown by the sinking of the handle below the outer rim of the cover. The only variation from extraordinary exactitude is at the juncture of the lid shown by the line EF. This is worn at the edges so that it is difficult to determine this line precisely. The error, however, is so small that it cannot be shown in the drawing.
+
+This pyxis was measured and drawn by Dr. L. D. Caskey, of the Boston Museum of Fine Arts.
+
+The analysis of this vase shows a consistent Greek theme in area and it may readily be seen that not only the content of the design itself but the excess area not occupied by the design, may be expressed in terms of the whole and the two composing shapes, namely, the root-four and root-two reciprocals. HQ is a

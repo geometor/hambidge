@@ -1,0 +1,10 @@
+Folio 0130 (Page 91) — Diplomatic Notes
+=======================================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920).
+- **Printed Page & Running Header**: Unnumbered chapter-opening page (recto, p. 91 by sequence); no running header printed.
+- **Section**: ``ch_08`` — opens ``CHAPTER EIGHT: FURTHER ANALYSES OF VASE FORMS``.
+- **Layout Note**: In the printed volume, Fig. 1 appears at the top of the page above the chapter title; in ``0130.rst`` the chapter subheading precedes the figure so that Fig. 1 assembles cleanly inside Chapter Eight.
+- **Typography**: Decorative three-line drop-cap ``A`` followed by small-caps ``HANDSOME``, normalized in prose to ``A handsome``. Hyphenated line break ``Mu- / seum`` joined silently.
+- **Graphics**: ``0130.g1.png`` — black-on-white analytical diagram of Fig. 1, Black-figured Amphora 13.76 in the Boston Museum (measured and drawn by L. D. Caskey), cropped tightly to ``bbox: [354, 100, 766, 1132]`` preserving all perimeter vertex letters (``G``, ``N``, ``Q``, ``E``, ``C``, ``K``, ``A``, ``H``, ``B``, etc.).
+- **Continuity**: Ends mid-sentence (``The areas HI, JB are two whirling square rectangles and``), continuing on Folio ``0131``.

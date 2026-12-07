@@ -1,0 +1,7 @@
+.. figure:: 0169.g1.png
+   :alt: Fig. 2. Olpe from the Metropolitan Museum, New York.
+   :class: archival-plate
+
+   Fig. 2. Olpe from the Metropolitan Museum, New York. (Measured and drawn by the Museum Staff.)
+
+A theme of root-two and two squares appears in a Sixth Century B. C. lekythos, 111 in the Stoddard collection at Yale University, Fig. 3. The vase shape is two squares, AB and BC in the drawing. AD, the height of the bowl, is a root-two rectangle. The area CD is composed of the square DS and the root-two rectangle SN. A side of a square, ES, produced from E to J, determines the root-two rectangle JS and fixes the juncture of the neck with the body. A diagonal to the whole cuts a side of a square at G to fix the proportion of the lip. It also intersects the end of a root-two rectangle at L to determine the width of the

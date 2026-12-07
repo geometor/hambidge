@@ -1,0 +1,26 @@
+:folio: 0034
+:page: 15
+:section: ch_01
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+tangle will be divided into similar shapes to the whole, with a ratio of three. (See Fig. 12.) AB is one third of AC, while AD is one third of AE.
+
+A rectangle whose side is divided into three equal parts by horizontal lines drawn through the points of intersection of the perpendiculars and the sides of the rectangle has a ratio between its end and its side of 1, or unity, to 1.732 or the square root of 3. This is a root-three rectangle and has characteristics similar to those of a root-two rectangle, except that it divides itself into similar shapes to the whole with a ratio of 3. AB, BC and CD are equal. (Fig. 13.) Lines drawn through the eyes of the spiral divide this rectangle into four equal parts. The square on the end of this rectangle is one-third the area of the square on the side.
+
+.. picture:: 0034.g1.png
+   :alt: Fig. 13 — Vertical root-three rectangle divided into three equal parts along side ABCD by horizontal lines through the intersections of the diagonals and perpendiculars
+   :caption: Fig. 13
+   :class: archival-plate
+
+A rectangle whose side is divided into four equal parts by a perpendicular has a ratio between its end and its side of one to two, or unity to the square root of four. This rectangle has properties similar to those of a root-two or a root-three rectangle, except that it divides itself into similar rectangles by a ratio of four, and the area of the square on the end is one-fourth the area of
+
+.. picture:: 0034.g2.png
+   :alt: Fig. 14a — Vertical root-four rectangle divided horizontally into four equal strips by perpendiculars to the diagonals
+   :caption: Fig. 14a.
+   :class: archival-plate
+
+.. picture:: 0034.g3.png
+   :alt: Fig. 14b — Vertical root-four rectangle subdivided through the spiral eyes into a grid of similar rectangles
+   :caption: Fig. 14b.
+   :class: archival-plate

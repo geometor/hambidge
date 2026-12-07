@@ -1,0 +1,6 @@
+Folio 0025 Notes
+================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb``.
+- **Condition & Content**: Blank verso of folio 0024 (List of Plates) facing the opening leaf of the Foreword; paper toned with slight creasing and darkened right margin.
+- **Role**: ``blank`` (skipped in codex assembly).

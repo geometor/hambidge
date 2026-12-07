@@ -1,0 +1,18 @@
+:folio: 0101
+:page: 72
+:section: ch_06
+:kind: body
+:role: body
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+vase as a side supplies a 1.309 rectangle, *i. e.*, a square and two whirling square rectangles. AB, CE are squares and AD, BL are double whirling square rectangles. When the .309 shape as AD is applied to the square AB the excess area BE is a square plus a root-five rectangle or the ratio .691. EF is the square and FD is the root-five rectangle. The relation of the double root-five shape to the 1.309 rectangle is shown by the lines CH and GK, which are diagonals to the whole. The points H and J show this connection. The point J is connected with an important element of the foot of the vase.
+
+When a whirling square rectangle is applied to the end of a double root-five rectangle the excess area consists of the reciprocal of a root-four rectangle, *i. e.*, .5 or two squares, .618 plus .5 equals 1.118.
+
+Whirling square rectangles applied to both ends of a double root-five rectangle, overlap. The area of this “overlap” is the difference between .5 and .618 or .118 plus. This fraction will be recognizable as an area if we consider it as .236 divided by two. .236 is the difference between root-four and root-five,
+
+.. picture:: 0101.g1.png
+   :alt: Geometric analysis diagram of Kalpis 91.224 in the Boston Museum
+   :caption: Fig. 14.
+   :class: archival-plate

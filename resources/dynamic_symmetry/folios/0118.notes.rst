@@ -1,0 +1,6 @@
+Folio 0118 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed p. 83 (running header ``DYNAMIC SYMMETRY``).
+- **Continuity**: Opens mid-sentence continuing from p. 82 (``considered as a rectangle...``); ends at a complete sentence concluding with ``Fig. 11.``.
+- **Graphics**: One black-on-white line diagram cropped: ``0118.g1.png`` (Fig. 9, Large Dinos and Stand in the Boston Museum; measured and drawn by L. D. Caskey). Right-margin division numerals ``1``, ``2``, ``3``, ``4`` are preserved inside the crop.

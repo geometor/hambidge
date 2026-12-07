@@ -1,0 +1,17 @@
+:folio: 0204
+:page: 155
+:section: notes
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+Philological & Archival Audit — Folio 0204 (p. 155)
+===================================================
+
+- **Witness**: Internet Archive ``ia:dynamicsymmetryg00hamb`` (1600×2524 px, ``white_point: [247, 247, 247]``).
+- **Section**: Notes — opens Part **III. THE FIBONACCI SERIES.** of Note V (R. C. Archibald, recto page 155; running header ``DYNAMIC SYMMETRY``).
+- **Continuity**: Breaks mid-sentence at page end (``along with``) into folio ``0205`` (p. 156).
+- **Mathematics & Typography Preserved Verbatim**:
+  - Displayed Fibonacci rabbit sequence (3) and inline algebraic identities (Simson's identity, Catalan's generalized identity, and :math:`u_{n+1}^2 + u_n^2 = u_{2n+1}`) set with ``.. math::`` / ``:math:``.
+  - Footnote 4 preserves printed ``dodecagon`` (sic for *dodecahedron*).
+  - Footnotes 1–8 are scoped as ``[#f0204_1]`` through ``[#f0204_8]``.
+- **Figure Inventory**: None (pure prose, equations, and scholarly footnotes).

@@ -1,0 +1,16 @@
+:folio: 0157
+:page: 114
+:section: ch_10
+:language: en
+:witness: ia:dynamicsymmetryg00hamb
+
+CHAPTER TEN: KYLIKES
+--------------------
+
+The adjustment of the handles on a kylix to maintain a proportional relationship with the bowl and minor elements of the design seems to have been a difficult technical problem to the Greek potter. The great width of the bowl compared to its height and the delicacy of both stem and bowl supplies an uncertain foundation for the attachment of the two, comparatively, heavy handles. When the kylix was first submitted to analysis the varying height of the handles suggested that the pottery designers had frankly met the difficulty of adjustment by making allowance for an error. This was found to be true because, while the handles were sometimes high and sometimes low, there was one feature of this arrangement which was practically stable. This was their width in relation to the bowl. The makers of the kylix, therefore, must have raised or lowered the handles, after they were attached and while the clay was still workable, so the width should remain true.
+
+Of course, the handles of the kylix may be ignored, as they may also be in the skyphoi, and the analysis confined to the bowl, foot and other details; but the Greek, apparently, did not ignore the handle adjustment in any type of pottery when they extended beyond the rectangle of the bowl, a fact clearly shown by the amphorae. In this vase class there are many examples with handles both inside and outside the bowl rectangle; when outside they are almost invariably finely worked and highly finished, when inside the reverse occurs. The Greek pottery collection in the Boston Museum of Fine Arts is unusually rich in kylikes and Dr. Caskey has given them careful attention, as the table in this chapter shows. This table contains seventeen examples of red-figured kylikes completely examined. The complete list comprises fifty-four examples.
+
+This table is interesting. First it shows that five out of the seventeen are themes in root-two while the other twelve are design arrangements in the compound figures derived from the proportions found in the dodecahedron or the icosahedron. The relation of the details to the overall shape as shown in the classification is striking. Of the seventeen there are six where the width of the foot is equal to the height of the bowl, or one side of a square in the overall shape. The reader will recognize the tabled ratios as representing dynamic areas which have appeared frequently in the vases so far described.
+
+In every example the details, as sub-ratios, show a recognizable theme in terms of the overall shape. Of the root-two shapes there are three overall ratios of 3.4142, or two squares plus a root-two rectangle.

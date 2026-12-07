@@ -1,0 +1,7 @@
+Folio 0122 Editorial Notes
+==========================
+
+- **Witness**: ``ia:dynamicsymmetryg00hamb`` (Yale University Press, 1920), printed p. 85 (running header ``DYNAMIC SYMMETRY``).
+- **Continuity**: Opens mid-sentence continuing from p. 84 (``is also the side of a square...``); ends mid-sentence continuing to p. 86 (``One side of``).
+- **Math formatting**: Printed ``.236 x 2`` encoded as ``:math:`.236 \times 2```.
+- **Graphics**: One black-on-white line diagram cropped: ``0122.g1.png`` (Fig. 12, A Perfume Vase in the Boston Museum; measured and drawn by L. D. Caskey).
